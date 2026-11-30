@@ -103,10 +103,16 @@ def load_trending():
         return {}
     return {(t['name'], t['domain']): int(t['points']) for t in csv.DictReader(open(TRENDING, encoding='utf-8'))}
 
+# Research written by hand for companies that asked for a profile (Pingwire, November 2026).
+# Kept apart from company-research.csv, which import_research.py rewrites from Luke's xlsx.
+RESEARCH_EXTRA = ROOT / '_tools' / 'data' / 'company-research-extra.csv'
+
 def load_research():
-    if not RESEARCH.exists():
-        return []
-    return list(csv.DictReader(open(RESEARCH, encoding='utf-8')))
+    rows = []
+    for path in (RESEARCH, RESEARCH_EXTRA):
+        if path.exists():
+            rows += list(csv.DictReader(open(path, encoding='utf-8')))
+    return rows
 
 # Sector from what a company says it does (used when the source list has no sector)
 SECTOR_RULES = [
