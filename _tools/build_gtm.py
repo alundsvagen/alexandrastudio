@@ -32,6 +32,16 @@ ICONS = [
 ]
 
 
+PODCAST_FORM = 'https://form.fillout.com/t/7T2cPRHJoZus'
+
+
+def podcast_header():
+    """The shared header, with "Learn More" swapped for the podcast form on this page."""
+    old = 'href="/fintech-go-to-market.html">Learn More'
+    new = f'href="{PODCAST_FORM}" target="_blank" rel="noopener">Join our Podcast'
+    return header().replace(old, new)
+
+
 def fmt(n):
     return num(n)
 
@@ -92,7 +102,7 @@ def build():
         f'stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" '
         f'aria-hidden="true">{icon}</svg></span><p>{E(text)}</p></li>' for text, icon in zip(SINGLE_ITEMS, ICONS))
 
-    page = head(title, desc, PATH, ld, css=('/gtm.css',)) + header() + f'''
+    page = head(title, desc, PATH, ld, css=('/gtm.css',)) + podcast_header() + f'''
 <main id="main" class="gt-page">
 
   <section class="gt-hero" aria-labelledby="gt-title">
