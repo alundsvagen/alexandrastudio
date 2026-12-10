@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """Builds fintech-go-to-market.html, Build Your Audience:
-results first (big counters), then Build Your Audience pricing (Premium and
-Feature packages), then the pick-what-you-need items on a black panel.
+results first (big counters), then the Premium and
+Feature packages, then the pick-what-you-need items on a black panel.
 
   cd _tools && python3 build_gtm.py
 
 Styles: /gtm.css on top of /home.css. The counters use the odometer in home.js
-(data-sep adds thousands separators). Prices come from pricing.py.
+(data-sep adds thousands separators). Packages come from packages.py.
 """
 from site_chrome import ROOT, SITE, E, head, header, tail
-from pricing import PACKAGES, SINGLE_ITEMS, SINGLE_PRICE, num, sek, offers as price_offers
+from packages import PACKAGES, SINGLE_ITEMS
 
 PATH = '/fintech-go-to-market.html'
 CALENDLY = 'https://calendly.com/alexandra-alexandrastudio/30min'
@@ -24,7 +24,7 @@ STATS = [
     (12, '', 'Agentic Employees on our team.'),
 ]
 
-# icons for the single items, in the order of pricing.SINGLE_ITEMS
+# icons for the single items, in the order of packages.SINGLE_ITEMS
 ICONS = [
     '<path d="M12 2.5a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0v-6a3 3 0 0 0-3-3z"/><path d="M5.5 10.5a6.5 6.5 0 0 0 13 0M12 17v4.5M8.5 21.5h7"/>',
     '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/>',
@@ -33,7 +33,7 @@ ICONS = [
 
 
 def fmt(n):
-    return num(n)
+    return f'{n:,}'.replace(',', '\u00a0')
 
 
 def stat(n, unit, caption):
@@ -58,18 +58,15 @@ def package(p):
           <h3 class="gt-plan-title" id="{p['id']}-title">{E(p['title'])}</h3>{lead}{items}
         </div>
         <div class="gt-plan-foot">
-          <p class="gt-price"><b>{sek(p['price'])}</b> <span>a month</span></p>
           <a class="btn btn-black" href="{CALENDLY}" target="_blank" rel="noopener">Book a meeting {ARROW}</a>
         </div>
       </article>'''
 
 
 def build():
-    title = 'Build Your Audience: Results and Pricing | Alexandra Studio'
-    desc = ('Build your audience with Alexandra Studio: the Premium Package at ' + sek(PACKAGES[0]['price']) +
-            ' a month for IRL brand association visibility, or the Feature Package at ' + sek(PACKAGES[1]['price']) +
-            ' a month to start your own newsletter and podcast. Single items are priced on request per client.')
-    offers = price_offers(SITE)
+    title = 'Build Your Audience: Results and Packages | Alexandra Studio'
+    desc = ('Build your audience with Alexandra Studio: the Premium Package for IRL brand association visibility, '
+            'or the Feature Package to start your own newsletter and podcast.')
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebPage", "@id": SITE + PATH + '#webpage', "url": SITE + PATH, "name": title,
          "description": desc, "isPartOf": {"@id": f"{SITE}/#website"}, "about": {"@id": SITE + PATH + '#service'},
@@ -78,9 +75,7 @@ def build():
          "serviceType": "B2B audience building", "url": SITE + PATH,
          "provider": {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "Alexandra Studio",
                       "url": SITE + '/'},
-         "areaServed": [{"@type": "City", "name": "Stockholm"}, {"@type": "Place", "name": "Europe"}],
-         "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Build Your Audience packages",
-                             "itemListElement": offers}},
+         "areaServed": [{"@type": "City", "name": "Stockholm"}, {"@type": "Place", "name": "Europe"}]},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Alexandra Studio", "item": SITE + '/'},
             {"@type": "ListItem", "position": 2, "name": "Build Your Audience", "item": SITE + PATH}]}]}
@@ -111,9 +106,9 @@ def build():
     </div>
   </section>
 
-  <section class="gt-pricing" id="pricing" aria-labelledby="pricing-title">
+  <section class="gt-packages" id="packages" aria-labelledby="packages-title">
     <div class="wrap">
-      <h2 class="gt-h2" id="pricing-title">Build Your Audience Pricing.</h2>
+      <h2 class="gt-h2" id="packages-title">Build Your Audience Packages.</h2>
       <div class="gt-plans">
 {plans}
       </div>
@@ -127,7 +122,6 @@ def build():
         <ul class="gt-items">
 {items}
         </ul>
-        <p class="gt-pick-price">{E(SINGLE_PRICE)}</p>
         <a class="btn gt-btn-white" href="/contact.html">Contact us {ARROW}</a>
       </div>
     </div>

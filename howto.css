@@ -48,7 +48,6 @@
 .ht-pkg ul{margin-top:2px}
 .ht-pkg li{position:relative;padding-left:14px}
 .ht-pkg li::before{content:"";position:absolute;left:2px;top:.62em;width:4px;height:4px;border-radius:50%;background:currentColor}
-.ht-pkg p.ht-price{margin-top:14px;color:#000;font-weight:500}
 
 @media(min-width:900px){
   .ht-growth .growth-box{min-height:439px}

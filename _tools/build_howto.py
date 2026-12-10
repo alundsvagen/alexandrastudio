@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Builds how-to.html (Figma "How to Hyper Grow."), the page behind "How-to" in the nav:
-the video box, Start Now, the three growth packages with prices, and how growth is measured.
+the video box, Start Now, the three growth packages, and how growth is measured.
 
   cd _tools && python3 build_howto.py
 
 Reuses the homepage's video box (.growth) and numbered-list section (.calls) from home.css.
 """
-from pricing import PREMIUM, FEATURE, SINGLE_ITEMS, SINGLE_PRICE, sek, offers as price_offers
+from packages import PREMIUM, FEATURE, SINGLE_ITEMS
 from site_chrome import ROOT, SITE, E, head, header, tail
 
 PATH = '/how-to.html'
@@ -18,17 +18,15 @@ ICONS = {  # 24px line icons: cable, earth, chart
     'chart': '<path d="M2 18l6-6 4 4 9-9"/><path d="M15 7h6v6"/>',
 }
 
-# The three cards: the two packages and the single items. Prices come from pricing.py.
+# The three cards: the two packages and the single items. They come from packages.py.
 PACKAGES = [
     dict(key=PREMIUM['id'], icon='chart', img='/img/home/card-1.webp', w=556, h=668,
-         title=PREMIUM['name'], text=PREMIUM['title'] + '.', get_label='You get:', get=PREMIUM['items'],
-         price=sek(PREMIUM['price']) + ' a month.'),
+         title=PREMIUM['name'], text=PREMIUM['title'] + '.', get_label='You get:', get=PREMIUM['items']),
     dict(key=FEATURE['id'], icon='cable', img='/img/home/card-2.webp', w=544, h=668,
-         title=FEATURE['name'], text=FEATURE['title'] + ' ' + FEATURE['lead'], get_label='', get=FEATURE['items'],
-         price=sek(FEATURE['price']) + ' a month.'),
+         title=FEATURE['name'], text=FEATURE['title'] + ' ' + FEATURE['lead'], get_label='', get=FEATURE['items']),
     dict(key='items', icon='earth', img='/img/home/card-3.webp', w=554, h=668,
          title='Just the Items You Need', text='Pick only what you need.', get_label='Choose from:',
-         get=[i.rstrip('.') for i in SINGLE_ITEMS], price=SINGLE_PRICE),
+         get=[i.rstrip('.') for i in SINGLE_ITEMS]),
 ]
 
 def svg(name):
@@ -40,17 +38,14 @@ def numbered(items):
         f'<li><span class="n">{i:02d}</span><p>{t}</p></li>' for i, t in enumerate(items, 1)) + '</ol>'
 
 def build():
-    title = 'How to Hyper Grow: Growth Packages and Pricing | Alexandra Studio'
-    desc = ('How to hyper grow a B2B company with Alexandra Studio: the Premium Package (' + sek(PREMIUM['price']) +
-            ' a month), the Feature Package (' + sek(FEATURE['price']) + ' a month), or single items priced on '
-            'request per client.')
-    offers = price_offers(SITE)
+    title = 'How to Hyper Grow: Growth Packages | Alexandra Studio'
+    desc = ('How to hyper grow a B2B company with Alexandra Studio: the Premium Package, the Feature Package, '
+            'or just the items you need.')
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebPage", "@id": SITE + PATH, "url": SITE + PATH, "name": title, "description": desc,
          "isPartOf": {"@id": f"{SITE}/#website"}, "about": {"@id": f"{SITE}/#organization"}, "inLanguage": "en"},
         {"@type": "Service", "name": "Growth packages", "provider": {"@id": f"{SITE}/#organization"},
-         "areaServed": "Nordics", "audience": {"@type": "BusinessAudience", "audienceType": "B2B fintech companies"},
-         "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Growth packages", "itemListElement": offers}},
+         "areaServed": "Nordics", "audience": {"@type": "BusinessAudience", "audienceType": "B2B fintech companies"}},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Alexandra Studio", "item": SITE + '/'},
             {"@type": "ListItem", "position": 2, "name": "How to Hyper Grow", "item": SITE + PATH}]}]}
@@ -64,7 +59,6 @@ def build():
               <p>{E(p['text'])}</p>
               {f'<p class="ht-get">{E(p["get_label"])}</p>' if p['get'] else ''}
               {('<ul>' + ''.join(f'<li>{E(x)}</li>' for x in p['get']) + '</ul>') if p['get'] else ''}
-              <p class="ht-price">{E(p['price'])}</p>
             </div>
           </article>''' for p in PACKAGES)
 

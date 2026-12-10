@@ -7,7 +7,7 @@ stays private. To add dates later, fill in start / end (and reg_close if
 registration closes before the event starts) and run it again.
 """
 import html, json, pathlib, re
-from pricing import PREMIUM, FEATURE, PRICING_URL, sek
+from packages import PACKAGES_URL
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = 'https://alexandrastudio.se'
@@ -368,11 +368,10 @@ FAQ = [
    'No. The client is the host. The invitation reads as the client together with its co-host, Alexandra Studio is the producer, and the Operator Network appears only as “in partnership with”. The brand order is agreed in writing at kickoff.'),
   ('How much time does hosting take from my team?',
    'For a single room: three 30-minute calls, one guest-list review and the day itself. You name 30 to 50 target accounts at the start and follow up with the people you meet afterwards. Alexandra Studio does the rest, from co-host and invitations to production and the follow-up report.'),
-  ('What does hosting cost?',
-   'Attending is by invitation. Hosting is part of our Build Your Audience packages: the Premium Package, '
-   f'{sek(PREMIUM["price"])} a month, includes special invites to exclusive network events and hosting parties '
-   f'with other brands; the Feature Package is {sek(FEATURE["price"])} a month; single items are priced on request '
-   f'per client. <a href="{PRICING_URL}">See pricing</a>.'),
+  ('Which packages include hosting?',
+   'Attending is by invitation. Hosting is part of our Build Your Audience packages: the Premium Package '
+   'includes special invites to exclusive network events and hosting parties with other brands. '
+   f'<a href="{PACKAGES_URL}">See the packages</a>.'),
   ('Where do the events take place?',
    'Mostly in Stockholm. In 2026 we also ran rooms in Gothenburg and Amsterdam, including a partner dinner after Money20/20 Europe. The exact address is shared with approved guests.'),
   ('How big are the rooms?',

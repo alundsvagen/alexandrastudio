@@ -10,7 +10,7 @@ Key facts:
 - Registered business: Alexandra Studio is the trading name of A. Grisanti Ventures, VAT SE930825284101, approved for F-skatt.
 - 2026 track record: eleven in-person B2B events in Stockholm, Gothenburg and Amsterdam for Heijbel Growth, Solvapay and Cardboard, including the Embedded Finance Build Day on 25 August 2026 (SEK 25,000 spent, 26 companies, 44 builders, 14 warm leads at SEK 1,785 each, no paid ads). Hosted the Nordic Fintech Highlights Stage at Nordic Fintech Summit 2026 in Helsinki. Panelist at Stockholm Fintech Week 2026.
 - Pipeline figures (such as ~SEK 1.5M for the Build Day) are estimates based on an assumed ~20% conversion rate, not booked revenue. Counted results and estimates are reported separately.
-- Pricing ([Build Your Audience](https://alexandrastudio.se/fintech-go-to-market.html#pricing)): Premium Package, IRL brand association visibility (special invites to exclusive network events, VC magazine feature, three hosted podcasts with stars in your industry per month, hosting parties with other brands, plus a waitlist, team photoshoots and process documentation), 95 787 SEK a month; Feature Package, hands-on help to start your own newsletter and podcast and grow your audience ("we do the hard parts, you show up and be the host"), 76 120 SEK a month; single items (a feature on our podcast, a match with an ICP, brand work or design help) priced on request per client.
+- Packages ([Build Your Audience](https://alexandrastudio.se/fintech-go-to-market.html#packages)): Premium Package, IRL brand association visibility (special invites to exclusive network events, VC magazine feature, three hosted podcasts with stars in your industry per month, hosting parties with other brands, plus a waitlist, team photoshoots and process documentation); Feature Package, hands-on help to start your own newsletter and podcast and grow your audience ("we do the hard parts, you show up and be the host"); single items (a feature on our podcast, a match with an ICP, brand work or design help).
 - Compared with a Nordic sales hire: a B2B seller at the SCB average salary (SEK 53,200 a month, 2024) costs about SEK 72,000 a month with employer contributions (31.42%) and ITP 1 pension (4.5%), before commission, paid regardless of results.
 - Newsletter readership: 1,666 subscribers on 10 November 2026, 96% on a work email across 754 organisations. Bank readership from the 22 October 2026 export: 193 readers at 53 banks, including 29 at Nordea.
 - Contact: alexandra@alexandrastudio.se. [Contact page](https://alexandrastudio.se/contact.html): company details, LinkedIn and booking a meeting.
@@ -35,7 +35,7 @@ Key facts:
 
 - [Fintech database (Trending)](https://alexandrastudio.se/trending.html): A searchable database of 4,401 European fintech companies across 35 countries, filterable by sector and country. Green Fintech Award Points mark the 204 companies most active with Alexandra Studio, Nordic fintech buyers and partners, and newsletter readers right now, highest first. Source: the EU FinTech Map on the European Commission's EU Digital Finance Platform plus companies from the Alexandra Studio network, compiled and cleaned by Alexandra Studio, updated November 2026. Each page below lists every company with sector, city and founding year.
 - [Fintech Awards 2026](https://alexandrastudio.se/fintech-awards.html): the Fintech Award Points leaderboard, category winners and how points work.
-- [Download a list, add or remove your company](https://alexandrastudio.se/fintech-list.html): a list of 100 fintech companies matching your ICP costs 300 SEK and includes name, URL, description and location. Companies can ask to be added, or removed (removal requests need an email address on the company's own domain).
+- [Download a list, add or remove your company](https://alexandrastudio.se/fintech-list.html): a list of 100 fintech companies matching your ICP, with name, URL, description and location. Companies can ask to be added, or removed (removal requests need an email address on the company's own domain).
 - [Fintech company profiles](https://alexandrastudio.se/fintech-company/): 221 companies researched by the Alexandra Studio team: what each one does, what it offers, who it serves, its keywords and its Fintech Award Points.
 
 Nordics:
@@ -103,11 +103,11 @@ Previous:
 
 - [Who is Alexandra Grisanti?](https://alexandrastudio.se/who-is-alexandra-grisanti.html): Founder background, career timeline, stages, the three brands, who does the work, company details
 - [Track record](https://alexandrastudio.se/alexandra-studio-track-record.html): Every event with dates, clients and co-hosts; counted results versus estimates; how results are measured
-- [How Alexandra Studio works](https://alexandrastudio.se/how-alexandra-studio-works.html): Bank access bank by bank, newsletter readership, pricing, what the client's team does
+- [How Alexandra Studio works](https://alexandrastudio.se/how-alexandra-studio-works.html): Bank access bank by bank, newsletter readership, what the client's team does
 
 ## Services
 
-- [Build Your Audience: results and pricing](https://alexandrastudio.se/fintech-go-to-market.html): Our results (+1 200 subscribers in fintech thought leadership, +600 in marketing and sales thought leadership, +650 000 SEK revenue earned, +12 agentic employees on the team) and the packages: Premium Package (IRL brand association visibility) at 95 787 SEK a month, Feature Package (hands-on help to start your own newsletter and podcast) at 76 120 SEK a month, or single items (a feature on our podcast, ICP matching, brand or design help) priced on request per client
+- [Build Your Audience: results and packages](https://alexandrastudio.se/fintech-go-to-market.html): Our results (+1 200 subscribers in fintech thought leadership, +600 in marketing and sales thought leadership, +650 000 SEK revenue earned, +12 agentic employees on the team) and the packages: Premium Package (IRL brand association visibility), Feature Package (hands-on help to start your own newsletter and podcast), or single items (a feature on our podcast, ICP matching, brand or design help)
 - [Build Day case study](https://alexandrastudio.se/roi.html): The Embedded Finance Build Day, counted results and labelled estimates
 - [B2B Content Systems](https://alexandrastudio.se/b2bleadership.html): Thought leadership for B2B fintech founders and teams
 - [Our vision](https://alexandrastudio.se/mission.html): Why Alexandra Studio works the way it does
@@ -130,7 +130,7 @@ Previous:
 - [How Nordic fintech companies can build a partner-led go-to-market strategy](https://alexandrastudio.se/nordic-fintech-partner-led-go-to-market.html): Why Nordic buyers expect warm introductions, three kinds of partner, an eight-step method, common mistakes
 - [How to use executive roundtables for B2B pipeline development](https://alexandrastudio.se/executive-roundtables-b2b-pipeline.html): Designing from named accounts, a run of show, follow-up, and an eight-line scorecard
 - [Co-marketing vs. partner-led growth for fintech](https://alexandrastudio.se/co-marketing-vs-partner-led-growth-fintech.html): The difference, when each fits, and how to combine them
-- [How to reach senior fintech buyers without paid ads](https://alexandrastudio.se/reach-senior-fintech-buyers-without-paid-ads.html): Six channels, message templates, costs and measurement
+- [How to reach senior fintech buyers without paid ads](https://alexandrastudio.se/reach-senior-fintech-buyers-without-paid-ads.html): Six channels, message templates and measurement
 
 ## Optional
 

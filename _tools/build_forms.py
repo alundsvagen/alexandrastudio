@@ -12,7 +12,7 @@ from site_chrome import ROOT, SITE, E, head, header, tail
 from build_database import TOTAL, CONTACT_URL, fmt
 
 FORMS = {
-    'download': '43UzY2iF8Aus',   # Download a list of 100 (300 SEK)  https://form.fillout.com/t/43UzY2iF8Aus
+    'download': '43UzY2iF8Aus',   # Download a list of 100  https://form.fillout.com/t/43UzY2iF8Aus
     'add': '3Yj2TmqfNmus',        # Add a company                      https://form.fillout.com/t/3Yj2TmqfNmus
     'remove': '3AJ3FT4KJ3us',     # Remove your company                https://form.fillout.com/t/3AJ3FT4KJ3us
 }
@@ -21,7 +21,7 @@ PATH = '/fintech-list.html'
 
 SECTIONS = [
     ('download', 'h1', 'Download A List',
-     'Our lists cost 300 SEK (for admin and agents) and you get 100 companies that include their Name, URL, '
+     'With our lists (for admin and agents) you get 100 companies that include their Name, URL, '
      'Description and Location.', 'fl-lead fl-wide'),
     ('add', 'h2', 'Add a Company',
      'You’re in good company, welcome to our network. Glad you found our site and we’re glad to have you on the list.',
@@ -43,16 +43,14 @@ def form_html(key, title):
 
 def build():
     title = 'Download a Fintech Company List, Add or Remove Your Company | Alexandra Studio'
-    desc = (f'Download a list of 100 fintech companies that match your ICP for 300 SEK, with name, URL, description and '
+    desc = (f'Download a list of 100 fintech companies that match your ICP, with name, URL, description and '
             f'location, or add or remove your company in our database of {fmt(TOTAL)} European fintechs.')
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebPage", "@id": SITE + PATH, "url": SITE + PATH, "name": title, "description": desc,
          "isPartOf": {"@id": f"{SITE}/#website"}, "publisher": {"@id": f"{SITE}/#organization"}, "inLanguage": "en"},
         {"@type": "Product", "name": "List of 100 fintech companies matching your ICP",
          "description": "100 fintech companies from the Alexandra Studio database, with name, URL, description and location.",
-         "brand": {"@id": f"{SITE}/#organization"},
-         "offers": {"@type": "Offer", "price": "300", "priceCurrency": "SEK", "url": SITE + PATH + '#download',
-                    "availability": "https://schema.org/InStock"}},
+         "brand": {"@id": f"{SITE}/#organization"}},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Alexandra Studio", "item": SITE + '/'},
             {"@type": "ListItem", "position": 2, "name": "Fintech database", "item": SITE + '/trending.html'},

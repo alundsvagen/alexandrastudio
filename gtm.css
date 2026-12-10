@@ -19,8 +19,8 @@
 .gt-unit{font-size:.3em;letter-spacing:.02em;margin-left:.28em;align-self:flex-start;padding-top:.62em}
 .gt-stats .stat-copy{font-size:16px;line-height:1.25;max-width:320px;padding-top:0}
 
-/* pricing */
-.gt-pricing{padding-top:clamp(56px,8vw,96px)}
+/* packages */
+.gt-packages{padding-top:clamp(56px,8vw,96px)}
 .gt-h2{
   font-family:var(--f-display);font-weight:400;font-size:clamp(40px,5.6vw,60px);line-height:1.2;
   letter-spacing:-.02em;color:#000;
@@ -47,9 +47,6 @@
 }
 .gt-plan-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;
   border-top:1px solid rgba(0,0,0,.16);padding-top:22px}
-.gt-price{font-family:var(--f-ui);color:#000;line-height:1}
-.gt-price b{font-weight:500;font-size:clamp(34px,4vw,44px);letter-spacing:-.02em}
-.gt-price span{font-weight:500;font-size:15px;color:var(--ink-2);margin-left:4px}
 
 /* pick what you need: black panel with white circles (Figma) */
 .gt-pick{padding-top:clamp(40px,6vw,72px)}
@@ -69,7 +66,6 @@
   display:inline-block;max-width:220px;text-align:left;
   font-family:var(--f-ui);font-weight:700;font-size:20px;line-height:1.25;letter-spacing:-.01em;color:#fff;
 }
-.gt-pick-price{margin-top:44px;font-family:var(--f-ui);font-weight:500;font-size:17px;color:rgba(255,255,255,.75)}
 .gt-btn-white{margin-top:16px;background:#fff;color:#000}
 .gt-btn-white:hover{background:#E9E9E9}
 

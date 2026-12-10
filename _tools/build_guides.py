@@ -13,7 +13,7 @@ Run after build_database.py:   cd _tools && python3 build_guides.py
 """
 import collections, json, re
 from site_chrome import ROOT, SITE, E, head, header, tail
-from pricing import SUMMARY
+from packages import SUMMARY
 from build_database import (ROWS, PROFILED, RANKED, RANK, N_TRENDING, TOTAL, AWARDS_URL, CONTACT_URL, PROFILE_CSS,
                             DATE_ISO, DATE_LABEL, fmt, place, sector_label, card_li, name_link, crumbs, crumbs_ld,
                             load_research, split_list)
