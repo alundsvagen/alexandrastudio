@@ -295,6 +295,43 @@ section{position:relative}
 .growth-row{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:22px}
 .growth-row p{font-family:var(--f-ui);font-weight:500;font-size:17px;line-height:1.4;text-transform:capitalize}
 
+/* ---------- the wheel ---------- */
+.wheel{padding-top:var(--sect);text-align:center}
+.wheel-grid{display:grid;justify-items:center;gap:28px}
+.wheel-art{width:min(100%,300px);height:auto}
+.wheel-art text{font-family:var(--f-ui);font-weight:700;font-size:24px;fill:#000;text-anchor:middle;dominant-baseline:central}
+.wheel-steps{display:grid;gap:14px;text-align:left}
+.wheel-step{display:flex;align-items:center;gap:12px;font-family:var(--f-ui);font-weight:600;font-size:19px;line-height:1.3;color:var(--ink-2)}
+.wheel-step span{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#000;color:#fff;font-size:14px}
+.wheel-title{font-family:var(--f-display);font-size:clamp(30px,4.4vw,52px);line-height:1.15;margin-top:48px}
+.wheel-copy{font-family:var(--f-ui);font-weight:500;font-size:17px;line-height:1.55;color:var(--ink-2);max-width:520px;margin:14px auto 0;text-wrap:balance}
+@media(min-width:900px){
+  .wheel-grid{
+    grid-template-columns:1fr 380px 1fr;grid-template-rows:auto 380px auto;
+    grid-template-areas:". top ." "left art right" ". bottom .";
+    align-items:center;gap:18px 28px;
+  }
+  .wheel-art{grid-area:art;width:380px}
+  .wheel-steps{display:contents}
+  .wheel-step{flex-direction:column;text-align:center;font-size:21px;gap:10px}
+  .wheel-step.s1{grid-area:top}
+  .wheel-step.s2{grid-area:right;justify-self:start}
+  .wheel-step.s3{grid-area:bottom;flex-direction:column-reverse}
+  .wheel-step.s4{grid-area:left;justify-self:end}
+  .wheel-step span{display:none}
+}
+
+/* the wheel turns: each arrow and its step light up in turn */
+@media(prefers-reduced-motion:no-preference){
+  .wheel-seg{transform-origin:200px 200px;animation:wheel-seg 8s ease-in-out infinite both}
+  .wheel-step{animation:wheel-step 8s ease-in-out infinite both}
+  .wheel .s2{animation-delay:2s}
+  .wheel .s3{animation-delay:4s}
+  .wheel .s4{animation-delay:6s}
+}
+@keyframes wheel-seg{0%,30%,100%{opacity:.45;transform:scale(1)}8%,22%{opacity:1;transform:scale(1.06)}}
+@keyframes wheel-step{0%,30%,100%{transform:scale(1)}8%,22%{transform:scale(1.08)}}
+
 /* ---------- traction plates ---------- */
 .traction{padding-top:var(--sect)}
 .sec-title{font-family:var(--f-ui);font-weight:500;font-size:clamp(23px,2.5vw,28px);line-height:1.36;color:var(--ink-2);text-transform:capitalize}
