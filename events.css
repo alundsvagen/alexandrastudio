@@ -1,7 +1,7 @@
 /* ==========================================================================
    Insider Events: the events index (insider-events.html) and one page per
    event (events/*.html). Loaded after home.css, which supplies the tokens,
-   nav, buttons and footer. Not loaded by any other page.
+   nav, buttons and footer. index.html also loads it, for the Previous Events cards.
    ========================================================================== */
 
 /* ---------- index hero: "Insider Events" + the 16 box ---------- */
