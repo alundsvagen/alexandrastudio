@@ -70,7 +70,7 @@ body = f'''
     </section>
 
     <section class="ab-sec ab-end ab-hero" aria-labelledby="end-title">
-      <h2 id="end-title">Warm Conversations in your ICP or you don't pay.</h2>
+      <h2 id="end-title">Warm Conversations in your ICP.</h2>
       {book}
     </section>
   </div>

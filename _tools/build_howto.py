@@ -76,7 +76,7 @@ def build():
         <div class="growth-shade" aria-hidden="true"></div>
         <div class="growth-body">
           <h2 id="growth-title">A growth team that understands B2B Compliance Buyers</h2>
-          <div class="growth-row"><p>Real conversations with real Buyers.</p><a class="btn btn-blue" href="https://calendly.com/alexandra-alexandrastudio/30min" target="_blank" rel="noopener">Or you don't pay.</a></div>
+          <div class="growth-row"><p>Real conversations with real Buyers.</p><a class="btn btn-blue" href="https://calendly.com/alexandra-alexandrastudio/30min" target="_blank" rel="noopener">Learn More</a></div>
         </div>
       </div>
     </div>
