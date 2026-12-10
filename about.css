@@ -27,7 +27,7 @@
 .ab-roles{display:grid;gap:12px;margin-top:28px;text-align:left}
 .ab-roles > div{border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:22px}
 .ab .ab-offer h3{color:#fff;margin-bottom:8px}
-.ab-offer{margin-bottom:var(--sect)}
+.ab-end{padding-bottom:var(--sect)}
 .ab-work{margin-top:24px;border-top:1px solid #000}
 .ab-work li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:12px 0;border-bottom:1px solid var(--line)}
 .ab-work a{text-decoration:underline;text-underline-offset:3px}

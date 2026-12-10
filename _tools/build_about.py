@@ -28,7 +28,7 @@ body = f'''
   <div class="ab">
     <section class="ab-hero" aria-labelledby="ab-title">
       <h1 id="ab-title">I help good conversations turn into business.</h1>
-      <p>I am Alexandra Grisanti, founder of Alexandra Studio. We don't believe in ads for B2B. We believe in relationships and conversations, and they get results: 1,600 newsletter subscribers, and 14 warm leads from one Build Day with zero ad spend.</p>
+      <p>I am Alexandra Grisanti, founder of Alexandra Studio. We don't believe in ads for B2B companies who want to grow. Ads waste money but Relationship Building, that grows businesses. The results: 1,600 newsletter subscribers, and 14 warm leads from one Build Day with zero ad spend.</p>
       {book}
       <img class="ab-lead-photo" src="{CDN}v1788172083/ANS00201_1_o2lc5h.png" alt="Alexandra Grisanti hosting a fintech event in Stockholm" width="1600" height="900" />
     </section>
@@ -68,6 +68,11 @@ body = f'''
       </div>
       <a class="btn btn-blue" href="{BOOK}" {NEW}>Book a meeting</a>
     </section>
+
+    <section class="ab-sec ab-end ab-hero" aria-labelledby="end-title">
+      <h2 id="end-title">Warm Conversations in your ICP or you don't pay.</h2>
+      {book}
+    </section>
   </div>
 </main>
 '''
@@ -76,6 +81,6 @@ title = 'About Alexandra Grisanti | Alexandra Studio'
 desc = 'Alexandra Grisanti on how companies grow without B2B ads: warm conversation channels, previous fintech work and a done-for-you video podcast.'
 ld = {'@context': 'https://schema.org', '@type': 'AboutPage', 'url': sc.SITE + '/about.html', 'name': title,
       'about': {'@id': sc.SITE + '/#alexandra'}}
-page = sc.head(title, desc, '/about.html', ld, css=('/about.css?v=2',))
+page = sc.head(title, desc, '/about.html', ld, css=('/about.css?v=3',))
 page += sc.header('/about.html') + body + sc.tail()
 (sc.ROOT / 'about.html').write_text(page, encoding='utf-8')
