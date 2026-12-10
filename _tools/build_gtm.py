@@ -66,7 +66,7 @@ def package(p):
 def build():
     title = 'Build Your Audience: Results and Packages | Alexandra Studio'
     desc = ('Build your audience with Alexandra Studio: the Premium Package for IRL brand association visibility, '
-            'or the Feature Package to start your own newsletter and podcast.')
+            'or the Audience Pilot to start your own podcast and newsletter.')
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebPage", "@id": SITE + PATH + '#webpage', "url": SITE + PATH, "name": title,
          "description": desc, "isPartOf": {"@id": f"{SITE}/#website"}, "about": {"@id": SITE + PATH + '#service'},

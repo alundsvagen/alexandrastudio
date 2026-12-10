@@ -20,10 +20,10 @@ ICONS = {  # 24px line icons: cable, earth, chart
 
 # The three cards: the two packages and the single items. They come from packages.py.
 PACKAGES = [
+    dict(key=FEATURE['id'], icon='cable', img='/img/home/card-2.webp', w=544, h=668,
+         title=FEATURE['name'], text=FEATURE['title'] + ' ' + FEATURE['lead'], get_label='You get:', get=FEATURE['items']),
     dict(key=PREMIUM['id'], icon='chart', img='/img/home/card-1.webp', w=556, h=668,
          title=PREMIUM['name'], text=PREMIUM['title'] + '.', get_label='You get:', get=PREMIUM['items']),
-    dict(key=FEATURE['id'], icon='cable', img='/img/home/card-2.webp', w=544, h=668,
-         title=FEATURE['name'], text=FEATURE['title'] + ' ' + FEATURE['lead'], get_label='', get=FEATURE['items']),
     dict(key='items', icon='earth', img='/img/home/card-3.webp', w=554, h=668,
          title='Just the Items You Need', text='Pick only what you need.', get_label='Choose from:',
          get=[i.rstrip('.') for i in SINGLE_ITEMS]),
@@ -38,9 +38,9 @@ def numbered(items):
         f'<li><span class="n">{i:02d}</span><p>{t}</p></li>' for i, t in enumerate(items, 1)) + '</ol>'
 
 def build():
-    title = 'How to Hyper Grow: Growth Packages | Alexandra Studio'
-    desc = ('How to hyper grow a B2B company with Alexandra Studio: the Premium Package, the Feature Package, '
-            'or just the items you need.')
+    title = 'How to Meet Your Buyers: Podcast and Newsletter | Alexandra Studio'
+    desc = ('Meet your buyers through your own podcast and newsletter. Start with a 3-month Audience Pilot from '
+            'Alexandra Studio.')
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebPage", "@id": SITE + PATH, "url": SITE + PATH, "name": title, "description": desc,
          "isPartOf": {"@id": f"{SITE}/#website"}, "about": {"@id": f"{SITE}/#organization"}, "inLanguage": "en"},
@@ -48,7 +48,7 @@ def build():
          "areaServed": "Nordics", "audience": {"@type": "BusinessAudience", "audienceType": "B2B fintech companies"}},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Alexandra Studio", "item": SITE + '/'},
-            {"@type": "ListItem", "position": 2, "name": "How to Hyper Grow", "item": SITE + PATH}]}]}
+            {"@type": "ListItem", "position": 2, "name": "How to Meet Your Buyers", "item": SITE + PATH}]}]}
 
     pkgs = ''.join(f'''
           <article class="ht-pkg" id="{p['key']}">
@@ -66,7 +66,7 @@ def build():
 <main id="main" class="ht-page">
 
   <section class="ht-hero" aria-labelledby="ht-title">
-    <div class="wrap"><h1 class="ht-title" id="ht-title">How to Hyper Grow.</h1></div>
+    <div class="wrap"><h1 class="ht-title" id="ht-title">How to Meet Your Buyers.</h1></div>
   </section>
 
   <section class="growth ht-growth" aria-labelledby="growth-title">
@@ -75,24 +75,24 @@ def build():
         <div class="growth-video" data-yt="kiv24h_9Rbc" data-start="0" aria-hidden="true"></div>
         <div class="growth-shade" aria-hidden="true"></div>
         <div class="growth-body">
-          <h2 id="growth-title">A growth team that understands B2B Compliance Buyers</h2>
-          <div class="growth-row"><p>Real conversations with real Buyers.</p><a class="btn btn-blue" href="https://calendly.com/alexandra-alexandrastudio/30min" target="_blank" rel="noopener">Learn More</a></div>
+          <h2 id="growth-title">Your own show, with your buyers as guests</h2>
+          <div class="growth-row"><p>It’s easier to start a conversation with an invitation than with a pitch.</p><a class="btn btn-blue" href="https://calendly.com/alexandra-alexandrastudio/30min" target="_blank" rel="noopener">Book a Call</a></div>
         </div>
       </div>
     </div>
   </section>
 
   <section class="ht-start" aria-labelledby="start-title">
-    <div class="wrap"><h2 class="ht-h2 ht-center" id="start-title">Start Now.</h2></div>
+    <div class="wrap"><h2 class="ht-h2 ht-center" id="start-title">How it works.</h2></div>
   </section>
 
   <section class="calls ht-calls" aria-labelledby="rank-title">
     <div class="wrap calls-grid">
       <div class="calls-text">
-        <h2 class="calls-title" id="rank-title">Start Ranking &amp; Attending our Events</h2>
-        <p class="calls-lead">We talk with a range of fintechs in all geographies. Although we are Nordic focused and based here in Stockholm, we believe in connecting the world fintech ecosystem.</p>
-        {numbered(['Join Our Podcast', 'Apply to Join one of our Dinners or Panels', 'Meet us at a Fintech Conference', 'Don’t be a stranger'])}
-        <a class="btn btn-green" href="/fintech-awards.html#earn">Learn More</a>
+        <h2 class="calls-title" id="rank-title">From stranger to sales conversation</h2>
+        <p class="calls-lead">It’s how we meet people ourselves, through our own newsletter and podcast. Now we build it for you.</p>
+        {numbered(['You name the people you want to meet', 'We set up your show and invite them as guests', 'You host the conversation, we record, edit and publish it', 'You follow up with a relationship already started'])}
+        <a class="btn btn-green" href="{CALENDLY}" target="_blank" rel="noopener">Book a Call</a>
       </div>
       <figure class="calls-media">
         <img src="/img/home/podium.webp" alt="" width="1180" height="1422" loading="lazy" decoding="async" />
@@ -102,9 +102,9 @@ def build():
 
   <section class="ht-packages" aria-labelledby="packages-title">
     <div class="wrap">
-      <h2 class="ht-h2" id="packages-title">When you’re serious about Growth.</h2>
-      <p class="ht-sub">Two Packages, or Just the Items You Need.</p>
-      <p class="ht-lead">Our growth packages are tailored to our clients’ needs, always ICP focused, so your buyer is engaging with you, showing up, talking with you and getting into your network.</p>
+      <h2 class="ht-h2" id="packages-title">Start with a 3-month pilot.</h2>
+      <p class="ht-sub">Or choose another package, or just the items you need.</p>
+      <p class="ht-lead">Every package starts with who you want to reach, so the time you spend is with potential customers.</p>
       <div class="ht-pkgs">{pkgs}
       </div>
     </div>
@@ -113,9 +113,9 @@ def build():
   <section class="calls ht-calls" aria-labelledby="measure-title">
     <div class="wrap calls-grid">
       <div class="calls-text">
-        <h2 class="calls-title" id="measure-title">Is 2027 your Year of Hyper Growth?</h2>
-        <p class="calls-lead">Marketing shouldn’t only cost you money. Marketing must make you money. Do you want to know how we measure that?</p>
-        {numbered(['Number of Booked Meetings', 'Potential Customers Attending Your Events, in-person', 'Podcasts and Content articles with Potential Customers', 'Organic Reach through LinkedIn Content, measured by Companies and Decision Makers reached'])}
+        <h2 class="calls-title" id="measure-title">What you can measure.</h2>
+        <p class="calls-lead">Marketing should make you money, not only cost it. These are the numbers we follow:</p>
+        {numbered(['Conversations recorded with potential customers', 'Follow-up meetings booked', 'Newsletter subscribers from your target companies', 'Companies and decision makers reached on LinkedIn'])}
         <a class="btn btn-green" href="/roi.html">See How We Measure</a>
       </div>
       <figure class="calls-media ht-cutout">

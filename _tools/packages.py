@@ -13,15 +13,21 @@ PREMIUM = dict(
            'Team photoshoots and process documentation'])
 
 FEATURE = dict(
-    id='feature', name='Feature Package',
-    title='Get hands-on help to start your own Newsletter, Podcast and Grow your Audience.',
-    lead='We do the hard parts, you show up and be the host.', items=[])
+    id='feature', name='Audience Pilot',
+    title='Meet your buyers through your own podcast and newsletter.',
+    lead='A 3-month pilot. We do the hard parts, you show up and host.',
+    items=['A target list of the buyers you want to meet',
+           'Your podcast and newsletter set up',
+           'Guest invitations and booking',
+           'Two recorded conversations a month, edited and published',
+           'Marketing consulting alongside',
+           'A follow-up plan for every guest'])
 
-PACKAGES = [PREMIUM, FEATURE]
+PACKAGES = [FEATURE, PREMIUM]
 
 SINGLE_ITEMS = ['You’re featured on our podcast.', 'We match you with an ICP.', 'Brand work or Design Help.']
 
 # one sentence for FAQs, guides and llms.txt
-SUMMARY = ('We offer the Premium Package (IRL brand association visibility), the Feature Package (hands-on help '
-           'to start your own newsletter and podcast), and single items such as a feature on our podcast, ICP '
+SUMMARY = ('We offer the Audience Pilot (a 3-month pilot of your own podcast '
+           'and newsletter, with marketing consulting), the Premium Package (IRL brand association visibility), and single items such as a feature on our podcast, ICP '
            'matching or brand and design help.')
