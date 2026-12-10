@@ -4,7 +4,7 @@ the video box, Start Now, the three growth packages, and how growth is measured.
 
   cd _tools && python3 build_howto.py
 
-Reuses the homepage's video box (.growth) and numbered-list section (.calls) from home.css.
+Reuses the homepage's dark box (.growth), without the video, and numbered-list section (.calls) from home.css.
 """
 from packages import PREMIUM, FEATURE, SINGLE_ITEMS
 from site_chrome import ROOT, SITE, E, head, header, tail
@@ -72,7 +72,6 @@ def build():
   <section class="growth ht-growth" aria-labelledby="growth-title">
     <div class="growth-wrap">
       <div class="growth-box">
-        <div class="growth-video" data-yt="kiv24h_9Rbc" data-start="0" aria-hidden="true"></div>
         <div class="growth-shade" aria-hidden="true"></div>
         <div class="growth-body">
           <h2 id="growth-title">Your own show, with your buyers as guests</h2>
