@@ -27,7 +27,7 @@ body = f'''
 <main id="main">
   <div class="ab">
     <section class="ab-hero" aria-labelledby="ab-title">
-      <h1 id="ab-title">I help good conversations turn into business.</h1>
+      <h1 id="ab-title">We turn cold email into real customer conversations.</h1>
       <p>I am Alexandra Grisanti, founder of Alexandra Studio. We don't believe in ads for B2B companies who want to grow. Ads waste money but Relationship Building, that grows businesses. The results: 1,600 newsletter subscribers, and 14 warm leads from one Build Day with zero ad spend.</p>
       {book}
       <img class="ab-lead-photo" src="{CDN}v1788172083/ANS00201_1_o2lc5h.png" alt="Alexandra Grisanti hosting a fintech event in Stockholm" width="1600" height="900" />
