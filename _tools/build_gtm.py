@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds fintech-go-to-market.html, the page behind the "Learn More" button:
+"""Builds fintech-go-to-market.html, Build Your Audience:
 results first (big counters), then Build Your Audience pricing (Premium and
 Feature packages), then the pick-what-you-need items on a black panel.
 
@@ -30,16 +30,6 @@ ICONS = [
     '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/>',
     '<path d="M12 19.5l7-7 2.5 2.5-7 7z"/><path d="M18 13.5l-1.5-7.5L2.5 2.5l3.5 14 7.5 1.5z"/><path d="M2.5 2.5l7.6 7.6"/><circle cx="11.5" cy="11.5" r="2"/>',
 ]
-
-
-PODCAST_FORM = 'https://form.fillout.com/t/7T2cPRHJoZus'
-
-
-def podcast_header():
-    """The shared header, with "Learn More" swapped for the podcast form on this page."""
-    old = 'href="/fintech-go-to-market.html">Learn More'
-    new = f'href="{PODCAST_FORM}" target="_blank" rel="noopener">Join our Podcast'
-    return header().replace(old, new)
 
 
 def fmt(n):
@@ -102,7 +92,7 @@ def build():
         f'stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" '
         f'aria-hidden="true">{icon}</svg></span><p>{E(text)}</p></li>' for text, icon in zip(SINGLE_ITEMS, ICONS))
 
-    page = head(title, desc, PATH, ld, css=('/gtm.css',)) + podcast_header() + f'''
+    page = head(title, desc, PATH, ld, css=('/gtm.css',)) + header() + f'''
 <main id="main" class="gt-page">
 
   <section class="gt-hero" aria-labelledby="gt-title">
