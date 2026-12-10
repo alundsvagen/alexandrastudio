@@ -52,7 +52,7 @@ body = f'''
   <div class="ab">
     <section class="ab-hero" aria-labelledby="ab-title">
       <h1 id="ab-title">I help good conversations turn into business.</h1>
-      <p>I am Alexandra Grisanti, founder of Alexandra Studio in Stockholm. I have been a landscape architect, a product designer, a host and a moderator. The thread is the same: getting the right people to understand each other.</p>
+      <p>I am Alexandra Grisanti, founder of Alexandra Studio. We don't believe in ads for B2B. We believe in relationships and conversations, and they get results: 1,600 newsletter subscribers, and 14 warm leads from one Build Day with zero ad spend.</p>
       {book}
       <img class="ab-lead-photo" src="{CDN}v1788172083/ANS00201_1_o2lc5h.png" alt="Alexandra Grisanti hosting a fintech event in Stockholm" width="1600" height="900" />
     </section>
@@ -72,7 +72,7 @@ body = f'''
       <div class="ab-cards">
         <a class="ab-card" href="https://stockholmgrowthfintech.substack.com/" {NEW}>
           <h3>Stockholm Growth &amp; Fintech</h3>
-          <p>What is shifting in Nordic fintech, and the go-to-market plays that work. 1,568 subscribers on 7 December 2026.</p>
+          <p>What is shifting in Nordic fintech, and the go-to-market plays that work. 1,600 subscribers.</p>
           <p class="ab-go">Read and subscribe &#8599;</p>
         </a>
         <a class="ab-card" href="https://belongingeconomy.substack.com/" {NEW}>
