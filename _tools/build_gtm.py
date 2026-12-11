@@ -8,12 +8,19 @@ and the packages (from packages.py) at the bottom.
 Styles: /gtm.css on top of /home.css.
 """
 from site_chrome import ROOT, SITE, E, head, header, tail
-from packages import PACKAGES
+from packages import PACKAGES, SINGLE_ITEMS
 
 PATH = '/fintech-go-to-market.html'
 CALENDLY = 'https://calendly.com/alexandra-alexandrastudio/30min'
 ARROW = ('<svg viewBox="0 0 8 8" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" '
          'aria-hidden="true"><path d="M1.5 6.5l5-5M2.5 1.5h4v4"/></svg>')
+
+# icons for the single items, in the order of packages.SINGLE_ITEMS
+ICONS = [
+    '<path d="M12 2.5a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0v-6a3 3 0 0 0-3-3z"/><path d="M5.5 10.5a6.5 6.5 0 0 0 13 0M12 17v4.5M8.5 21.5h7"/>',
+    '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/>',
+    '<path d="M12 19.5l7-7 2.5 2.5-7 7z"/><path d="M18 13.5l-1.5-7.5L2.5 2.5l3.5 14 7.5 1.5z"/><path d="M2.5 2.5l7.6 7.6"/><circle cx="11.5" cy="11.5" r="2"/>',
+]
 
 # market -> (big number, caption), then rows of (number, caption)
 MARKETS = [
@@ -113,8 +120,13 @@ def build():
             {"@type": "ListItem", "position": 2, "name": "New Market Entry", "item": SITE + PATH}]}]}
 
     plans = '\n'.join(package(p) for p in PACKAGES)
+    items = '\n'.join(
+        f'        <li class="gt-item"><span class="gt-circle"><svg viewBox="0 0 24 24" fill="none" '
+        f'stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" '
+        f'aria-hidden="true">{icon}</svg></span><p>{E(text)}</p></li>' for text, icon in zip(SINGLE_ITEMS, ICONS))
+
     markets = '\n'.join(market(*m) for m in MARKETS)
-    page = head(title, desc, PATH, ld, css=('/gtm.css?v=markets',)) + header() + f'''
+    page = head(title, desc, PATH, ld, css=('/gtm.css?v=items',)) + header() + f'''
 <main id="main" class="gt-page">
 
   <section class="gt-hero" aria-labelledby="gt-title">
@@ -153,6 +165,18 @@ def build():
       <h2 class="gt-h2" id="packages-title">Build Your Audience Packages.</h2>
       <div class="gt-plans">
 {plans}
+      </div>
+    </div>
+  </section>
+
+  <section class="gt-pick" id="items" aria-labelledby="items-title">
+    <div class="wrap">
+      <div class="gt-pick-box">
+        <h2 class="gt-pick-title" id="items-title">Or just the items you need.</h2>
+        <ul class="gt-items">
+{items}
+        </ul>
+        <a class="btn gt-btn-white" href="/contact.html">Contact us {ARROW}</a>
       </div>
     </div>
   </section>

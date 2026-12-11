@@ -108,7 +108,7 @@ Previous:
 
 ## Services
 
-- [Break into new markets](https://alexandrastudio.se/fintech-go-to-market.html): The Nordics and the DACH region, connecting Stockholm, Copenhagen, Helsinki, Amsterdam, Hamburg and Frankfurt, with figures by market and the Audience Pilot and Premium Package
+- [Break into new markets](https://alexandrastudio.se/fintech-go-to-market.html): The Nordics and the DACH region, connecting Stockholm, Copenhagen, Helsinki, Amsterdam, Hamburg and Frankfurt, with figures by market and the Audience Pilot, Premium Package and single items
 - [Build Day case study](https://alexandrastudio.se/roi.html): The Embedded Finance Build Day, counted results and labelled estimates
 - [B2B Content Systems](https://alexandrastudio.se/b2bleadership.html): Thought leadership for B2B fintech founders and teams
 - [Our vision](https://alexandrastudio.se/mission.html): Why Alexandra Studio works the way it does
