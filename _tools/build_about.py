@@ -36,6 +36,7 @@ body = f'''
     <section class="ab-sec" aria-labelledby="beliefs-title">
       <h2 id="beliefs-title">How do Companies Grow?</h2>
       <ul class="ab-beliefs">{beliefs}</ul>
+      <div class="ab-short"><iframe src="https://www.youtube-nocookie.com/embed/74WeKarBzIM?rel=0" title="A Hands-on Method for B2B SaaS marketing" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
     </section>
 
     <section class="ab-sec" aria-labelledby="channels-title">
@@ -81,6 +82,6 @@ title = 'About Alexandra Grisanti | Alexandra Studio'
 desc = 'Alexandra Grisanti on how companies grow without B2B ads: warm conversation channels, previous fintech work and a done-for-you video podcast.'
 ld = {'@context': 'https://schema.org', '@type': 'AboutPage', 'url': sc.SITE + '/about.html', 'name': title,
       'about': {'@id': sc.SITE + '/#alexandra'}}
-page = sc.head(title, desc, '/about.html', ld, css=('/about.css?v=3',))
+page = sc.head(title, desc, '/about.html', ld, css=('/about.css?v=4',))
 page += sc.header('/about.html') + body + sc.tail()
 (sc.ROOT / 'about.html').write_text(page, encoding='utf-8')
