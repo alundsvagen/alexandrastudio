@@ -83,6 +83,6 @@ title = 'About Alexandra Grisanti | Alexandra Studio'
 desc = 'Alexandra Grisanti on how companies grow without B2B ads: warm conversation channels, previous fintech work and a done-for-you video podcast.'
 ld = {'@context': 'https://schema.org', '@type': 'AboutPage', 'url': sc.SITE + '/about.html', 'name': title,
       'about': {'@id': sc.SITE + '/#alexandra'}}
-page = sc.head(title, desc, '/about.html', ld, css=('/about.css?v=4', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css'))
+page = sc.head(title, desc, '/about.html', ld, css=('/about.css?v=4', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css?v=type'))
 page += sc.header('/about.html') + body + sc.tail()
 (sc.ROOT / 'about.html').write_text(page, encoding='utf-8')

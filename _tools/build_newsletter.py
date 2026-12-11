@@ -59,7 +59,7 @@ def build():
          "isPartOf": {"@id": f"{SITE}/#website"}, "inLanguage": "en"}]}
     why = '\n'.join(f'        <li><h3>{E(h)}</h3><p>{E(t)}</p></li>' for h, t in WHY)
     channels = '\n'.join(channel(c) for c in CHANNELS)
-    page = head(title, desc, PATH, ld, css=('/newsletter.css', '/accent.css')) + header() + f'''
+    page = head(title, desc, PATH, ld, css=('/newsletter.css', '/accent.css?v=type')) + header() + f'''
 <main id="main" class="nl-page pop">
 
   <section class="nl-hero" aria-labelledby="nl-title">

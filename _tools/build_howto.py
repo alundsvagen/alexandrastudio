@@ -62,7 +62,7 @@ def build():
             </div>
           </article>''' for p in PACKAGES)
 
-    page = head(title, desc, PATH, ld, css=('/howto.css?v=calm', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css')) + header('/how-to.html') + f'''
+    page = head(title, desc, PATH, ld, css=('/howto.css?v=calm', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css?v=type')) + header('/how-to.html') + f'''
 <main id="main" class="ht-page pop">
 
   <section class="ht-hero" aria-labelledby="ht-title">

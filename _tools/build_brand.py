@@ -55,7 +55,7 @@ def build():
     faq = '\n'.join(f'        <details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in FAQ)
     clients = ''.join(f'<li>{E(c)}</li>' for c in CLIENTS)
 
-    page = head(title, desc, PATH, ld, css=('/brand.css?v=calm', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css')) + header() + f'''
+    page = head(title, desc, PATH, ld, css=('/brand.css?v=calm', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css?v=type')) + header() + f'''
 <main id="main" class="br-page pop">
 
   <section class="br-hero" aria-labelledby="br-title">

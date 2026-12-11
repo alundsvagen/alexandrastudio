@@ -129,7 +129,7 @@ def build():
         f'aria-hidden="true">{icon}</svg></span><p>{E(text)}</p></li>' for text, icon in zip(SINGLE_ITEMS, ICONS))
 
     markets = '\n'.join(market(*m) for m in MARKETS)
-    page = head(title, desc, PATH, ld, css=('/gtm.css?v=calm', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css')) + header() + f'''
+    page = head(title, desc, PATH, ld, css=('/gtm.css?v=calm', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css?v=type')) + header() + f'''
 <main id="main" class="gt-page pop">
 
   <section class="gt-hero" aria-labelledby="gt-title">

@@ -30,7 +30,7 @@ def header(current=None):
 
 def head(title, desc, path, ld, css=(), og_image=OG_DEFAULT, preconnect=()):
     canonical = SITE + path
-    links = '\n'.join(f'<link rel="stylesheet" href="{c}" />' for c in ('/home.css',) + tuple(css) + ('/nav.css',))
+    links = '\n'.join(f'<link rel="stylesheet" href="{c}" />' for c in ('/home.css',) + tuple(css) + ('/nav.css?v=type',))
     pre = '\n'.join(f'<link rel="preconnect" href="{p}" />' for p in preconnect)
     return f'''<!DOCTYPE html>
 <html lang="en">
