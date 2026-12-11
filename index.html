@@ -403,32 +403,34 @@
 <link rel="preload" as="image" href="img/home/hero-gradient.webp" type="image/webp" />
 <link rel="preconnect" href="https://res.cloudinary.com" />
 
-<link rel="stylesheet" href="home.css?v=warm" />
+<link rel="stylesheet" href="home.css?v=hero" />
 <link rel="stylesheet" href="events.css" />
 </head>
 
-<body>
+<body class="home">
 
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="hd">
   <div class="wrap hd-in">
+    <div class="hd-left">
+      <button class="hd-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+      <a class="hd-trending" href="trending.html">Trending</a>
+    </div>
+
     <a class="logo" href="/" aria-label="Alexandra Studio, home">Alexandra Studio.</a>
+
+    <a class="btn btn-black hd-join" href="https://form.fillout.com/t/7T2cPRHJoZus" target="_blank" rel="noopener"><span>Join<span class="hd-our"> our</span> Podcast</span></a>
 
     <nav class="hd-nav" id="nav" aria-label="Main">
       <a href="trending.html">Trending</a>
       <a href="about.html">About</a>
       <a href="how-to.html">How to Grow</a>
-      <a class="nav-cta" href="https://form.fillout.com/t/7T2cPRHJoZus" target="_blank" rel="noopener">Join our Podcast</a>
+      <a href="insider-events.html">Events</a>
+      <a href="contact.html">Contact</a>
     </nav>
-
-    <a class="btn btn-black hd-cta" href="https://form.fillout.com/t/7T2cPRHJoZus" target="_blank" rel="noopener">Join our Podcast
-      <svg viewBox="0 0 8 8" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" aria-hidden="true"><path d="M1.5 6.5l5-5M2.5 1.5h4v4"/></svg>
-    </a>
-
-    <button class="hd-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
-      <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
-    </button>
   </div>
 </header>
 
@@ -442,6 +444,16 @@
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap">
       <h1 class="hero-title" id="hero-title">Lead Generation Built on Conversations</h1>
+      <p class="hero-sub">A Small Marketing Team with Our Clients in Focus.</p>
+      <a class="btn btn-black hero-cta" href="https://form.fillout.com/t/7T2cPRHJoZus" target="_blank" rel="noopener">Join our Podcast</a>
+      <ul class="hero-tags" aria-label="Explore">
+        <li><a href="how-to.html">How to Grow</a></li>
+        <li><a href="insider-events.html">Events</a></li>
+        <li><a href="fintech-go-to-market.html">Go-to-Market</a></li>
+        <li><a href="b2bleadership.html">Content</a></li>
+        <li><a href="claudesystem.html">Brand</a></li>
+        <li><a href="https://stockholmgrowthfintech.substack.com/" target="_blank" rel="noopener">Newsletter</a></li>
+      </ul>
     </div>
     <div class="hero-band-wrap">
       <div class="hero-stage">
@@ -524,24 +536,6 @@
       </div>
       <h2 class="wheel-title" id="wheel-title">Business is global, trust is local.</h2>
       <p class="wheel-copy">Video &amp; Thought Leadership Infrastructure for B2B companies. Designed for compliance-heavy industries.</p>
-    </div>
-  </section>
-
-  <!-- Growth team: YouTube video behind -->
-  <section class="growth" aria-labelledby="growth-title">
-    <div class="growth-wrap">
-      <div class="growth-box">
-        <div class="growth-video" data-yt="kiv24h_9Rbc" data-start="0" aria-hidden="true"></div>
-        <div class="growth-shade" aria-hidden="true"></div>
-        <a class="growth-link" href="how-to.html" aria-label="How to Grow"></a>
-        <div class="growth-body">
-          <h2 id="growth-title">A growth team that understands B2B Compliance Buyers</h2>
-          <div class="growth-row">
-            <p>Real conversations with real Buyers.</p>
-            <a class="btn btn-blue" href="how-to.html">Learn More</a>
-          </div>
-        </div>
-      </div>
     </div>
   </section>
 
