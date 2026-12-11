@@ -114,6 +114,7 @@
 <link rel="stylesheet" href="/events.css" />
 <link rel="stylesheet" href="/database.css" />
 <link rel="stylesheet" href="/guides.css" />
+<link rel="stylesheet" href="/nav.css" />
 </head>
 
 <body>
@@ -122,22 +123,24 @@
 
 <header class="hd">
   <div class="wrap hd-in">
+    <div class="hd-left">
+      <button class="hd-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+      <a class="hd-trending" href="/trending.html">Trending</a>
+    </div>
+
     <a class="logo" href="/" aria-label="Alexandra Studio, home">Alexandra Studio.</a>
+
+    <a class="btn btn-black hd-join" href="https://form.fillout.com/t/7T2cPRHJoZus" target="_blank" rel="noopener"><span>Join<span class="hd-our"> our</span> Podcast</span></a>
 
     <nav class="hd-nav" id="nav" aria-label="Main">
       <a href="/trending.html" aria-current="page">Trending</a>
       <a href="/about.html">About</a>
       <a href="/how-to.html">How to Grow</a>
-      <a class="nav-cta" href="https://form.fillout.com/t/7T2cPRHJoZus" target="_blank" rel="noopener">Join our Podcast</a>
+      <a href="/insider-events.html">Events</a>
+      <a href="/contact.html">Contact</a>
     </nav>
-
-    <a class="btn btn-black hd-cta" href="https://form.fillout.com/t/7T2cPRHJoZus" target="_blank" rel="noopener">Join our Podcast
-      <svg viewBox="0 0 8 8" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" aria-hidden="true"><path d="M1.5 6.5l5-5M2.5 1.5h4v4"/></svg>
-    </a>
-
-    <button class="hd-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
-      <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
-    </button>
   </div>
 </header>
 <main id="main" class="ep pf">
@@ -234,6 +237,7 @@
 </footer>
 
 <script src="/home.js" defer></script>
+<script src="/nav.js" defer></script>
 
 </body>
 </html>

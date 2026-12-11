@@ -593,33 +593,10 @@ section{position:relative}
   *{transition-duration:.01ms!important}
 }
 
-/* ---------- homepage top: centred logo, tagline, tags (index.html only) ---------- */
-.home .hd-in{display:grid;grid-template-columns:1fr auto 1fr;gap:8px}
-.home .hd-left{display:flex;align-items:center;gap:20px;justify-self:start}
-.home .hd-toggle{display:inline-flex;width:40px;height:40px}
-.home .hd-trending{display:none;font-family:var(--f-ui);font-weight:700;font-size:15px}
-.home .logo{font-size:18px;text-align:center}
-.home .hd-join{justify-self:end;min-height:40px;padding:10px 12px;font-size:12px}
-.home .hd-our{display:none}
-.home .hd-nav{
-  position:absolute;left:var(--g);right:auto;top:calc(100% - 4px);width:min(320px,calc(100% - 2 * var(--g)));
-  display:flex;flex-direction:column;align-items:stretch;gap:2px;padding:10px;
-  background:rgba(255,255,255,.96);border-radius:24px;box-shadow:0 20px 50px -20px rgba(0,0,0,.25);
-  opacity:0;visibility:hidden;transform:translateY(-6px);
-}
-.home .hd-nav.open{opacity:1;visibility:visible;transform:none}
-.home .hd-nav a{font-size:16px;padding:12px 14px;border-radius:14px}
-.home .hd-nav a::after{display:none}
-.home .hd-nav a:hover{background:rgba(0,0,0,.05)}
+/* ---------- homepage top: tagline and tags (index.html only; header styles are in nav.css) ---------- */
 .home .hero .wrap{text-align:center}
 .home .hero-sub{margin:18px auto 0;max-width:620px;font-family:var(--f-ui);font-weight:500;font-size:18px;color:var(--mute);text-wrap:balance}
 .home .hero-cta{margin-top:26px}
 .home .hero-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:40px}
 .home .hero-tags a{display:inline-block;padding:11px 18px;border-radius:12px;background:var(--panel);font-family:var(--f-ui);font-weight:500;font-size:15px}
 .home .hero-tags a:hover{background:var(--line)}
-@media(min-width:600px){
-  .home .logo{font-size:28px}
-  .home .hd-join{padding:14px 22px;font-size:14px}
-  .home .hd-our{display:inline}
-  .home .hd-trending{display:inline}
-}

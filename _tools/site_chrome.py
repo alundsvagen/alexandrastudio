@@ -30,7 +30,7 @@ def header(current=None):
 
 def head(title, desc, path, ld, css=(), og_image=OG_DEFAULT, preconnect=()):
     canonical = SITE + path
-    links = '\n'.join(f'<link rel="stylesheet" href="{c}" />' for c in ('/home.css',) + tuple(css))
+    links = '\n'.join(f'<link rel="stylesheet" href="{c}" />' for c in ('/home.css',) + tuple(css) + ('/nav.css',))
     pre = '\n'.join(f'<link rel="preconnect" href="{p}" />' for p in preconnect)
     return f'''<!DOCTYPE html>
 <html lang="en">
@@ -76,7 +76,7 @@ def head(title, desc, path, ld, css=(), og_image=OG_DEFAULT, preconnect=()):
 
 
 def tail(scripts=()):
-    s = '\n'.join(f'<script src="{x}" defer></script>' for x in ('/home.js',) + tuple(scripts))
+    s = '\n'.join(f'<script src="{x}" defer></script>' for x in ('/home.js',) + tuple(scripts) + ('/nav.js',))
     return f'''
 {FOOTER}
 

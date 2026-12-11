@@ -263,20 +263,30 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Hedvig+Letters+Serif&family=Rethink+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/nav.css" />
 </head>
 <body>
 
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="wordmark-nav" href="/"><img src="/img/logo.svg" alt="Alexandra Studio" width="213" height="22" /></a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
-      <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
-    </button>
-    <nav class="nav" id="nav" aria-label="Main">
-        <a href="fintech-go-to-market.html">GTM for Fintech</a>
-        <a href="b2bleadership.html">B2B Content Systems</a>
-        <a href="mission.html">Our Vision</a>
-      <a class="btn btn-wide" href="https://calendly.com/alexandra-alexandrastudio/30min" target="_blank" rel="noopener">Book a Discovery Call</a>
+<header class="hd">
+  <div class="wrap hd-in">
+    <div class="hd-left">
+      <button class="hd-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+      <a class="hd-trending" href="/trending.html">Trending</a>
+    </div>
+
+    <a class="logo" href="/" aria-label="Alexandra Studio, home">Alexandra Studio.</a>
+
+    <a class="btn btn-black hd-join" href="https://form.fillout.com/t/7T2cPRHJoZus" target="_blank" rel="noopener"><span>Join<span class="hd-our"> our</span> Podcast</span></a>
+
+    <nav class="hd-nav" id="nav" aria-label="Main">
+      <a href="/trending.html">Trending</a>
+      <a href="/about.html">About</a>
+      <a href="/how-to.html">How to Grow</a>
+      <a href="/insider-events.html">Events</a>
+      <a href="/contact.html">Contact</a>
     </nav>
   </div>
 </header>
@@ -523,5 +533,6 @@
   })();
 </script>
 
+<script src="/nav.js" defer></script>
 </body>
 </html>

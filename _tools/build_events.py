@@ -251,6 +251,7 @@ def head(title, desc, canonical, og_image, ld, extra=''):
 <link rel="preconnect" href="https://images.lumacdn.com" />
 <link rel="stylesheet" href="/home.css" />
 <link rel="stylesheet" href="/events.css" />
+<link rel="stylesheet" href="/nav.css" />
 </head>
 
 <body>
@@ -266,6 +267,7 @@ def tail():
 
 <script src="/home.js" defer></script>
 <script src="/events.js" defer></script>
+<script src="/nav.js" defer></script>
 
 </body>
 </html>
