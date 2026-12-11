@@ -298,6 +298,10 @@ section{position:relative}
 .growth-row p{font-family:var(--f-ui);font-weight:500;font-size:17px;line-height:1.4;text-transform:capitalize}
 
 /* ---------- the wheel ---------- */
+.vid{padding:var(--sect) var(--g,20px) 0}
+.vid-frame{max-width:1000px;margin-inline:auto;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#000}
+.vid-frame iframe{display:block;width:100%;height:100%;border:0}
+
 .wheel{padding-top:var(--sect);text-align:center}
 .wheel-grid{display:grid;justify-items:center;gap:28px}
 .wheel-art{width:min(100%,300px);height:auto}
