@@ -1,51 +1,64 @@
 #!/usr/bin/env python3
-"""Builds fintech-go-to-market.html, Build Your Audience:
-results first (big counters), then the Premium and
-Feature packages, then the pick-what-you-need items on a black panel.
+"""Builds fintech-go-to-market.html: breaking into new markets. Headline, stats
+for the Nordics and DACH, an animated map of the connected cities, one CTA,
+and the packages (from packages.py) at the bottom.
 
   cd _tools && python3 build_gtm.py
 
-Styles: /gtm.css on top of /home.css. The counters use the odometer in home.js
-(data-sep adds thousands separators). Packages come from packages.py.
+Styles: /gtm.css on top of /home.css.
 """
 from site_chrome import ROOT, SITE, E, head, header, tail
-from packages import PACKAGES, SINGLE_ITEMS
+from packages import PACKAGES
 
 PATH = '/fintech-go-to-market.html'
 CALENDLY = 'https://calendly.com/alexandra-alexandrastudio/30min'
 ARROW = ('<svg viewBox="0 0 8 8" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" '
          'aria-hidden="true"><path d="M1.5 6.5l5-5M2.5 1.5h4v4"/></svg>')
 
-# (number, unit, caption). Numbers count up on scroll.
-STATS = [
-    (1200, '', 'Subscribers in Fintech Thought Leadership.'),
-    (600, '', 'Subscribers in Marketing and Sales Thought Leadership.'),
-    (650000, 'SEK', 'Revenue Earned.'),
-    (12, '', 'Agentic Employees on our team.'),
+# market -> (big number, caption), then rows of (number, caption)
+MARKETS = [
+    ('The Nordics',
+     ('1,568', 'newsletter subscribers to Stockholm Growth & Fintech, from 740 organisations, 96% on a work email.'),
+     [('80+', 'meetings in the last 3 months'),
+      ('41', 'matches in our network'),
+      ('+600', 'subscribers in marketing and sales thought leadership'),
+      ('376', 'people reached organically for one Build Day'),
+      ('142', 'companies engaged, with no ad spend'),
+      ('15', 'working prototypes built on the day'),
+      ('14', 'warm leads from that day'),
+      ('650,000', 'SEK in revenue earned')]),
+    ('The DACH Region',
+     ('510', 'fintech companies mapped in Germany, ready for your first conversations.'),
+     [('261', 'in Berlin'),
+      ('98', 'in Munich'),
+      ('84', 'in Frankfurt'),
+      ('67', 'in Hamburg')]),
 ]
 
-# icons for the single items, in the order of packages.SINGLE_ITEMS
-ICONS = [
-    '<path d="M12 2.5a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0v-6a3 3 0 0 0-3-3z"/><path d="M5.5 10.5a6.5 6.5 0 0 0 13 0M12 17v4.5M8.5 21.5h7"/>',
-    '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/>',
-    '<path d="M12 19.5l7-7 2.5 2.5-7 7z"/><path d="M18 13.5l-1.5-7.5L2.5 2.5l3.5 14 7.5 1.5z"/><path d="M2.5 2.5l7.6 7.6"/><circle cx="11.5" cy="11.5" r="2"/>',
-]
+# name: (x, y, label dx, label dy, anchor). Placed by longitude and latitude.
+CITIES = {
+    'Stockholm': (408, 79, 0, -22, 'middle'),
+    'Helsinki': (589, 40, 0, 42, 'middle'),
+    'Copenhagen': (262, 246, 20, 8, 'start'),
+    'Hamburg': (194, 345, 20, 12, 'start'),
+    'Amsterdam': (80, 399, 0, -22, 'middle'),
+    'Frankfurt': (160, 503, 20, 8, 'start'),
+}
+LINKS = [('Stockholm', 'Helsinki'), ('Stockholm', 'Copenhagen'), ('Copenhagen', 'Hamburg'),
+         ('Hamburg', 'Amsterdam'), ('Hamburg', 'Frankfurt'), ('Amsterdam', 'Frankfurt'),
+         ('Stockholm', 'Hamburg'), ('Copenhagen', 'Amsterdam')]
 
 
-def fmt(n):
-    return f'{n:,}'.replace(',', '\u00a0')
-
-
-def stat(n, unit, caption):
-    shown = '+' + fmt(n) + (' ' + unit if unit else '')
-    sep = ' data-sep="\u00a0"' if n >= 1000 else ''
-    unit_html = f'<span class="pct gt-unit" aria-hidden="true">{unit}</span>' if unit else ''
-    return (f'        <div class="stat">\n'
-            f'          <p class="stat-num"><span class="sr-only">{E(shown)}</span>'
-            f'<span class="gt-plus" aria-hidden="true">+</span>'
-            f'<span class="odo" data-to="{n}"{sep} aria-hidden="true">{fmt(n)}</span>{unit_html}</p>\n'
-            f'          <p class="stat-copy">{E(caption)}</p>\n'
-            f'        </div>')
+def market(name, lead, rows):
+    items = '\n'.join(f'            <li><b>{E(n)}</b><span>{E(c)}</span></li>' for n, c in rows)
+    return f'''        <article class="gt-market">
+          <h3>{E(name)}</h3>
+          <p class="gt-big">{E(lead[0])}</p>
+          <p class="gt-big-copy">{E(lead[1])}</p>
+          <ul>
+{items}
+          </ul>
+        </article>'''
 
 
 def package(p):
@@ -63,46 +76,75 @@ def package(p):
       </article>'''
 
 
+def network():
+    lines, pulses, dots = [], [], []
+    for i, (a, b) in enumerate(LINKS):
+        x1, y1 = CITIES[a][:2]
+        x2, y2 = CITIES[b][:2]
+        # bend each line a little to one side
+        cx, cy = (x1 + x2) / 2 + (y2 - y1) * .12, (y1 + y2) / 2 - (x2 - x1) * .12
+        d = f'M{x1} {y1} Q{cx:.0f} {cy:.0f} {x2} {y2}'
+        lines.append(f'<path class="gt-line" style="--i:{i}" pathLength="100" d="{d}"/>')
+        pulses.append(f'<path class="gt-pulse" style="--i:{i}" pathLength="100" d="{d}"/>')
+    for i, (name, (x, y, dx, dy, anchor)) in enumerate(CITIES.items()):
+        dots.append(f'<g style="--i:{i}"><circle class="gt-ring" cx="{x}" cy="{y}" r="9"/>'
+                    f'<circle class="gt-dot" cx="{x}" cy="{y}" r="9"/>'
+                    f'<text x="{x + dx}" y="{y + dy}" text-anchor="{anchor}">{name}</text></g>')
+    return ('<svg class="gt-net" viewBox="0 0 650 540" role="img" aria-label="Stockholm, Copenhagen, Helsinki, '
+            'Amsterdam, Hamburg and Frankfurt connected to each other">\n          '
+            + '\n          '.join(lines + pulses + dots) + '\n        </svg>')
+
+
 def build():
-    title = 'Build Your Audience: Results and Packages | Alexandra Studio'
-    desc = ('Build your audience with Alexandra Studio: the Premium Package for IRL brand association visibility, '
-            'or the Audience Pilot to start your own podcast and newsletter.')
+    title = 'Break Into New Markets: The Nordics and DACH | Alexandra Studio'
+    desc = ('Alexandra Studio helps you break into new markets in the Nordics and the DACH region, '
+            'connecting Stockholm, Copenhagen, Helsinki, Amsterdam, Hamburg and Frankfurt.')
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebPage", "@id": SITE + PATH + '#webpage', "url": SITE + PATH, "name": title,
          "description": desc, "isPartOf": {"@id": f"{SITE}/#website"}, "about": {"@id": SITE + PATH + '#service'},
          "inLanguage": "en"},
-        {"@type": "Service", "@id": SITE + PATH + '#service', "name": "Build Your Audience",
-         "serviceType": "B2B audience building", "url": SITE + PATH,
+        {"@type": "Service", "@id": SITE + PATH + '#service', "name": "New Market Entry",
+         "serviceType": "B2B market entry", "url": SITE + PATH,
          "provider": {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "Alexandra Studio",
                       "url": SITE + '/'},
          "areaServed": [{"@type": "City", "name": "Stockholm"}, {"@type": "Place", "name": "Europe"}]},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Alexandra Studio", "item": SITE + '/'},
-            {"@type": "ListItem", "position": 2, "name": "Build Your Audience", "item": SITE + PATH}]}]}
+            {"@type": "ListItem", "position": 2, "name": "New Market Entry", "item": SITE + PATH}]}]}
 
-    stats = '\n'.join(stat(*s) for s in STATS)
     plans = '\n'.join(package(p) for p in PACKAGES)
-    items = '\n'.join(
-        f'        <li class="gt-item"><span class="gt-circle"><svg viewBox="0 0 24 24" fill="none" '
-        f'stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" '
-        f'aria-hidden="true">{icon}</svg></span><p>{E(text)}</p></li>' for text, icon in zip(SINGLE_ITEMS, ICONS))
-
-    page = head(title, desc, PATH, ld, css=('/gtm.css',)) + header() + f'''
+    markets = '\n'.join(market(*m) for m in MARKETS)
+    page = head(title, desc, PATH, ld, css=('/gtm.css?v=markets',)) + header() + f'''
 <main id="main" class="gt-page">
 
   <section class="gt-hero" aria-labelledby="gt-title">
     <div class="wrap">
-      <h1 class="gt-title" id="gt-title">Lead Generation Built on Conversations.</h1>
+      <h1 class="gt-title" id="gt-title">Helping you Break Into New Markets</h1>
+      <h2 class="gt-sub">The Nordics and The DACH Region</h2>
     </div>
   </section>
 
-  <section class="research gt-results" id="results" aria-label="Our results">
-    <div class="wrap research-grid">
-      <p class="research-lead">We built our own audience first. Now we build yours: we do the hard parts, you show up and be the host.</p>
-
-      <div class="stats gt-stats">
-{stats}
+  <section class="gt-stats" aria-label="Our numbers by market">
+    <div class="wrap">
+      <div class="gt-markets">
+{markets}
       </div>
+      <p class="gt-note">Figures as of December 2026. Run by our team and 12 agentic employees.</p>
+    </div>
+  </section>
+
+  <section class="gt-cities" aria-labelledby="cities-title">
+    <div class="wrap">
+      <h2 class="gt-h2" id="cities-title">Connecting your cities.</h2>
+      <div class="gt-map">
+        {network()}
+      </div>
+    </div>
+  </section>
+
+  <section class="gt-end">
+    <div class="wrap">
+      <a class="btn btn-black gt-cta" href="{CALENDLY}" target="_blank" rel="noopener">Land and Expand with Alexandra Studio</a>
     </div>
   </section>
 
@@ -111,18 +153,6 @@ def build():
       <h2 class="gt-h2" id="packages-title">Build Your Audience Packages.</h2>
       <div class="gt-plans">
 {plans}
-      </div>
-    </div>
-  </section>
-
-  <section class="gt-pick" id="items" aria-labelledby="items-title">
-    <div class="wrap">
-      <div class="gt-pick-box">
-        <h2 class="gt-pick-title" id="items-title">Or just the items you need.</h2>
-        <ul class="gt-items">
-{items}
-        </ul>
-        <a class="btn gt-btn-white" href="/contact.html">Contact us {ARROW}</a>
       </div>
     </div>
   </section>
