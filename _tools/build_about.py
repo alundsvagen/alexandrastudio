@@ -27,6 +27,7 @@ body = f'''
 <main id="main" class="pop">
   <div class="ab">
     <section class="ab-hero" aria-labelledby="ab-title">
+      <p class="eyebrow">About</p>
       <h1 id="ab-title">We turn cold email into real customer conversations.</h1>
       <p>I am Alexandra Grisanti, founder of Alexandra Studio. We don't believe in ads for B2B companies who want to grow. Ads waste money but Relationship Building, that grows businesses. The results: 1,600 newsletter subscribers, and 14 warm leads from one Build Day with zero ad spend.</p>
       {book}
@@ -34,13 +35,13 @@ body = f'''
     </section>
 
     <section class="ab-sec" aria-labelledby="beliefs-title">
-      <h2 id="beliefs-title">How do Companies Grow?</h2>
+      <h2 id="beliefs-title">How do Companies Grow? <span class="h-sub">Four things we believe.</span></h2>
       <ul class="ab-beliefs">{beliefs}</ul>
       <div class="ab-short"><iframe src="https://www.youtube-nocookie.com/embed/74WeKarBzIM?rel=0" title="A Hands-on Method for B2B SaaS marketing" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
     </section>
 
     <section class="ab-sec" aria-labelledby="channels-title">
-      <h2 id="channels-title">Warm Conversation Channels that bring me 5-15 leads every week.</h2>
+      <h2 id="channels-title">Warm Conversation Channels. <span class="h-sub">They bring me 5-15 leads every week.</span></h2>
       <div class="ab-cards">
         <a class="ab-card" href="https://stockholmgrowthfintech.substack.com/" {NEW}>
           <h3>Stockholm Growth &amp; Fintech</h3>
@@ -61,7 +62,7 @@ body = f'''
     </section>
 
     <section class="ab-offer pop-card" aria-labelledby="offer-title">
-      <h2 id="offer-title">Stop waiting, Get More Warm Conversations.</h2>
+      <h2 id="offer-title">Stop waiting. <span class="h-sub">Get More Warm Conversations.</span></h2>
       <p>B2B video content, lead generation and meetings, done for you.</p>
       <div class="ab-roles">
         <div><h3>You host</h3><p>You are the host of the video podcast, meeting and interviewing fintechs across Europe.</p></div>

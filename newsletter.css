@@ -1,0 +1,26 @@
+/* newsletter.html: our two channels. Builds on home.css, same shape as the homepage. */
+.nl-page{padding-bottom:var(--sect);text-align:center}
+.nl-hero .nl-intro{font-family:var(--f-ui);font-weight:500;font-size:clamp(17px,1.8vw,20px);line-height:1.5;color:var(--mute);margin:24px auto 0;max-width:34em}
+.nl-cta{margin-top:28px}
+.nl-sec{padding-top:var(--sect)}
+.nl-h2{font-family:var(--f-display);font-weight:400;font-size:clamp(32px,4.2vw,52px);line-height:1.2}
+.nl-why{list-style:none;display:grid;gap:40px;margin-top:48px}
+.nl-why li{border-top:1px solid var(--line);padding-top:24px}
+.nl-why h3,.nl-channel h3{font-family:var(--f-serif);font-weight:400;font-size:28px;line-height:1.15}
+.nl-why p,.nl-channel p{font-family:var(--f-sans);font-size:16px;line-height:1.55;color:var(--mute);max-width:30em;margin:14px auto 0}
+.nl-channels{display:grid;gap:24px;margin-top:48px}
+.nl-channel{background:var(--panel);border-radius:28px;padding:48px 28px;display:flex;flex-direction:column;align-items:center}
+.nl-channel p.nl-num{font-family:var(--f-ui);font-size:clamp(64px,8vw,96px);line-height:1;color:#000;margin-top:40px}
+.nl-channel p.nl-unit{margin-top:8px;color:var(--ink-2);font-weight:600}
+.nl-channel p.nl-readers{font-size:14px}
+.nl-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin-top:auto;padding-top:32px}
+.nl-line{border:1px solid #000;color:#000}
+.nl-read{flex-basis:100%;margin-top:10px;font-family:var(--f-sans);font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+.nl-box{padding:64px 24px}
+.nl-box h2{font-family:var(--f-display);font-weight:400;font-size:clamp(32px,4.2vw,52px)}
+.nl-white{margin-top:28px;background:#fff;color:#000}
+@media(min-width:900px){
+  .nl-why{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .nl-channels{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nl-channel{padding:64px 48px}
+}

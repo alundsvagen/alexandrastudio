@@ -55,11 +55,12 @@ def build():
     faq = '\n'.join(f'        <details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in FAQ)
     clients = ''.join(f'<li>{E(c)}</li>' for c in CLIENTS)
 
-    page = head(title, desc, PATH, ld, css=('/brand.css', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css')) + header() + f'''
+    page = head(title, desc, PATH, ld, css=('/brand.css?v=calm', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css')) + header() + f'''
 <main id="main" class="br-page pop">
 
   <section class="br-hero" aria-labelledby="br-title">
     <div class="wrap">
+      <p class="eyebrow">Brand</p>
       <h1 class="br-title" id="br-title">Visual Clarity matters.</h1>
       <p class="br-sub">One brand across every channel.</p>
     </div>
@@ -67,7 +68,7 @@ def build():
 
   <section class="br-sec">
     <div class="wrap br-split">
-      <h2 class="br-h2">Why brand consistency is important.</h2>
+      <h2 class="br-h2">Why brand consistency is important. <span class="h-sub">Your buyer meets you in pieces.</span></h2>
       <div class="br-copy">
         <p>Your buyer meets you in pieces: a post, an email, a podcast episode, a sales deck, your website. If each one looks and sounds different, they are hard to connect. If they match, people recognise you sooner, remember you and trust what you say.</p>
         <p>It affects revenue too. In <a href="{SURVEY}" target="_blank" rel="noopener">Lucidpress’s 2019 survey</a> of more than 200 organisations, respondents estimated that a consistently presented brand would lift revenue by 33% on average.</p>
@@ -86,7 +87,7 @@ def build():
 
   <section class="br-sec">
     <div class="wrap br-split">
-      <h2 class="br-h2">We keep your brand consistent.</h2>
+      <h2 class="br-h2">We keep your brand consistent. <span class="h-sub">On everything we create for you.</span></h2>
       <div class="br-copy">
         <p>When we create material for our clients, we keep it consistent with their brand. We use Claude Brand Systems to hold your colours, type, voice and claims in one place, so your content matches across your channels.</p>
       </div>
@@ -111,7 +112,7 @@ def build():
 
   <section class="br-sec">
     <div class="wrap br-split">
-      <h2 class="br-h2">Consistency beats perfection.</h2>
+      <h2 class="br-h2">Consistency beats perfection. <span class="h-sub">A simple brand, used the same way.</span></h2>
       <div class="br-copy">
         <p>A simple brand used the same way everywhere is easier to recognise than a clever one used now and then. You need a few clear decisions and the habit of using them.</p>
         <p>Keep the guidelines short enough to use: logo rules, colour codes, fonts and a few sample sentences that show your tone.</p>

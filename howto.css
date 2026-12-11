@@ -62,3 +62,15 @@
 .pop-card .ht-pkg-body{border-top:0;margin-top:0;padding:28px 10px 34px}
 .pop-card .ht-icon{color:#fff}
 .pop-card .ht-pkg h3,.ht-pkg.pop-card h3{font-size:24px;line-height:1.15}
+
+.ht-hero .ht-intro{font-family:var(--f-ui);font-weight:500;font-size:clamp(17px,1.8vw,20px);line-height:1.5;color:var(--mute);margin:24px auto 0;max-width:34em}
+.ht-cta{margin-top:28px}
+.ht-band{padding-top:clamp(56px,7vw,96px)}
+.ht-band-box{
+  min-height:320px;display:grid;place-items:center;text-align:center;padding:48px 24px;border-radius:28px;
+  background:#C9D8F6 url(/img/home/hero-gradient.webp) center/cover no-repeat;
+}
+.ht-band-box h2{font-family:var(--f-display);font-weight:400;font-size:clamp(30px,4.2vw,52px);line-height:1.2;max-width:14em;color:#000}
+.ht-start,.ht-packages{padding-top:var(--sect)}
+.ht-calls{padding-top:clamp(48px,6vw,80px)}
+.ht-page .ht-calls + .ht-packages{padding-top:var(--sect)}

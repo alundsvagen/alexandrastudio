@@ -57,14 +57,17 @@ LINKS = [('Stockholm', 'Helsinki'), ('Stockholm', 'Copenhagen'), ('Copenhagen', 
 
 
 def market(name, lead, rows):
-    items = '\n'.join(f'            <li><b>{E(n)}</b><span>{E(c)}</span></li>' for n, c in rows)
+    li = lambda part: '\n'.join(f'            <li><b>{E(n)}</b><span>{E(c)}</span></li>' for n, c in part)
+    top, rest = rows[:4], rows[4:]
+    more = (f'\n          <details class="gt-more"><summary>All figures</summary>\n          <ul>\n{li(rest)}\n          </ul></details>'
+            if rest else '')
     return f'''        <article class="gt-market{' pop-card' if 'DACH' in name else ''}">
           <h3>{E(name)}</h3>
           <p class="gt-big">{E(lead[0])}</p>
           <p class="gt-big-copy">{E(lead[1])}</p>
           <ul>
-{items}
-          </ul>
+{li(top)}
+          </ul>{more}
         </article>'''
 
 
@@ -126,22 +129,14 @@ def build():
         f'aria-hidden="true">{icon}</svg></span><p>{E(text)}</p></li>' for text, icon in zip(SINGLE_ITEMS, ICONS))
 
     markets = '\n'.join(market(*m) for m in MARKETS)
-    page = head(title, desc, PATH, ld, css=('/gtm.css?v=items', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css')) + header() + f'''
+    page = head(title, desc, PATH, ld, css=('/gtm.css?v=calm', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css')) + header() + f'''
 <main id="main" class="gt-page pop">
 
   <section class="gt-hero" aria-labelledby="gt-title">
     <div class="wrap">
+      <p class="eyebrow">Go-to-Market</p>
       <h1 class="gt-title" id="gt-title">Helping you Break Into New Markets</h1>
-      <h2 class="gt-sub">The Nordics and The DACH Region</h2>
-    </div>
-  </section>
-
-  <section class="gt-stats" aria-label="Our numbers by market">
-    <div class="wrap">
-      <div class="gt-markets">
-{markets}
-      </div>
-      <p class="gt-note">Figures as of December 2026. Run by our team and 12 agentic employees.</p>
+      <p class="gt-sub">The Nordics and The DACH Region</p>
     </div>
   </section>
 
@@ -154,6 +149,16 @@ def build():
     </div>
   </section>
 
+  <section class="gt-stats" aria-label="Our numbers by market">
+    <div class="wrap">
+      <h2 class="gt-h2">Two markets. <span class="h-sub">Where we can take you today.</span></h2>
+      <div class="gt-markets">
+{markets}
+      </div>
+      <p class="gt-note">Figures as of December 2026. Run by our team and 12 agentic employees.</p>
+    </div>
+  </section>
+
   <section class="gt-end">
     <div class="wrap">
       <a class="btn btn-black gt-cta" href="{CALENDLY}" target="_blank" rel="noopener">Land and Expand with Alexandra Studio</a>
@@ -162,7 +167,7 @@ def build():
 
   <section class="gt-packages" id="packages" aria-labelledby="packages-title">
     <div class="wrap">
-      <h2 class="gt-h2" id="packages-title">Build Your Audience Packages.</h2>
+      <h2 class="gt-h2" id="packages-title">Build Your Audience Packages. <span class="h-sub">Start with a pilot or go premium.</span></h2>
       <div class="gt-plans">
 {plans}
       </div>

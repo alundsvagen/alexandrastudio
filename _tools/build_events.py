@@ -293,7 +293,7 @@ def head(title, desc, canonical, og_image, ld, extra=''):
 {FONTS}
 <link rel="preconnect" href="https://images.lumacdn.com" />
 <link rel="stylesheet" href="/home.css" />
-<link rel="stylesheet" href="/events.css?v=wall" />
+<link rel="stylesheet" href="/events.css?v=calm" />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" />
 <link rel="stylesheet" href="/accent.css" />
 <link rel="stylesheet" href="/nav.css" />
@@ -471,6 +471,7 @@ def build_index():
 
   <section class="ev-hero" aria-labelledby="ev-title">
     <div class="wrap">
+      <p class="eyebrow">Events</p>
       <h1 class="hero-title" id="ev-title">Insider Events</h1>
       <div class="ev-box odo-scope">
         <p class="ev-box-num"><span class="sr-only">{SPRING_COUNT}</span><span class="odo" data-to="{SPRING_COUNT}" aria-hidden="true">{SPRING_COUNT}</span></p>
@@ -500,7 +501,7 @@ def build_index():
         </div>
       </article>
       <div class="ev-head ev-next">
-        <h2 class="sec-title">Next up in 2027:</h2>
+        <h2 class="sec-title">Next up in 2027. <span class="h-sub">Small rooms, by invitation.</span></h2>
         <p>Request to join on Luma. Every seat is approved by the host.</p>
       </div>
       <div class="ev-grid ev-grid-3">
@@ -511,7 +512,7 @@ def build_index():
 
   <section class="ev-section" aria-labelledby="people-title">
     <div class="wrap">
-      <h2 class="ev-people" id="people-title">The people we know.</h2>
+      <h2 class="ev-people" id="people-title">The people we know. <span class="h-sub">And can put in a room with you.</span></h2>
       <ul class="ev-numbers">
         <li class="pop-card"><b>1,568</b><span>newsletter subscribers</span></li>
         <li class="pop-card"><b>740</b><span>organisations reading</span></li>

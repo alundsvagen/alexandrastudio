@@ -62,33 +62,29 @@ def build():
             </div>
           </article>''' for p in PACKAGES)
 
-    page = head(title, desc, PATH, ld, css=('/howto.css', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css')) + header('/how-to.html') + f'''
+    page = head(title, desc, PATH, ld, css=('/howto.css?v=calm', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css')) + header('/how-to.html') + f'''
 <main id="main" class="ht-page pop">
 
   <section class="ht-hero" aria-labelledby="ht-title">
-    <div class="wrap"><h1 class="ht-title" id="ht-title">How to Meet Your Buyers.</h1></div>
-  </section>
-
-  <section class="growth ht-growth" aria-labelledby="growth-title">
-    <div class="growth-wrap">
-      <div class="growth-box">
-        <div class="growth-shade" aria-hidden="true"></div>
-        <div class="growth-body">
-          <h2 id="growth-title">Your own show, with your buyers as guests</h2>
-          <div class="growth-row"><p>It’s easier to start a conversation with an invitation than with a pitch.</p><a class="btn btn-blue" href="https://calendly.com/alexandra-alexandrastudio/30min" target="_blank" rel="noopener">Book a Call</a></div>
-        </div>
-      </div>
+    <div class="wrap">
+      <p class="eyebrow">How to Grow</p>
+      <h1 class="ht-title" id="ht-title">How to Meet Your Buyers.</h1>
+      <p class="ht-intro">It’s easier to start a conversation with an invitation than with a pitch.</p>
+      <a class="btn btn-black ht-cta" href="{CALENDLY}" target="_blank" rel="noopener">Book a Call</a>
     </div>
   </section>
 
-  <section class="ht-start" aria-labelledby="start-title">
-    <div class="wrap"><h2 class="ht-h2 ht-center" id="start-title">How it works.</h2></div>
+  <section class="ht-band" aria-labelledby="growth-title">
+    <div class="wrap"><div class="ht-band-box"><h2 id="growth-title">Your own show, with your buyers as guests.</h2></div></div>
   </section>
 
-  <section class="calls ht-calls" aria-labelledby="rank-title">
+  <section class="ht-start" aria-labelledby="start-title">
+    <div class="wrap"><h2 class="ht-h2 ht-center" id="start-title">How it works. <span class="h-sub">From stranger to sales conversation.</span></h2></div>
+  </section>
+
+  <section class="calls ht-calls" aria-labelledby="start-title">
     <div class="wrap calls-grid">
       <div class="calls-text">
-        <h2 class="calls-title" id="rank-title">From stranger to sales conversation</h2>
         <p class="calls-lead">It’s how we meet people ourselves, through our own newsletter and podcast. Now we build it for you.</p>
         {numbered(['You name the people you want to meet', 'We set up your show and invite them as guests', 'You host the conversation, we record, edit and publish it', 'You follow up with a relationship already started'])}
         <a class="btn btn-green" href="{CALENDLY}" target="_blank" rel="noopener">Book a Call</a>
@@ -101,7 +97,7 @@ def build():
 
   <section class="ht-packages" aria-labelledby="packages-title">
     <div class="wrap">
-      <h2 class="ht-h2" id="packages-title">Start with a 3-month pilot.</h2>
+      <h2 class="ht-h2" id="packages-title">Start with a 3-month pilot. <span class="h-sub">Then add only what you need.</span></h2>
       <p class="ht-sub">Or choose another package, or just the items you need.</p>
       <p class="ht-lead">Every package starts with who you want to reach, so the time you spend is with potential customers.</p>
       <div class="ht-pkgs">{pkgs}
@@ -112,7 +108,7 @@ def build():
   <section class="calls ht-calls" aria-labelledby="measure-title">
     <div class="wrap calls-grid">
       <div class="calls-text">
-        <h2 class="calls-title" id="measure-title">What you can measure.</h2>
+        <h2 class="calls-title" id="measure-title">What you can measure. <span class="h-sub">Marketing should make you money.</span></h2>
         <p class="calls-lead">Marketing should make you money, not only cost it. These are the numbers we follow:</p>
         {numbered(['Conversations recorded with potential customers', 'Follow-up meetings booked', 'Newsletter subscribers from your target companies', 'Companies and decision makers reached on LinkedIn'])}
         <a class="btn btn-green" href="/roi.html">See How We Measure</a>

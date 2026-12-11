@@ -106,3 +106,14 @@
   .gt-markets{grid-template-columns:repeat(2,minmax(0,1fr))}
   .gt-market{padding:44px 40px}
 }
+
+/* calmer layout */
+.gt-hero .gt-sub{font-family:var(--f-ui);font-weight:500;font-size:clamp(17px,1.8vw,20px);line-height:1.5;color:var(--mute);margin:24px auto 0;max-width:34em}
+.gt-cities{padding-top:clamp(56px,7vw,96px)}
+.gt-cities .gt-h2{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+.gt-stats,.gt-end,.gt-packages,.gt-pick{padding-top:var(--sect)}
+.gt-markets{align-items:start}
+.gt-markets h3{font-size:28px}
+.gt-big{font-size:clamp(56px,7vw,88px)}
+.gt-more summary{cursor:pointer;font-family:var(--f-ui);font-weight:600;font-size:15px;padding:16px 0 4px;border-top:1px solid rgba(0,0,0,.14)}
+.gt-more ul{margin-top:8px}

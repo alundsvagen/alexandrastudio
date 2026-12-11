@@ -30,3 +30,41 @@ header.hd .hd-in .hd-nav a:hover,header.hd .hd-in .hd-nav a[aria-current="page"]
   header.hd .hd-trending{display:inline}
 }
 @media(min-width:1280px){header.hd .hd-in .hd-nav{left:calc((100% - 1280px)/2 + 20px)}}
+
+/* ---------- breathing room on inner pages (homepage keeps its own layout) ---------- */
+body .pop{--sect:clamp(96px,11vw,144px)}
+body .ht-hero,body .gt-hero,body .br-hero,body .ev-hero,body .nl-hero,body .db-hero,body .ct-hero,body .ab-hero:not(.ab-end){padding-top:clamp(64px,9vw,128px)}
+body .pop h1.ht-title,body .pop h1.gt-title,body .pop h1.br-title,body .pop h1.hero-title,body .pop h1.nl-title,body .pop .ab h1{
+  font-size:clamp(38px,5.4vw,66px);line-height:1.14;max-width:15em;margin-inline:auto;
+}
+body .pop .ev-hero h1{margin-bottom:12px}
+body .ep.gd{padding-top:clamp(32px,5vw,72px)}
+body main .page-title,body main .page-hero{margin-top:clamp(40px,7vw,96px)}
+body main .page-title{padding-bottom:clamp(16px,3vw,40px)}
+body main .page-title h1{font-size:clamp(36px,5vw,60px)}
+
+/* ---------- one text hierarchy for every page ----------
+   1 pill label · 2 headline · 3 section title in black with a grey line under it
+   · 4 card title · 5 quiet body text. Modelled on our own slide decks. */
+#main h1:not(#hero-title),#main h2,#main h3{font-family:'DM Sans',system-ui,-apple-system,sans-serif;font-weight:500;text-wrap:balance;text-transform:none}
+body #main h1:not(#hero-title){font-size:clamp(44px,6.6vw,84px);line-height:1.05;letter-spacing:-.04em;max-width:13em;margin-inline:auto}
+body #main .post h1,body #main.gd h1.ep-title,body #main .ep-title{font-size:clamp(36px,4.8vw,60px);margin-inline:0}
+body #main h2{font-size:clamp(30px,3.6vw,46px);line-height:1.14;letter-spacing:-.03em}
+body #main h3{font-size:clamp(20px,1.9vw,23px);line-height:1.3;letter-spacing:-.012em}
+#main .h-sub{display:block;color:#8a8781}
+#main .pop-card .h-sub{color:rgba(255,255,255,.72)}
+body #main .sec-title{color:#000}
+body #main #past-title + p,body #main h2.page-title-sub{
+  font-family:'DM Sans',system-ui,sans-serif;font-weight:500;font-size:clamp(22px,2.4vw,30px);line-height:1.3;letter-spacing:-.02em;color:#8a8781;margin-top:8px;
+}
+#main .eyebrow{
+  display:inline-block;margin:0 0 24px;padding:7px 14px;border:1px solid rgba(0,0,0,.16);border-radius:999px;
+  font-family:'DM Sans',system-ui,sans-serif;font-size:12px;font-weight:600;line-height:1.2;letter-spacing:.09em;text-transform:uppercase;color:#4a4844;
+}
+body #main.ct-page h2{font-size:clamp(24px,2.6vw,32px)}
+#main .gt-stats .gt-h2{margin-bottom:40px}
+#main .calls-text .calls-title + p,#main .ht-packages .ht-h2 ~ p,#main .ht-packages .ht-h2 ~ h3{font-family:'DM Sans',system-ui,sans-serif;font-size:16px;font-weight:400;line-height:1.55;letter-spacing:0;color:#6b6965;text-transform:none;max-width:34em}
+#main .ht-packages .ht-h2 ~ h3{margin-top:20px;margin-bottom:4px}
+#main .ht-packages .ht-h2 ~ p{margin-top:0}
+@media(max-width:700px){body #main .ab-hero p:not(.eyebrow){font-size:16px;line-height:1.55}}
+#main .ht-packages .ht-h2 + p{margin-top:20px}

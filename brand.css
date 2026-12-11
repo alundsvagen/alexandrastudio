@@ -44,3 +44,5 @@
   .br-three{grid-template-columns:repeat(3,minmax(0,1fr))}
   .br-page .br-pillars{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
+
+.br-hero .br-sub{font-family:var(--f-ui);font-weight:500;font-size:clamp(17px,1.8vw,20px);line-height:1.5;color:var(--mute);margin:24px auto 0;max-width:34em}

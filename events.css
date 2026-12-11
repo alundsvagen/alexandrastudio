@@ -268,3 +268,8 @@
   .ev-wall{grid-auto-rows:250px}
   .ev-star{grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:48px;padding:28px 48px 28px 28px}
 }
+
+/* calmer events index */
+.pop .ev-box{margin-top:36px}
+.pop .ev-section{padding-top:var(--sect)}
+.pop .ev-hero + .ev-section{padding-top:clamp(56px,7vw,96px)}
