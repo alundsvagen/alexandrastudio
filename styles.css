@@ -303,6 +303,8 @@ a.card:active{transform:scale(.995)}
 .statement{max-width:70ch;margin-bottom:28px}
 .statement h2{font-size:1.375rem;line-height:1.25;margin-bottom:.6rem}
 .statement p{font-size:1.0625rem;line-height:1.6;color:var(--ink)}
+.statement p + p{margin-top:.8rem}
+.statement a{text-decoration:underline;text-underline-offset:3px}
 
 /* blue newsletter cards (b2bleadership) */
 .verticals.newsletters .vertical{background:var(--blue);justify-content:flex-start;gap:.9rem;min-height:200px;transition:background .2s ease}
