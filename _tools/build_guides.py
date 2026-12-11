@@ -388,7 +388,7 @@ conf = dict(
         '<h2 id="calendar">The 2027 fintech conference calendar</h2>',
         '<p>Dates as published by the organisers on 10 November 2026. Check the official sites before you book travel.</p>',
         table(['Event', 'When', 'Where', 'Why it matters'], [(f'<b>{a}</b>', b, c, d) for a, b, c, d in cal]),
-        '<p>Our own invite-only rooms in Stockholm before the spring season: the <a href="/events/end-of-year-tech-demo-2026.html">End of Year Tech Demo</a> on 15 December 2026, the <a href="/events/vc-founder-dinner.html">VC Founder Dinner</a> on 26 January 2027 and the Post Tech Arena VIP Dinner on 4 February 2027. See <a href="/insider-events.html">Insider Events</a>.</p>',
+        '<p>Our own invite-only rooms in Stockholm before the spring season: the <a href="/events/end-of-year-tech-demo-2026.html">End of Year Town Hall</a> on 15 December 2026, the <a href="/events/vc-founder-dinner.html">VC Founder Dinner</a> on 26 January 2027 and the Post Tech Arena VIP Dinner on 4 February 2027. See <a href="/insider-events.html">Insider Events</a>.</p>',
         '<h2 id="which">Which fintech marketing conference should you pick in 2027?</h2>',
         '<ul>'
         '<li><b>To meet Nordic banks:</b> Stockholm Fintech Week, Nordic Fintech Week and the Nordic Fintech Summit. Smaller crowds and more bank people per square metre.</li>'
@@ -607,7 +607,7 @@ hack = dict(
         li_cards(apis[:12]),
         '<p>More in the <a href="/fintech-company/">company profiles</a> and the <a href="/fintech-companies/regtech.html">regtech</a> and <a href="/fintech-companies/payments.html">payments</a> lists.</p>',
         '<h2 id="hackathons-2027">API and bank hackathons in Stockholm in 2027</h2>',
-        '<p>We run build days and builder nights with partners who bring their APIs. Upcoming rooms are on <a href="/insider-events.html#upcoming">Insider Events</a>, starting with the End of Year Tech Demo on 15 December 2026. If you want to co-host a build day on your API, with banks in the room, talk to us.</p>',
+        '<p>We run build days and builder nights with partners who bring their APIs. Upcoming rooms are on <a href="/insider-events.html#upcoming">Insider Events</a>, starting with the End of Year Town Hall on 15 December 2026. If you want to co-host a build day on your API, with banks in the room, talk to us.</p>',
     ],
     faqs=[
         ('What is a bank hackathon?',

@@ -55,8 +55,8 @@ def build():
     faq = '\n'.join(f'        <details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in FAQ)
     clients = ''.join(f'<li>{E(c)}</li>' for c in CLIENTS)
 
-    page = head(title, desc, PATH, ld, css=('/brand.css',)) + header() + f'''
-<main id="main" class="br-page">
+    page = head(title, desc, PATH, ld, css=('/brand.css', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css')) + header() + f'''
+<main id="main" class="br-page pop">
 
   <section class="br-hero" aria-labelledby="br-title">
     <div class="wrap">
@@ -101,7 +101,7 @@ def build():
   <section class="br-sec">
     <div class="wrap br-three">
       {img(TALL[0], 'br-photo')}
-      <div class="br-clients">
+      <div class="br-clients pop-card">
         <p>Brands we have designed and companies we have worked with</p>
         <ul>{clients}</ul>
       </div>

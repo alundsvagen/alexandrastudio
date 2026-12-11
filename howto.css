@@ -55,3 +55,10 @@
   .ht-pkgs{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
   .ht-pkg:last-child .ht-pkg-body{padding-right:40px}
 }
+
+/* blue package cards */
+.ht-pkg.pop-card{padding:16px 16px 0}
+.ht-pkg.pop-card .ht-card{max-width:100%;border-radius:26px}
+.pop-card .ht-pkg-body{border-top:0;margin-top:0;padding:28px 10px 34px}
+.pop-card .ht-icon{color:#fff}
+.pop-card .ht-pkg h3,.ht-pkg.pop-card h3{font-size:24px;line-height:1.15}

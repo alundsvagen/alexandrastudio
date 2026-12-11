@@ -1,0 +1,20 @@
+/* Shared accent from the Thought Leadership page: heavy rounded headlines and
+   blue cards, used on top of the quieter homepage style. Add the Plus Jakarta
+   Sans stylesheet before this file. */
+:root{--pop:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;--pop-blue:#548BF7}
+
+.pop h1,.pop h2,
+.pop .ht-pkg h3,.pop .br-title,.pop .gt-title,.pop .ab h1,.pop .ab h2{
+  font-family:var(--pop);font-weight:800;letter-spacing:-.035em;line-height:1.1;
+}
+.pop .gt-sub,.pop .br-sub{font-family:var(--pop);font-weight:800;letter-spacing:-.02em;color:#000}
+
+.pop .pop-card{background:var(--pop-blue);color:#fff;border-radius:38px;border-color:transparent}
+.pop .pop-card h2,.pop .pop-card h3,.pop .pop-card p,.pop .pop-card li,.pop .pop-card b,.pop .pop-card span{color:#fff}
+.pop .pop-card h3{font-family:var(--pop);font-weight:800;letter-spacing:-.03em}
+.pop .pop-card li{border-color:rgba(255,255,255,.35)}
+.pop .pop-card li::before{background:currentColor}
+
+/* card headings follow the same bold face */
+.pop .gt-market h3,.pop .br-card h3,.pop .ab h3,.pop .br-clients ul{font-family:var(--pop);font-weight:800;letter-spacing:-.03em}
+.pop .ht-hero{padding-bottom:28px}

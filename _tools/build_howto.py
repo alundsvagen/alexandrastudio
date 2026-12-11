@@ -51,7 +51,7 @@ def build():
             {"@type": "ListItem", "position": 2, "name": "How to Meet Your Buyers", "item": SITE + PATH}]}]}
 
     pkgs = ''.join(f'''
-          <article class="ht-pkg" id="{p['key']}">
+          <article class="ht-pkg pop-card" id="{p['key']}">
             <img class="ht-card" src="{p['img']}" alt="" width="{p['w']}" height="{p['h']}" loading="lazy" decoding="async" />
             <div class="ht-pkg-body">
               {svg(p['icon'])}
@@ -62,8 +62,8 @@ def build():
             </div>
           </article>''' for p in PACKAGES)
 
-    page = head(title, desc, PATH, ld, css=('/howto.css',)) + header('/how-to.html') + f'''
-<main id="main" class="ht-page">
+    page = head(title, desc, PATH, ld, css=('/howto.css', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css')) + header('/how-to.html') + f'''
+<main id="main" class="ht-page pop">
 
   <section class="ht-hero" aria-labelledby="ht-title">
     <div class="wrap"><h1 class="ht-title" id="ht-title">How to Meet Your Buyers.</h1></div>

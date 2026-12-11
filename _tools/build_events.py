@@ -16,29 +16,51 @@ SPRING_COUNT = 16
 
 E = html.escape
 
+CDN = 'https://res.cloudinary.com/dxhph3qls/image/upload/'
+# (src, alt text, layout class). "tall" spans two rows, "wide" two columns.
+WALL_TOP = [
+    ('/img/events/build-day-1.webp', 'Three builders working at a laptop at the Embedded Finance Build Day', 'tall'),
+    (CDN + 'v1788175238/ANS00770_1_feqsfj.png', 'Teams presenting to a room at a Stockholm fintech event', 'wide'),
+    ('/img/events/build-day-3.webp', 'Guests with a drink at the Build Day', ''),
+    ('/img/events/build-day-6.webp', 'A participant talking through an idea at a table', 'tall'),
+    ('/img/events/build-day-2.webp', 'A team sitting together at the Build Day', ''),
+    (CDN + 'v1788176105/DSCF2293_1_t8fi6r.png', 'A speaker presenting to the room', ''),
+    ('/img/events/build-day-4.webp', 'A discussion around a meeting table', ''),
+    (CDN + 'v1788172083/ANS00201_1_o2lc5h.png', 'Guests mingling at a fintech event in Stockholm', 'wide'),
+]
+WALL_BOTTOM = [
+    (CDN + 'v1788175826/DSCF2238_1_qcjaot.png', 'An audience listening to a talk', 'wide'),
+    (CDN + 'v1788176088/ANS00799_1_lxwsnw.png', 'Alexandra Grisanti at a fintech event', 'tall'),
+    ('/img/events/build-day-5.webp', 'Teams presenting their prototypes', ''),
+    (CDN + 'v1788174467/ANS00706_1_keiawi.png', 'Builders and financial-industry teams working together', 'wide'),
+    ('/img/events/gathering-2.webp', 'Two hosts opening the evening', ''),
+    ('/img/events/gathering-3.webp', 'Guests laughing together', ''),
+    (CDN + 'v1788173264/ANS00064_1_tlbd9i.png', 'Guests at an Alexandra Studio event', 'wide'),
+    ('/img/events/gathering-1.webp', 'Guests talking at an evening event', ''),
+]
+
 # --------------------------------------------------------------------------
 # Events. Times are Stockholm time with the UTC offset (+01:00 winter, +02:00 summer).
 # --------------------------------------------------------------------------
 EVENTS = [
   # ---------------- upcoming ----------------
   dict(
-    slug='end-of-year-tech-demo-2026', status='upcoming',
-    title='End of Year Tech Demo 2026', luma='https://luma.com/5oziemqf',
-    cover='/uploads/1z/9b78c58d-f6ce-4968-9129-a3383d4b9729.png',
-    start='2026-12-15', end=None, reg_close='2026-12-01T23:59:59+01:00',
-    date_label='Tuesday 15 December 2026', short_date='15 Dec 2026', reg_label='Tuesday 1 December 2026',
-    venue_name='Kungsträdgården', venue='Kungsträdgården, Stockholm. The exact address is shared with approved guests.',
-    hosts=['Alexandra Grisanti'], presented='Operator Network', views=204,
-    seo_title='End of Year Tech Demo 2026, Stockholm | Insider Events',
-    meta='An invite-only demo night in Stockholm closing 2026: live product demos for a SaaS and fintech executive network of operators and investors.',
-    dek="The Operator Network closes 2026 with live demos: what Stockholm's builders shipped this year, shown to the executives, operators and investors who will use, buy or back it.",
+    slug='end-of-year-tech-demo-2026', status='upcoming', waitlist=True,
+    title='End of Year Town Hall 2026', luma='https://luma.com/5oziemqf',
+    cover='/img/events/town-hall-2026.webp',
+    start='2026-12-15T17:30:00+01:00', end='2026-12-15T19:30:00+01:00',
+    date_label='Tuesday 15 December 2026 · 17:30–19:30', short_date='15 Dec 2026',
+    venue_name='Sveavägen', venue='Sveavägen, Stockholm. The exact address is shared with approved guests.',
+    hosts=['Alexandra Grisanti', 'Alva Erlandsson', 'Stephan van Calker', 'Klas Bratteby', 'Jonas Laeben', 'Kajsa Lundborg'],
+    presented='Operator Network', views=204,
+    seo_title='End of Year Town Hall 2026, Stockholm | Insider Events',
+    meta='An end-of-year town hall in Stockholm on 15 December 2026 for SaaS founders, operators and investors: short company presentations and a panel on 2027.',
+    dek='SaaS founders, operators and investors close the year together: short company presentations and a panel on what comes next.',
     body=[
       ('h2', 'What it is'),
-      ('p', 'Insider Events are the rooms of the Operator Network, a hands-on executive network for getting in, getting seen and getting heard by the industry. The End of Year Tech Demo is the year-end edition, built around working products rather than slides.'),
-      ('h2', "Who it's for"),
-      ('p', 'Founders and product, engineering and go-to-market leads with something live to show, and the SaaS and fintech executives, operators and investors who want to see it first. The guest list is kept small so every demo gets a real conversation afterwards.'),
+      ('p', 'An end-of-year gathering for Stockholm’s tech scene. Each presenting company gets five minutes, followed by a panel on what happened in 2026 and what SaaS companies should prepare for in 2027.'),
       ('h2', 'How to join'),
-      ('p', 'Every seat is approved by the host, Alexandra Grisanti. Request to join on Luma at least two weeks before the event; registration closes on {reg}. Approved guests receive the exact address in Stockholm and the details for the evening.'),
+      ('p', 'The room is full and there is a waitlist on Luma. Approved guests receive the exact address and the details for the evening.'),
     ]),
   dict(
     slug='vc-founder-dinner', status='upcoming',
@@ -81,6 +103,22 @@ EVENTS = [
     ]),
 
   # ---------------- previous ----------------
+  dict(
+    slug='team-update-embedded-finance-build-day-recap', status='past', online=True,
+    title='Team Update: Embedded Finance Build Day Recap', short='Build Day Recap', luma='https://luma.com/9m65l0o2',
+    cover='/img/events/build-day-recap.webp',
+    start='2026-12-11T12:00:00+01:00', end=None,
+    date_label='Friday 11 December 2026', short_date='11 Dec 2026',
+    venue_name='Google Meet', venue='Online, on Google Meet',
+    hosts=['Alexandra Grisanti', 'Niklas', 'Orjiugo Prince Victor', 'Avinash Ranganath'],
+    presented='Operator Network', went=None, with_text='With the Build Day teams',
+    seo_title='Team Update: Embedded Finance Build Day Recap | Insider Events',
+    meta='The online follow-up to the Embedded Finance Build Day: the teams on what they built, their reflections since and where they see a market.',
+    dek='The Build Day teams came back together online to share what they built, what they have learned since and where they see a market.',
+    body=[
+      ('h2', 'The follow-up'),
+      ('p', 'A recap for Build Day participants and anyone interested in financial technology, following the <a href="/events/embedded-finance-build-day.html">Embedded Finance Build Day</a> in August.'),
+    ]),
   dict(
     slug='embedded-finance-build-day', status='past',
     title='Embedded Finance Build Day', luma='https://luma.com/iu1vjsov',
@@ -206,7 +244,12 @@ FAVICON = re.search(r'<link rel="icon"[^>]+>', INDEX).group(0)
 
 ORG = {"@id": f"{SITE}/#organization"}
 
+def absolute(src):
+    return SITE + src if src.startswith('/') else src
+
 def img(path, w):
+    if path.startswith('/img/'):
+        return path
     return LUMA_IMG.format(w=w, path=path)
 
 ICON_EYE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>'
@@ -250,7 +293,9 @@ def head(title, desc, canonical, og_image, ld, extra=''):
 {FONTS}
 <link rel="preconnect" href="https://images.lumacdn.com" />
 <link rel="stylesheet" href="/home.css" />
-<link rel="stylesheet" href="/events.css" />
+<link rel="stylesheet" href="/events.css?v=wall" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" />
+<link rel="stylesheet" href="/accent.css" />
 <link rel="stylesheet" href="/nav.css" />
 </head>
 
@@ -280,12 +325,16 @@ def card_title(ev):
     return ev.get('short') or ev['title']
 
 def countdown_pill(ev):
+    if ev.get('waitlist'):
+        return f'<span class="ev-pill" aria-hidden="true">{ICON_CLOCK}<span>Full · Waitlist</span></span>'
     if ev.get('reg_close'):
         return (f'<span class="ev-pill" data-countdown data-close="{ev["reg_close"]}" aria-hidden="true">'
                 f'{ICON_CLOCK}<span class="ev-pill-label">Closes in</span><span data-out>…</span></span>')
     return f'<span class="ev-pill" aria-hidden="true">{ICON_CLOCK}<span>Date to be announced</span></span>'
 
 def reg_left(ev):
+    if ev.get('waitlist'):
+        return f'<span class="ev-reg">{ICON_TICKET}<span>Join the waitlist</span></span>'
     attrs = ''
     if ev.get('start'): attrs += f' data-start="{ev["start"]}"'
     if ev.get('reg_close'): attrs += f' data-close="{ev["reg_close"]}"'
@@ -325,7 +374,7 @@ def past_card(ev, heading='h3'):
             <span class="ev-tag">Past event</span>
           </div>
           <div class="ev-body">
-            <p class="ev-meta">{E(ev["short_date"])} · Stockholm</p>
+            <p class="ev-meta">{E(ev["short_date"])} · {"Online" if ev.get("online") else "Stockholm"}</p>
             <{heading}>{E(card_title(ev))}</{heading}>
             <div class="ev-row">{went(ev)}</div>
           </div>
@@ -339,10 +388,12 @@ def event_ld(ev):
            "address": {"@type": "PostalAddress", "addressLocality": "Stockholm", "addressCountry": "SE"}}
     if ev.get('street'): loc['address']['streetAddress'] = ev['street']
     if ev.get('postal'): loc['address']['postalCode'] = ev['postal']
+    if ev.get('online'):
+        loc = {"@type": "VirtualLocation", "url": ev['luma']}
     d = {"@type": "Event", "@id": f"{SITE}{url(ev)}#event", "name": ev['title'], "description": ev['meta'],
-         "url": f"{SITE}{url(ev)}", "image": [img(ev['cover'], 600)],
+         "url": f"{SITE}{url(ev)}", "image": [absolute(img(ev['cover'], 600))],
          "eventStatus": "https://schema.org/EventScheduled",
-         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+         "eventAttendanceMode": "https://schema.org/" + ("Online" if ev.get('online') else "Offline") + "EventAttendanceMode",
          "location": loc,
          "organizer": [ORG, {"@type": "Organization", "name": ev['presented'].split(',')[0]}]
                       + [{"@type": "Person", "name": h} for h in ev['hosts']],
@@ -402,16 +453,21 @@ def build_index():
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip_tags(a)}} for q, a in FAQ]},
     ] + [event_ld(e) for e in PAST + [u for u in UPCOMING if u.get('start')]]
     ld = {"@context": "https://schema.org", "@graph": graph}
-    og = img(UPCOMING[0]['cover'], 600)
+    og = absolute(img(UPCOMING[0]['cover'], 600))
 
-    up_cards = '\n'.join(upcoming_card(e) for e in UPCOMING)
+    star = UPCOMING[0]
+    up_cards = '\n'.join(upcoming_card(e) for e in UPCOMING[1:])
+    network = re.search(r'<section class="network".*?</section>', INDEX, re.S).group(0)
+    wall = lambda shots: '\n'.join(
+        f'        <figure class="{c}"><img src="{src}" alt="{E(alt)}" loading="lazy" decoding="async" /></figure>'
+        for src, alt, c in shots)
     faq_html = '\n'.join(f'''        <details>
           <summary>{E(q)}</summary>
           <p>{a}</p>
         </details>''' for q, a in FAQ)
     past_cards = '\n'.join(past_card(e) for e in PAST)
     page = head(title, desc, canonical, og, ld) + f'''
-<main id="main">
+<main id="main" class="pop">
 
   <section class="ev-hero" aria-labelledby="ev-title">
     <div class="wrap">
@@ -423,41 +479,28 @@ def build_index():
     </div>
   </section>
 
-  <section class="ev-circuit" aria-labelledby="circuit-title">
+  <section class="ev-section">
     <div class="wrap">
-      <div class="ev-circuit-head">
-        <h2 class="ev-circuit-kicker" id="circuit-title">Ready-Made Growth Circuit</h2>
-        <p class="ev-circuit-big"><span>The audience is here.</span> <span>Are you ready to host the room?</span></p>
-        <p class="ev-circuit-lead">Our clients get deep access to hosting, speaking and visibility in industry-specific, highly curated rooms. No audience to build, no venue to book, no guest list to chase: the rooms already run, the right people already come, and your company takes the host's chair.</p>
-      </div>
-      <ol class="ev-pillars">
-        <li>
-          <span class="ev-pillar-n">01</span>
-          <h3>Host the room</h3>
-          <p>Your brand on the invitation. We bring the guest list: founders, executives and buyers from your industry, hand-picked and approved one by one.</p>
-        </li>
-        <li>
-          <span class="ev-pillar-n">02</span>
-          <h3>Take the stage</h3>
-          <p>Open the conversation, sit on the panel or demo your product to a room that came to listen, not a conference hall full of people who came to sell.</p>
-        </li>
-        <li>
-          <span class="ev-pillar-n">03</span>
-          <h3>Get seen after</h3>
-          <p>Every room becomes clips, posts, newsletter features and warm introductions, so the people who weren't there hear about it too.</p>
-        </li>
-      </ol>
-      <div class="ev-circuit-actions">
-        <a class="btn btn-sky" href="https://calendly.com/alexandra-alexandrastudio/30min" target="_blank" rel="noopener">Host a room with us</a>
-        <a class="ev-circuit-link" href="#upcoming">See the upcoming rooms</a>
+      <div class="ev-wall">
+{wall(WALL_TOP)}
       </div>
     </div>
   </section>
 
   <section class="ev-section" id="upcoming" aria-labelledby="up-title">
     <div class="wrap">
-      <div class="ev-head">
-        <h2 class="sec-title" id="up-title">Upcoming Events:</h2>
+      <article class="ev-star pop-card">
+        <img src="{img(star["cover"], 600)}" alt="Poster for {E(star["title"])}" width="800" height="800" decoding="async" />
+        <div>
+          <p class="ev-star-meta">Tuesday 15 December · 17:30–19:30 · Sveavägen, Stockholm</p>
+          <h2 id="up-title">{E(star["title"])}</h2>
+          <p>{E(star["dek"])}</p>
+          <p class="ev-star-note">The room is full. Join the waitlist.</p>
+          <a class="btn btn-black" href="{star["luma"]}" target="_blank" rel="noopener">Join the waitlist on Luma {ARROW}</a>
+        </div>
+      </article>
+      <div class="ev-head ev-next">
+        <h2 class="sec-title">Next up in 2027:</h2>
         <p>Request to join on Luma. Every seat is approved by the host.</p>
       </div>
       <div class="ev-grid ev-grid-3">
@@ -466,29 +509,36 @@ def build_index():
     </div>
   </section>
 
-  <section class="ev-section" id="previous" aria-labelledby="past-title">
+  <section class="ev-section" aria-labelledby="people-title">
     <div class="wrap">
-      <div class="ev-head">
-        <h2 class="sec-title" id="past-title">Previous Events:</h2>
-        <p>Rooms we have already run in Stockholm in 2026.</p>
-      </div>
-      <div class="ev-grid ev-grid-4">
-{past_cards}
+      <h2 class="ev-people" id="people-title">The people we know.</h2>
+      <ul class="ev-numbers">
+        <li class="pop-card"><b>1,568</b><span>newsletter subscribers</span></li>
+        <li class="pop-card"><b>740</b><span>organisations reading</span></li>
+        <li class="pop-card"><b>80+</b><span>meetings in the last 3 months</span></li>
+      </ul>
+    </div>
+  </section>
+
+  {network}
+
+  <section class="ev-section">
+    <div class="wrap">
+      <div class="ev-wall">
+{wall(WALL_BOTTOM)}
       </div>
     </div>
   </section>
 
-  <section class="ev-section" aria-labelledby="about-title">
+  <section class="ev-section" id="previous" aria-labelledby="past-title">
     <div class="wrap">
-      <div class="ev-about">
-        <h2 id="about-title">A SaaS and fintech executive network, in the room.</h2>
-        <div>
-          <p>Insider Events are the invite-only rooms of the <a href="https://theoperatornetwork.se/" target="_blank" rel="noopener">Operator Network</a>, run by Alexandra Studio: dinners, demo nights, CMO and CFO breakfasts and build days for founders, executives, operators and investors in Stockholm. Every guest list is built by hand and kept small enough for one conversation.</p>
-          <p>The thread through all of them is operator-led growth: advice, introductions and investment from people who have built and scaled companies themselves. See every room we have run in the <a href="/alexandra-studio-track-record.html">track record</a>, or read why we choose <a href="/how-alexandra-studio-works.html#compare">rooms over booths</a>.</p>
-          <p class="sv" lang="sv">Insider Events är Operator Networks slutna träffar i Stockholm för grundare, chefer och investerare inom SaaS och fintech. Ett exekutivt nätverk kring operator-led growth och investeringar i Sverige: middagar, demokvällar och rundabordssamtal där de som bygger, säljer och investerar sitter vid samma bord.</p>
-        </div>
+      <div class="ev-head">
+        <h2 class="sec-title" id="past-title">Previous Events:</h2>
+        <p>Rooms we have already run in 2026.</p>
       </div>
-
+      <div class="ev-grid ev-grid-3">
+{past_cards}
+      </div>
     </div>
   </section>
 
@@ -497,22 +547,6 @@ def build_index():
       <h2 id="faq-title">Questions about Insider Events</h2>
       <div class="ev-faq-list">
 {faq_html}
-      </div>
-    </div>
-  </section>
-
-  <section class="growth ev-growth" aria-labelledby="ev-growth-title">
-    <div class="growth-wrap">
-      <div class="growth-box">
-        <div class="growth-video" data-yt="kiv24h_9Rbc" data-start="0" aria-hidden="true"></div>
-        <div class="growth-shade" aria-hidden="true"></div>
-        <div class="growth-body">
-          <h2 id="ev-growth-title">A growth team that understands B2B Compliance Buyers</h2>
-          <p class="growth-copy">Modern marketers are catching on: you need to host the room, own the room, be the room. We do that for you. Ready-made, audience-specific.</p>
-          <div class="growth-row">
-            <a class="btn btn-blue" href="https://calendly.com/alexandra-alexandrastudio/30min" target="_blank" rel="noopener">Book a meeting with us</a>
-          </div>
-        </div>
       </div>
     </div>
   </section>
@@ -546,7 +580,7 @@ def build_event(ev):
     ld = {"@context": "https://schema.org", "@graph": graph}
 
     when = ev.get('date_label') or 'Date to be announced. Approved guests are told first.'
-    if upcoming and ev.get('date_label'):
+    if upcoming and ev.get('date_label') and not ev.get('waitlist'):
         when += '. The time is shared with approved guests.'
     facts = [('When', E(when))]
     if upcoming and ev.get('reg_label'):
@@ -557,7 +591,9 @@ def build_event(ev):
     facts_html = '\n'.join(f'            <div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in facts)
 
     if upcoming:
-        if ev.get('reg_close'):
+        if ev.get('waitlist'):
+            count = '          <p class="ep-tba">Full. There is a waitlist.</p>'
+        elif ev.get('reg_close'):
             count = f'''          <p class="ep-count-label">Registration closes in</p>
           <div class="ep-count" data-countdown data-full data-close="{ev["reg_close"]}" role="timer" aria-label="Time left to register">
             <div><b data-d>–</b><span>Days</span></div>
@@ -572,7 +608,7 @@ def build_event(ev):
             {reg_left(ev)}
             {views(ev, 'hit')}
           </div>
-          <a class="btn btn-black" href="{ev["luma"]}" target="_blank" rel="noopener">Request to join on Luma {ARROW}</a>
+          <a class="btn btn-black" href="{ev["luma"]}" target="_blank" rel="noopener">{"Join the waitlist" if ev.get("waitlist") else "Request to join"} on Luma {ARROW}</a>
           <p class="ep-note">Invite only and limited capacity. The host approves every request.</p>'''
         kicker = '<p class="ep-kicker"><span class="dot"></span>Upcoming · Invite only</p>'
     else:
@@ -581,13 +617,13 @@ def build_event(ev):
           <a class="btn btn-black" href="/insider-events.html#upcoming">See upcoming events</a>'''
         kicker = f'<p class="ep-kicker past"><span class="dot"></span>Past event · {E(ev["short_date"])}</p>'
 
-    mobile_cta = (f'\n        <a class="btn btn-black ep-mobile-cta" href="{ev["luma"]}" target="_blank" rel="noopener">Request to join on Luma {ARROW}</a>'
+    mobile_cta = (f'\n        <a class="btn btn-black ep-mobile-cta" href="{ev["luma"]}" target="_blank" rel="noopener">{"Join the waitlist" if ev.get("waitlist") else "Request to join"} on Luma {ARROW}</a>'
                   if upcoming else '')
     more = [e for e in UPCOMING if e is not ev][:3]
     more_html = '\n'.join(upcoming_card(e) for e in more)
 
-    page = head(ev['seo_title'], ev['meta'], canonical, img(ev['cover'], 600), ld) + f'''
-<main id="main" class="ep">
+    page = head(ev['seo_title'], ev['meta'], canonical, absolute(img(ev['cover'], 600)), ld) + f'''
+<main id="main" class="ep pop">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/insider-events.html">Insider Events</a><span aria-hidden="true">/</span><span>{E(card_title(ev))}</span></nav>
 

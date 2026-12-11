@@ -9,6 +9,7 @@
 .ab-hero{text-align:center;padding-top:36px}
 .ab-hero p{max-width:34em;margin:22px auto 0;font-size:19px}
 .ab .btn{margin-top:28px}
+.ab .ab-offer h3{font-size:22px}
 .ab img{display:block;width:100%;object-fit:cover;border-radius:14px;background:#eceef2}
 .ab-lead-photo{margin-top:44px;aspect-ratio:16/9}
 .ab-sec{padding-top:var(--sect)}

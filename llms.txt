@@ -89,7 +89,8 @@ By country:
 - [Insider Events](https://alexandrastudio.se/insider-events.html): Alexandra Studio's Ready-Made Growth Circuit: invite-only, industry-specific rooms run with the Operator Network, where clients get deep access to hosting, speaking and visibility. The audience is here; the client hosts the room. The page has an FAQ on invitations, hosting, cost, locations and room sizes. A SaaS and fintech executive network in Stockholm built around operator-led growth and investment in Sweden: dinners, demo nights, CMO and CFO breakfasts and build days. 16 events are planned for spring 2027; every seat is approved by the host.
 
 Upcoming:
-- [End of Year Tech Demo 2026](https://alexandrastudio.se/events/end-of-year-tech-demo-2026.html): An invite-only demo night in Stockholm closing 2026: live product demos for a SaaS and fintech executive network of operators and investors.
+- [End of Year Town Hall 2026](https://alexandrastudio.se/events/end-of-year-tech-demo-2026.html): Stockholm, 15 December 2026. Short company presentations and a panel for SaaS founders, operators and investors. Full, with a waitlist.
+- [Team Update: Embedded Finance Build Day Recap](https://alexandrastudio.se/events/team-update-embedded-finance-build-day-recap.html): The online follow-up on 11 December 2026.
 - [VC Founder Dinner](https://alexandrastudio.se/events/vc-founder-dinner.html): An invite-only dinner in Stockholm where founders sit with investors and operators: operator-led growth and investment in Sweden, around one table.
 - [Post Tech Arena VIP Dinner](https://alexandrastudio.se/events/post-tech-arena-vip-dinner.html): An invite-only VIP dinner in Stockholm after Tech Arena, for executives, speakers and partners from a SaaS and fintech executive network.
 

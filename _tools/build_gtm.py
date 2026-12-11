@@ -58,7 +58,7 @@ LINKS = [('Stockholm', 'Helsinki'), ('Stockholm', 'Copenhagen'), ('Copenhagen', 
 
 def market(name, lead, rows):
     items = '\n'.join(f'            <li><b>{E(n)}</b><span>{E(c)}</span></li>' for n, c in rows)
-    return f'''        <article class="gt-market">
+    return f'''        <article class="gt-market{' pop-card' if 'DACH' in name else ''}">
           <h3>{E(name)}</h3>
           <p class="gt-big">{E(lead[0])}</p>
           <p class="gt-big-copy">{E(lead[1])}</p>
@@ -126,8 +126,8 @@ def build():
         f'aria-hidden="true">{icon}</svg></span><p>{E(text)}</p></li>' for text, icon in zip(SINGLE_ITEMS, ICONS))
 
     markets = '\n'.join(market(*m) for m in MARKETS)
-    page = head(title, desc, PATH, ld, css=('/gtm.css?v=items',)) + header() + f'''
-<main id="main" class="gt-page">
+    page = head(title, desc, PATH, ld, css=('/gtm.css?v=items', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css')) + header() + f'''
+<main id="main" class="gt-page pop">
 
   <section class="gt-hero" aria-labelledby="gt-title">
     <div class="wrap">

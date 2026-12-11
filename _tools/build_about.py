@@ -24,7 +24,7 @@ work = ''.join(f'<li><b>{n}</b><span>{d}</span></li>' for n, d in [
 ])
 
 body = f'''
-<main id="main">
+<main id="main" class="pop">
   <div class="ab">
     <section class="ab-hero" aria-labelledby="ab-title">
       <h1 id="ab-title">We turn cold email into real customer conversations.</h1>
@@ -60,14 +60,14 @@ body = f'''
       <ul class="ab-work">{work}</ul>
     </section>
 
-    <section class="ab-offer" aria-labelledby="offer-title">
+    <section class="ab-offer pop-card" aria-labelledby="offer-title">
       <h2 id="offer-title">Stop waiting, Get More Warm Conversations.</h2>
       <p>B2B video content, lead generation and meetings, done for you.</p>
       <div class="ab-roles">
         <div><h3>You host</h3><p>You are the host of the video podcast, meeting and interviewing fintechs across Europe.</p></div>
         <div><h3>Alexandra Studio does the rest</h3><p>We book the meetings, build the audience and run the communications.</p></div>
       </div>
-      <a class="btn btn-blue" href="{BOOK}" {NEW}>Book a meeting</a>
+      <a class="btn btn-black" href="{BOOK}" {NEW}>Book a meeting</a>
     </section>
 
     <section class="ab-sec ab-end ab-hero" aria-labelledby="end-title">
@@ -82,6 +82,6 @@ title = 'About Alexandra Grisanti | Alexandra Studio'
 desc = 'Alexandra Grisanti on how companies grow without B2B ads: warm conversation channels, previous fintech work and a done-for-you video podcast.'
 ld = {'@context': 'https://schema.org', '@type': 'AboutPage', 'url': sc.SITE + '/about.html', 'name': title,
       'about': {'@id': sc.SITE + '/#alexandra'}}
-page = sc.head(title, desc, '/about.html', ld, css=('/about.css?v=4',))
+page = sc.head(title, desc, '/about.html', ld, css=('/about.css?v=4', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css'))
 page += sc.header('/about.html') + body + sc.tail()
 (sc.ROOT / 'about.html').write_text(page, encoding='utf-8')
