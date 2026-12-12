@@ -62,7 +62,7 @@ def build():
             </div>
           </article>''' for p in PACKAGES)
 
-    page = head(title, desc, PATH, ld, css=('/howto.css?v=calm', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css?v=type')) + header('/how-to.html') + f'''
+    page = head(title, desc, PATH, ld, css=('/howto.css?v=video', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css?v=type')) + header('/how-to.html') + f'''
 <main id="main" class="ht-page pop">
 
   <section class="ht-hero" aria-labelledby="ht-title">
@@ -75,7 +75,10 @@ def build():
   </section>
 
   <section class="ht-band" aria-labelledby="growth-title">
-    <div class="wrap"><div class="ht-band-box"><h2 id="growth-title">Your own show, with your buyers as guests.</h2></div></div>
+    <div class="wrap">
+      <div class="ht-video"><iframe src="https://www.youtube-nocookie.com/embed/xnpyxfT6xAY?rel=0" title="How to meet your buyers" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      <h2 class="ht-caption" id="growth-title">Your own show, with your buyers as guests.</h2>
+    </div>
   </section>
 
   <section class="ht-start" aria-labelledby="start-title">
