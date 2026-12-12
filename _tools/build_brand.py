@@ -55,7 +55,7 @@ def build():
     faq = '\n'.join(f'        <details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in FAQ)
     clients = ''.join(f'<li>{E(c)}</li>' for c in CLIENTS)
 
-    page = head(title, desc, PATH, ld, css=('/brand.css?v=calm', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css?v=type')) + header() + f'''
+    page = head(title, desc, PATH, ld, css=('/brand.css?v=own', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap', '/accent.css?v=type')) + header() + f'''
 <main id="main" class="br-page pop">
 
   <section class="br-hero" aria-labelledby="br-title">
@@ -79,8 +79,12 @@ def build():
   <section class="br-sec">
     <div class="wrap">
       <div class="br-two">
-        {img(WIDE[0], 'br-shot')}
-        {img(WIDE[1], 'br-shot')}
+        <figure class="br-shot br-logo" style="background-image:url(/img/home/hero-gradient.webp)"><img src="/img/logo.svg" alt="Alexandra Studio logo" width="320" height="64" loading="lazy" /></figure>
+        <figure class="br-shot br-spec" aria-label="Alexandra Studio type and colours">
+          <p class="br-spec-serif">Aa</p>
+          <p class="br-spec-sans">Hedvig Letters Serif and DM Sans</p>
+          <ul class="br-swatches" aria-hidden="true"><li style="background:#000"></li><li style="background:#548BF7"></li><li style="background:#E8A9C4"></li><li style="background:#FAFAF8"></li></ul>
+        </figure>
       </div>
     </div>
   </section>
@@ -101,12 +105,12 @@ def build():
 
   <section class="br-sec">
     <div class="wrap br-three">
-      {img(TALL[0], 'br-photo')}
+      <figure class="br-photo"><img src="/img/home/card-1.webp" alt="Alexandra Studio brand artwork" width="556" height="668" loading="lazy" /></figure>
       <div class="br-clients pop-card">
         <p>Brands we have designed and companies we have worked with</p>
         <ul>{clients}</ul>
       </div>
-      {img(TALL[1], 'br-photo')}
+      <figure class="br-photo"><img src="/img/home/card-3.webp" alt="Alexandra Studio brand artwork" width="554" height="668" loading="lazy" /></figure>
     </div>
   </section>
 

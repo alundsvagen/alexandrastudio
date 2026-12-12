@@ -46,3 +46,11 @@
 }
 
 .br-hero .br-sub{font-family:var(--f-ui);font-weight:500;font-size:clamp(17px,1.8vw,20px);line-height:1.5;color:var(--mute);margin:24px auto 0;max-width:34em}
+
+.br-logo{background-size:cover;background-position:center}
+.br-logo img{width:min(60%,320px);max-height:none}
+.br-spec{flex-direction:column;gap:12px;text-align:center}
+.br-spec-serif{font-family:var(--f-display);font-size:clamp(88px,12vw,160px);line-height:1;color:#000}
+.br-spec-sans{font-family:var(--f-sans);font-size:15px;color:var(--mute)}
+.br-swatches{display:flex;gap:10px;list-style:none;margin-top:16px}
+.br-swatches li{width:44px;height:44px;border-radius:50%;border:1px solid rgba(0,0,0,.12)}
