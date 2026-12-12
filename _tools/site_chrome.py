@@ -66,6 +66,7 @@ def head(title, desc, path, ld, css=(), og_image=OG_DEFAULT, preconnect=()):
 {FONTS}
 {pre}
 {links}
+<script src="/analytics.js?v=1" defer></script>
 </head>
 
 <body>
