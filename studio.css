@@ -191,3 +191,4 @@ header.hd .hd-d{display:none}
   body #main .lockup h3{font-size:18px}
   .lockup p{font-size:14px;margin-top:8px}
 }
+@media(min-width:900px){.cases-2{grid-template-columns:repeat(2,1fr)}}

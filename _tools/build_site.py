@@ -391,8 +391,7 @@ def sprint():
     <div class="wrap">
       <span class="s-eyebrow">Proof</span>
       <h2 class="s-h2" id="proof-title">Introductions that move.</h2>
-      <div class="cases">
-        <div class="case"><span class="s-eyebrow">Basikon × Bleckwin</span><b>30 days</b><p>From our introduction to their first conversation.</p></div>
+      <div class="cases cases-2">
         <div class="case"><span class="s-eyebrow">Our network</span><b>81</b><p>Meetings with 54 companies in 11 countries in 2026.</p></div>
         <div class="case"><span class="s-eyebrow">Embedded Finance Build Day</span><b>14</b><p>Warm leads from one day in Stockholm. 142 companies engaged. No ad spend.</p></div>
       </div>
