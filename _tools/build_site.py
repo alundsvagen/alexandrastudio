@@ -90,7 +90,7 @@ def head(title, desc, path, extra=''):
 <link href="https://fonts.googleapis.com/css2?family=Crimson+Text&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Hedvig+Letters+Serif&family=Rethink+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 {extra}<link rel="stylesheet" href="/home.css?v=say" />
 <link rel="stylesheet" href="/nav.css?v=focus" />
-<link rel="stylesheet" href="/studio.css?v=1" />
+<link rel="stylesheet" href="/studio.css?v=2" />
 <script defer src="/analytics.js"></script>
 </head>
 '''
@@ -184,9 +184,9 @@ def diagram(name, alt, caption='', src='', w=1786, h=776):
     from PIL import Image  # read real size so the layout never jumps
     with Image.open(ROOT / 'img' / 'diagrams' / f'{name}.webp') as im:
         w, h = im.size
-    cap = '<figcaption><span class="dg-hint">Swipe to see the whole diagram. Tap to open it full size.</span></figcaption>'
+    cap = '<figcaption></figcaption>'
     if caption or src:
-        cap = f'<figcaption><span class="dg-hint">Swipe to see the whole diagram. Tap to open it full size.</span>{caption}{f"<span class=\"dg-src\">{src}</span>" if src else ""}</figcaption>'
+        cap = f'<figcaption>{caption}{f"<span class=\"dg-src\">{src}</span>" if src else ""}</figcaption>'
     return (f'<figure class="dg"><a class="dg-img" href="/img/diagrams/{name}.webp" target="_blank" rel="noopener" '
             f'aria-label="Open the diagram full size"><img src="/img/diagrams/{name}.webp" width="{w}" height="{h}" '
             f'alt="{alt}" loading="lazy" decoding="async" /></a>{cap}</figure>')
@@ -309,11 +309,10 @@ def home():
     <div class="wrap">
       <span class="s-eyebrow">Results</span>
       <h2 class="s-h2" id="results-title">2026, in numbers.</h2>
-      <ul class="nums nums-4">
+      <ul class="nums nums-3">
         <li><b>81</b><span>meetings with 54 companies in 11 countries.</span></li>
         <li><b>2.3&times;</b><span>the average cold email reply rate. 7.8% against 3.4%.</span></li>
-        <li><b>85,000+</b><span>people reached organically on LinkedIn.</span></li>
-        <li><b>25 days</b><span>from our introduction to a first call between Chift and Lemenero. Now distribution partners.</span></li>
+        <li><b>85,000 SEK</b><span>of organic reach on LinkedIn. For free.</span></li>
       </ul>
       <p class="s-note">Figures from Alexandra Studio’s own channels and clients, 2026. Reply-rate benchmark: Instantly 2026 Benchmark Report.</p>
     </div>
@@ -391,10 +390,10 @@ def sprint():
   <section class="s-sec" aria-labelledby="proof-title">
     <div class="wrap">
       <span class="s-eyebrow">Proof</span>
-      <h2 class="s-h2" id="proof-title">Introductions that turned into deals.</h2>
+      <h2 class="s-h2" id="proof-title">Introductions that move.</h2>
       <div class="cases">
-        <div class="case"><span class="s-eyebrow">Chift × Lemenero</span><b>25 days</b><p>From our introduction to their first call. They’re now distribution partners.</p></div>
-        <div class="case"><span class="s-eyebrow">Basikon × Bleckwin</span><b>30 days</b><p>Same story. Introduced by us, talking within a month.</p></div>
+        <div class="case"><span class="s-eyebrow">Basikon × Bleckwin</span><b>30 days</b><p>From our introduction to their first conversation.</p></div>
+        <div class="case"><span class="s-eyebrow">Our network</span><b>81</b><p>Meetings with 54 companies in 11 countries in 2026.</p></div>
         <div class="case"><span class="s-eyebrow">Embedded Finance Build Day</span><b>14</b><p>Warm leads from one day in Stockholm. 142 companies engaged. No ad spend.</p></div>
       </div>
       <p class="s-note">Figures from Alexandra Studio’s own channels and clients, 2026.</p>
@@ -476,7 +475,7 @@ def thought_leadership():
       <span class="s-eyebrow">Proof</span>
       <h2 class="s-h2" id="tl-proof-title">We practise what we preach.</h2>
       <ul class="nums nums-3">
-        <li><b>85,000+</b><span>people reached organically on LinkedIn. No ad spend.</span></li>
+        <li><b>85,000 SEK</b><span>of organic reach on LinkedIn. For free. No ad spend.</span></li>
         <li><b>1,568</b><span>newsletter subscribers from 740 organisations.</span></li>
         <li><b>96%</b><span>of those subscribers read on a work email.</span></li>
       </ul>

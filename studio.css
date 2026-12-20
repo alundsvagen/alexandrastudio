@@ -161,13 +161,33 @@ body #main .cta-box h2{font-family:'DM Sans',system-ui,sans-serif;font-weight:50
 /* header label: short on phones */
 header.hd .hd-d{display:none}
 @media(min-width:600px){header.hd .hd-d{display:inline}header.hd .hd-m{display:none}}
-/* diagrams stay readable on phones: wider than the screen, swipe sideways */
+
+/* ---------- phones ---------- */
 .dg-img{display:block;cursor:zoom-in}
 @media(max-width:700px){
-  .dg-img{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-inline:calc(var(--g) * -1);padding-inline:var(--g);scrollbar-width:none}
-  .dg-img::-webkit-scrollbar{display:none}
-  .dg-img img{width:auto;max-width:none;height:300px}
-  .dg figcaption{margin-top:16px}
+  .dg{margin-top:20px}
+  .dg img{border-radius:12px}
+  .dg figcaption{font-size:16px;margin-top:16px}
+  .nums b{white-space:normal;font-size:clamp(44px,13vw,60px)}
+  .nums span{font-size:16px}
+  .offer{min-height:0}
+  .offer .more{padding-top:24px}
+  .case b{font-size:44px}
+  .cta-box{border-radius:24px;padding:44px 22px}
+  .cta-box .btn{white-space:normal;max-width:100%}
+  .s-hero .btn,.hero-cta{white-space:normal;max-width:100%}
+  .flow-line{font-size:22px}
+  .split-media img{aspect-ratio:4/3}
+  .ct-details a,.ct-details p{font-size:18px;word-break:break-word}
+  body #main .s-h2{font-size:clamp(30px,8.6vw,40px)}
+  .s-lead{font-size:18px}
+  .statement-text{font-size:clamp(22px,6.4vw,28px)}
 }
-.dg-hint{display:none}
-@media(max-width:700px){.dg-hint{display:block;font-size:13px;color:#a3a09a;margin-bottom:10px}}
+@media(max-width:899px){
+  .lockups{display:grid!important;grid-auto-flow:row!important;grid-auto-columns:auto!important;grid-template-columns:1fr 1fr;gap:22px 14px!important;overflow:visible!important;margin-inline:0!important;padding-inline:0!important;scroll-snap-type:none!important}
+  .lockup{width:auto!important;min-width:0!important}
+  .lockup-img{aspect-ratio:1/1}
+  .lockup-body{padding:16px 0 0;margin-top:8px}
+  body #main .lockup h3{font-size:18px}
+  .lockup p{font-size:14px;margin-top:8px}
+}
