@@ -53,7 +53,7 @@ def build():
          "brand": {"@id": f"{SITE}/#organization"}},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Alexandra Studio", "item": SITE + '/'},
-            {"@type": "ListItem", "position": 2, "name": "Fintech database", "item": SITE + '/trending.html'},
+            {"@type": "ListItem", "position": 2, "name": "Fintech database", "item": 'https://theoperatornetwork.se/trending.html'},
             {"@type": "ListItem", "position": 3, "name": "Download a list", "item": SITE + PATH}]}]}
     secs = ''.join(f'''
   <section class="fl-sec" id="{key}" aria-labelledby="{key}-title">
@@ -66,7 +66,7 @@ def build():
     scripts = (FILLOUT_JS,) if any(v.strip() for v in FORMS.values()) else ()
     page = head(title, desc, PATH, ld, css=('/forms.css',)) + header() + f'''
 <main id="main" class="fl-page">{secs}
-  <p class="fl-back wrap"><a href="/trending.html">Back to the fintech database</a></p>
+  <p class="fl-back wrap"><a href="https://theoperatornetwork.se/trending.html">Back to the fintech database</a></p>
 </main>
 ''' + tail(scripts)
     (ROOT / 'fintech-list.html').write_text(page, encoding='utf-8')

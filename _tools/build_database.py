@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Builds the fintech database:
+"""MOVED: the fintech database is built in the Operator Network repo now (see below).
+This file is kept as the data library for build_guides.py and build_forms.py.
+
+It used to build:
 
   trending.html                       the Trending page (filterable table, 10 rows, bottom 5 blurred)
   data/fintechs.json                  the data the table filters (no emails)
@@ -14,6 +17,11 @@ Company research:    _tools/data/company-research.csv, written by _tools/import_
 """
 import csv, collections, json, re, statistics
 from site_chrome import ROOT, SITE, E, head, header, tail
+
+# The directory pages now live on The Operator Network (repo alundsvagen/operator,
+# built by its _tools/build_database.py). This copy stays as the data library that
+# build_guides.py and build_forms.py import, and links to the pages over there.
+OPERATOR = 'https://theoperatornetwork.se'
 
 DATA = ROOT / '_tools' / 'data' / 'fintech-companies.csv'
 NETWORK = ROOT / '_tools' / 'data' / 'network-companies.csv'
@@ -195,7 +203,7 @@ def load():
             if s in used:
                 s = slugify(r['name'] + ' ' + r['country'])
             used.add(s)
-            r['purl'] = f'/fintech-company/{s}.html'
+            r['purl'] = f'{OPERATOR}/fintech-company/{s}.html'
         else:
             r['purl'] = ''
     return rows
@@ -216,7 +224,7 @@ def place(r): return f"{r['city']}, {r['country']}" if r['city'] else r['country
 # --------------------------------------------------------------------------
 # Shared bits
 # --------------------------------------------------------------------------
-AWARDS_URL = '/fintech-awards.html'
+AWARDS_URL = OPERATOR + '/fintech-awards.html'
 
 def trend_html(r):
     """Green Fintech Award Points badge (+ the #1 label) next to a company name."""
@@ -935,13 +943,5 @@ def build_awards():
     (ROOT / 'fintech-awards.html').write_text(page, encoding='utf-8')
 
 if __name__ == '__main__':
-    build_json()
-    build_trending()
-    for h in HUBS:
-        build_hub(h)
-    for r in PROFILED:
-        build_profile(r)
-    build_profile_index()
-    build_awards()
-    print(f'{TOTAL} companies; trending.html, data/fintechs.json, {len(HUBS)} hub pages, '
-          f'{len(PROFILED)} company profiles and the Fintech Awards page')
+    raise SystemExit('The fintech directory moved to The Operator Network. Build it there: '
+                     'python3 _tools/build_database.py in the alundsvagen/operator repo.')

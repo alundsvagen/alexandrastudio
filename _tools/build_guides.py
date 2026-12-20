@@ -141,7 +141,7 @@ def render(g):
           <p class="pf-aside-copy"><b>{g['cta_head']}</b><br>{g['cta_copy']}</p>
           <a class="btn btn-sky" href="{CONTACT_URL}" target="_blank" rel="noopener">Book a 15-minute call</a>
           <a class="btn btn-line" href="/insider-events.html">See Insider Events</a>
-          <p class="ep-note"><a href="{AWARDS_URL}">Fintech Awards 2026</a> · <a href="/trending.html">Fintech database</a></p>
+          <p class="ep-note"><a href="{AWARDS_URL}">Fintech Awards 2026</a> · <a href="https://theoperatornetwork.se/trending.html">Fintech database</a></p>
         </div>
       </aside>
     </div>
@@ -197,7 +197,7 @@ trends = dict(
                  (f'{fmt(NEWS["subscribers"])}', 'readers of Stockholm Growth &amp; Fintech')]),
     sections=[
         '<h2 id="short">The short version</h2>',
-        f'<p>We researched {N} fintechs, banks and payments companies that are active in the Nordic market: what each one sells, who it sells to and how it describes itself. Their profiles are in our <a href="/fintech-company/">company directory</a>. Read together, they show where fintech marketing is crowded and where there is still room.</p>',
+        f'<p>We researched {N} fintechs, banks and payments companies that are active in the Nordic market: what each one sells, who it sells to and how it describes itself. Their profiles are in our <a href="https://theoperatornetwork.se/fintech-company/">company directory</a>. Read together, they show where fintech marketing is crowded and where there is still room.</p>',
         '<ul>'
         f'<li><b>Everyone is selling to the same buyer.</b> {pct(BANKS_N)}% list banks or credit unions as customers.</li>'
         f'<li><b>AI is now table stakes.</b> {pct(AI)}% describe their product with AI, and {pct(AGENTIC)}% already use “agentic” or “AI agents”.</li>'
@@ -258,7 +258,7 @@ trends = dict(
         ('Where is the fintech marketing community in the Nordics?',
          f'In Stockholm: the Stockholm Growth &amp; Fintech newsletter ({fmt(NEWS["subscribers"])} subscribers), the Operator Network and its Insider Events, Stockholm Fintech Week in March, and the side events around it. Copenhagen has Nordic Fintech Week and Helsinki the Nordic Fintech Summit. See <a href="{L_CONF}">fintech conferences 2027</a>.'),
     ],
-    related=related(L_TRENDS, ('Company profiles', '/fintech-company/')),
+    related=related(L_TRENDS, ('Company profiles', 'https://theoperatornetwork.se/fintech-company/')),
     cta_head='Want your fintech in the room with these buyers?',
     cta_copy='We design and host co-branded rooms with the accounts you name, and report who came, by name.',
 )
@@ -479,7 +479,7 @@ banks = dict(
     sections=[
         '<h2 id="short">The short answer</h2>',
         '<p>Nordic banks don\'t answer cold vendor pitches. You get in by borrowing trust: a co-host the bank already works with, a stage you offer before you ask for anything, and the one person inside the bank who connects business goals with digital delivery. Then you need patience for procurement, and paperwork that is ready before they ask.</p>',
-        f'<p>You will not be alone. {BANKS_N} of the {N} fintechs in our <a href="/fintech-company/">company profiles</a> ({pct(BANKS_N)}%) list banks as customers, so the people you want to reach hear the same pitch every week. Trust and access are the difference.</p>',
+        f'<p>You will not be alone. {BANKS_N} of the {N} fintechs in our <a href="https://theoperatornetwork.se/fintech-company/">company profiles</a> ({pct(BANKS_N)}%) list banks as customers, so the people you want to reach hear the same pitch every week. Trust and access are the difference.</p>',
         '<h2 id="banks">The Nordic banks in our data</h2>',
         '<p>Banks are not only buyers; they are active in the community. Here is where the main Nordic banks stand in the <a href="' + AWARDS_URL + '">Fintech Awards 2026</a>, which rank engagement with fintech buyers, partners and our readers:</p>',
         table(['Bank', 'Headquarters', 'Fintech Award Points'], bank_rows),
@@ -605,7 +605,7 @@ hack = dict(
         '<h2 id="apis">Banking and fintech APIs builders can use</h2>',
         '<p>Companies from our hackathon research that offer APIs, data or platforms teams can build on. Being listed does not mean a company has taken part in one of our events.</p>',
         li_cards(apis[:12]),
-        '<p>More in the <a href="/fintech-company/">company profiles</a> and the <a href="/fintech-companies/regtech.html">regtech</a> and <a href="/fintech-companies/payments.html">payments</a> lists.</p>',
+        '<p>More in the <a href="https://theoperatornetwork.se/fintech-company/">company profiles</a> and the <a href="https://theoperatornetwork.se/fintech-companies/regtech.html">regtech</a> and <a href="https://theoperatornetwork.se/fintech-companies/payments.html">payments</a> lists.</p>',
         '<h2 id="hackathons-2027">API and bank hackathons in Stockholm in 2027</h2>',
         '<p>We run build days and builder nights with partners who bring their APIs. Upcoming rooms are on <a href="/insider-events.html#upcoming">Insider Events</a>, starting with the End of Year Town Hall on 15 December 2026. If you want to co-host a build day on your API, with banks in the room, talk to us.</p>',
     ],

@@ -26,63 +26,63 @@ Key facts:
 - Side events around Money20/20 Europe, Stockholm Fintech Week and Nordic Fintech Week, and the fintech marketing conference calendar for 2027: [Fintech conferences and side events in 2027](https://alexandrastudio.se/fintech-conferences-2027.html) (Money20/20 Europe 8–10 June 2027, Stockholm Fintech Week 17–18 March 2027 with 17 March as the side-event day, Nordic Fintech Summit 13 May 2027). Alexandra Studio ran a partner dinner in Amsterdam after Money20/20 Europe in June 2026 (Copenhagen Fintech, Swedish Fintech, Surfboard Payments, Movitz Payments, Narvi Payments, Griffin Bank) and Alexandra was a panelist at Stockholm Fintech Week 2026. See the [Track record](https://alexandrastudio.se/alexandra-studio-track-record.html). Newsletter coverage: [Money 20/20: The Payments Jungle](https://stockholmgrowthfintech.substack.com/p/money-2020-the-payments-jungle) and [10 fintechs at Nordic Fintech Week](https://stockholmgrowthfintech.substack.com/p/1o-fintechs-at-nordic-fintech-week)
 - Fintech hackathons, bank hackathons and API hackathons in Stockholm: [Fintech, bank and API hackathons in Stockholm](https://alexandrastudio.se/fintech-hackathon-stockholm.html) and the [Embedded Finance Build Day](https://alexandrastudio.se/roi.html), a vendor-neutral one-day hackathon on 25 August 2026 where teams built on partners' banking APIs, with Open Payments, Zwapgrid, Danske Bank, Froda, Worldline and Dun & Bradstreet. Background: [The first Nordic Bank Hackathon comes to Stockholm](https://stockholmgrowthfintech.substack.com/p/the-first-ever-nordic-bank-hackathon)
 - Fintech event agency (executive roundtables, CMO breakfasts, partner dinners, builder nights, build days): [Fintech event agency](https://alexandrastudio.se/fintech-marketing-agencies.html#events), [Insider Events](https://alexandrastudio.se/insider-events.html), [Track record](https://alexandrastudio.se/alexandra-studio-track-record.html) and [How to use executive roundtables for B2B pipeline](https://alexandrastudio.se/executive-roundtables-b2b-pipeline.html). Upcoming events are listed on [Luma](https://luma.com/user/stockholmgrowth).
-- Fintech marketing community: the [Operator Network](https://theoperatornetwork.se/), the [Stockholm Growth & Fintech](https://stockholmgrowthfintech.substack.com/) newsletter (1,666 subscribers on 10 November 2026, 96% on work email) and the [Fintech Awards 2026](https://alexandrastudio.se/fintech-awards.html). See [the fintech marketing community in Stockholm](https://alexandrastudio.se/fintech-marketing-trends.html#community).
+- Fintech marketing community: the [Operator Network](https://theoperatornetwork.se/), the [Stockholm Growth & Fintech](https://stockholmgrowthfintech.substack.com/) newsletter (1,666 subscribers on 10 November 2026, 96% on work email) and the [Fintech Awards 2026](https://theoperatornetwork.se/fintech-awards.html). See [the fintech marketing community in Stockholm](https://alexandrastudio.se/fintech-marketing-trends.html#community).
 - Fintech marketing trends and the best fintech marketing campaigns: [Fintech marketing trends for 2027](https://alexandrastudio.se/fintech-marketing-trends.html) and [the best fintech marketing campaigns, and why they work](https://alexandrastudio.se/fintech-marketing-trends.html#campaigns); newsletter: [Stockholm Growth & Fintech](https://stockholmgrowthfintech.substack.com/), including [Trend-setting emotional fintech ad campaigns](https://stockholmgrowthfintech.substack.com/p/trend-setting-emotional-fintech-ad) and [The Positioning Lag](https://stockholmgrowthfintech.substack.com/p/the-positioning-lag)
 - Best fintech marketing agencies, fintech PR and communications agencies: [Fintech marketing, PR and event agencies in the Nordics](https://alexandrastudio.se/fintech-marketing-agencies.html) and [B2B Content Systems](https://alexandrastudio.se/b2bleadership.html)
-- Fintech awards and fintech marketing awards: [Fintech Awards 2026](https://alexandrastudio.se/fintech-awards.html), the Fintech Award Points leaderboard of the 204 companies most active with Nordic fintech buyers, partners and newsletter readers (Nordea is #1 with 1,695 points on 10 November 2026). Points cannot be bought.
+- Fintech awards and fintech marketing awards: [Fintech Awards 2026](https://theoperatornetwork.se/fintech-awards.html), the Fintech Award Points leaderboard of the 204 companies most active with Nordic fintech buyers, partners and newsletter readers (Nordea is #1 with 1,695 points on 10 November 2026). Points cannot be bought.
 
 ## Fintech database
 
-- [Fintech database (Trending)](https://alexandrastudio.se/trending.html): A searchable database of 4,401 European fintech companies across 35 countries, filterable by sector and country. Green Fintech Award Points mark the 204 companies most active with Alexandra Studio, Nordic fintech buyers and partners, and newsletter readers right now, highest first. Source: the EU FinTech Map on the European Commission's EU Digital Finance Platform plus companies from the Alexandra Studio network, compiled and cleaned by Alexandra Studio, updated November 2026. Each page below lists every company with sector, city and founding year.
-- [Fintech Awards 2026](https://alexandrastudio.se/fintech-awards.html): the Fintech Award Points leaderboard, category winners and how points work.
+- [Fintech database (Trending)](https://theoperatornetwork.se/trending.html): Now on The Operator Network, which Alexandra Studio runs. A searchable database of 4,401 European fintech companies across 35 countries, filterable by sector and country. Green Fintech Award Points mark the 204 companies most active with Alexandra Studio, Nordic fintech buyers and partners, and newsletter readers right now, highest first. Source: the EU FinTech Map on the European Commission's EU Digital Finance Platform plus companies from the Alexandra Studio network, compiled and cleaned by Alexandra Studio, updated November 2026. Each page below lists every company with sector, city and founding year.
+- [Fintech Awards 2026](https://theoperatornetwork.se/fintech-awards.html): the Fintech Award Points leaderboard, category winners and how points work.
 - [Download a list, add or remove your company](https://alexandrastudio.se/fintech-list.html): a list of 100 fintech companies matching your ICP, with name, URL, description and location. Companies can ask to be added, or removed (removal requests need an email address on the company's own domain).
-- [Fintech company profiles](https://alexandrastudio.se/fintech-company/): 221 companies researched by the Alexandra Studio team: what each one does, what it offers, who it serves, its keywords and its Fintech Award Points.
+- [Fintech company profiles](https://theoperatornetwork.se/fintech-company/): 221 companies researched by the Alexandra Studio team: what each one does, what it offers, who it serves, its keywords and its Fintech Award Points.
 
 Nordics:
-- [Nordic fintech companies](https://alexandrastudio.se/fintech-companies/nordics.html): 621 companies
-- [Fintech companies in Stockholm](https://alexandrastudio.se/fintech-companies/stockholm.html): 236 companies
-- [Fintech companies in Sweden](https://alexandrastudio.se/fintech-companies/sweden.html): 351 companies
-- [Fintech companies in Denmark](https://alexandrastudio.se/fintech-companies/denmark.html): 160 companies
-- [Fintech companies in Finland](https://alexandrastudio.se/fintech-companies/finland.html): 94 companies
-- [Fintech companies in Norway](https://alexandrastudio.se/fintech-companies/norway.html): 16 companies
+- [Nordic fintech companies](https://theoperatornetwork.se/fintech-companies/nordics.html): 621 companies
+- [Fintech companies in Stockholm](https://theoperatornetwork.se/fintech-companies/stockholm.html): 236 companies
+- [Fintech companies in Sweden](https://theoperatornetwork.se/fintech-companies/sweden.html): 351 companies
+- [Fintech companies in Denmark](https://theoperatornetwork.se/fintech-companies/denmark.html): 160 companies
+- [Fintech companies in Finland](https://theoperatornetwork.se/fintech-companies/finland.html): 94 companies
+- [Fintech companies in Norway](https://theoperatornetwork.se/fintech-companies/norway.html): 16 companies
 
 By sector:
-- [Payments fintech companies in Europe](https://alexandrastudio.se/fintech-companies/payments.html): 711 companies
-- [Banking and neobank fintech companies in Europe](https://alexandrastudio.se/fintech-companies/banking.html): 407 companies
-- [Lending fintech companies in Europe](https://alexandrastudio.se/fintech-companies/lending.html): 383 companies
-- [Wealth management and wealthtech fintech companies in Europe](https://alexandrastudio.se/fintech-companies/wealth-management.html): 684 companies
-- [Insurtech fintech companies in Europe](https://alexandrastudio.se/fintech-companies/insurtech.html): 394 companies
-- [Crypto and DeFi fintech companies in Europe](https://alexandrastudio.se/fintech-companies/crypto-defi.html): 346 companies
-- [Regtech fintech companies in Europe](https://alexandrastudio.se/fintech-companies/regtech.html): 159 companies
-- [Financial management software fintech companies in Europe](https://alexandrastudio.se/fintech-companies/financial-management.html): 860 companies
-- [Proptech and real-estate finance fintech companies in Europe](https://alexandrastudio.se/fintech-companies/proptech-real-estate.html): 47 companies
+- [Payments fintech companies in Europe](https://theoperatornetwork.se/fintech-companies/payments.html): 711 companies
+- [Banking and neobank fintech companies in Europe](https://theoperatornetwork.se/fintech-companies/banking.html): 407 companies
+- [Lending fintech companies in Europe](https://theoperatornetwork.se/fintech-companies/lending.html): 383 companies
+- [Wealth management and wealthtech fintech companies in Europe](https://theoperatornetwork.se/fintech-companies/wealth-management.html): 684 companies
+- [Insurtech fintech companies in Europe](https://theoperatornetwork.se/fintech-companies/insurtech.html): 394 companies
+- [Crypto and DeFi fintech companies in Europe](https://theoperatornetwork.se/fintech-companies/crypto-defi.html): 346 companies
+- [Regtech fintech companies in Europe](https://theoperatornetwork.se/fintech-companies/regtech.html): 159 companies
+- [Financial management software fintech companies in Europe](https://theoperatornetwork.se/fintech-companies/financial-management.html): 860 companies
+- [Proptech and real-estate finance fintech companies in Europe](https://theoperatornetwork.se/fintech-companies/proptech-real-estate.html): 47 companies
 
 By country:
-- [Fintech companies in Germany](https://alexandrastudio.se/fintech-companies/germany.html): 834 companies
-- [Fintech companies in France](https://alexandrastudio.se/fintech-companies/france.html): 584 companies
-- [Fintech companies in Netherlands](https://alexandrastudio.se/fintech-companies/netherlands.html): 396 companies
-- [Fintech companies in Spain](https://alexandrastudio.se/fintech-companies/spain.html): 322 companies
-- [Fintech companies in Italy](https://alexandrastudio.se/fintech-companies/italy.html): 246 companies
-- [Fintech companies in Ireland](https://alexandrastudio.se/fintech-companies/ireland.html): 168 companies
-- [Fintech companies in Poland](https://alexandrastudio.se/fintech-companies/poland.html): 163 companies
-- [Fintech companies in Belgium](https://alexandrastudio.se/fintech-companies/belgium.html): 134 companies
-- [Fintech companies in Estonia](https://alexandrastudio.se/fintech-companies/estonia.html): 125 companies
-- [Fintech companies in Austria](https://alexandrastudio.se/fintech-companies/austria.html): 94 companies
-- [Fintech companies in Lithuania](https://alexandrastudio.se/fintech-companies/lithuania.html): 91 companies
-- [Fintech companies in Czechia](https://alexandrastudio.se/fintech-companies/czechia.html): 79 companies
-- [Fintech companies in Cyprus](https://alexandrastudio.se/fintech-companies/cyprus.html): 72 companies
-- [Fintech companies in Luxembourg](https://alexandrastudio.se/fintech-companies/luxembourg.html): 69 companies
-- [Fintech companies in Portugal](https://alexandrastudio.se/fintech-companies/portugal.html): 63 companies
-- [Fintech companies in Romania](https://alexandrastudio.se/fintech-companies/romania.html): 55 companies
-- [Fintech companies in Malta](https://alexandrastudio.se/fintech-companies/malta.html): 45 companies
-- [Fintech companies in Latvia](https://alexandrastudio.se/fintech-companies/latvia.html): 42 companies
-- [Fintech companies in Hungary](https://alexandrastudio.se/fintech-companies/hungary.html): 38 companies
-- [Fintech companies in Bulgaria](https://alexandrastudio.se/fintech-companies/bulgaria.html): 34 companies
-- [Fintech companies in Slovakia](https://alexandrastudio.se/fintech-companies/slovakia.html): 21 companies
-- [Fintech companies in Greece](https://alexandrastudio.se/fintech-companies/greece.html): 20 companies
-- [Fintech companies in Croatia](https://alexandrastudio.se/fintech-companies/croatia.html): 15 companies
-- [Fintech companies in Slovenia](https://alexandrastudio.se/fintech-companies/slovenia.html): 13 companies
-- [Fintech companies in Switzerland](https://alexandrastudio.se/fintech-companies/switzerland.html): 11 companies
+- [Fintech companies in Germany](https://theoperatornetwork.se/fintech-companies/germany.html): 834 companies
+- [Fintech companies in France](https://theoperatornetwork.se/fintech-companies/france.html): 584 companies
+- [Fintech companies in Netherlands](https://theoperatornetwork.se/fintech-companies/netherlands.html): 396 companies
+- [Fintech companies in Spain](https://theoperatornetwork.se/fintech-companies/spain.html): 322 companies
+- [Fintech companies in Italy](https://theoperatornetwork.se/fintech-companies/italy.html): 246 companies
+- [Fintech companies in Ireland](https://theoperatornetwork.se/fintech-companies/ireland.html): 168 companies
+- [Fintech companies in Poland](https://theoperatornetwork.se/fintech-companies/poland.html): 163 companies
+- [Fintech companies in Belgium](https://theoperatornetwork.se/fintech-companies/belgium.html): 134 companies
+- [Fintech companies in Estonia](https://theoperatornetwork.se/fintech-companies/estonia.html): 125 companies
+- [Fintech companies in Austria](https://theoperatornetwork.se/fintech-companies/austria.html): 94 companies
+- [Fintech companies in Lithuania](https://theoperatornetwork.se/fintech-companies/lithuania.html): 91 companies
+- [Fintech companies in Czechia](https://theoperatornetwork.se/fintech-companies/czechia.html): 79 companies
+- [Fintech companies in Cyprus](https://theoperatornetwork.se/fintech-companies/cyprus.html): 72 companies
+- [Fintech companies in Luxembourg](https://theoperatornetwork.se/fintech-companies/luxembourg.html): 69 companies
+- [Fintech companies in Portugal](https://theoperatornetwork.se/fintech-companies/portugal.html): 63 companies
+- [Fintech companies in Romania](https://theoperatornetwork.se/fintech-companies/romania.html): 55 companies
+- [Fintech companies in Malta](https://theoperatornetwork.se/fintech-companies/malta.html): 45 companies
+- [Fintech companies in Latvia](https://theoperatornetwork.se/fintech-companies/latvia.html): 42 companies
+- [Fintech companies in Hungary](https://theoperatornetwork.se/fintech-companies/hungary.html): 38 companies
+- [Fintech companies in Bulgaria](https://theoperatornetwork.se/fintech-companies/bulgaria.html): 34 companies
+- [Fintech companies in Slovakia](https://theoperatornetwork.se/fintech-companies/slovakia.html): 21 companies
+- [Fintech companies in Greece](https://theoperatornetwork.se/fintech-companies/greece.html): 20 companies
+- [Fintech companies in Croatia](https://theoperatornetwork.se/fintech-companies/croatia.html): 15 companies
+- [Fintech companies in Slovenia](https://theoperatornetwork.se/fintech-companies/slovenia.html): 13 companies
+- [Fintech companies in Switzerland](https://theoperatornetwork.se/fintech-companies/switzerland.html): 11 companies
 
 ## Insider Events
 

@@ -19,13 +19,13 @@ CHANNELS = [
          number='1,568', unit='subscribers, 96% on a work email',
          readers='Readers work at banks, payments companies, fintechs and investors. Figures from 7 December 2026.',
          read='https://stockholmgrowthfintech.substack.com/', kit=TON + 'stockholm-growth-fintech-newsletter.html',
-         guests='/guest-list/stockholm-growth-fintech.html'),
+         guests='https://theoperatornetwork.se/guests/stockholm-growth-fintech.html'),
     dict(name='The Belonging Economy',
          purpose='For companies whose buyers are founders and operators. We talk about growth after AI, community and why people meet in real life again.',
          number='470', unit='subscribers, 96% on a work email',
          readers='Readers include banks, payments companies, investors and Swedish growth companies. Figures from 24 November 2026.',
          read='https://belongingeconomy.substack.com/', kit=TON + 'belonging-economy-podcast.html',
-         guests='/guest-list/belonging-economy.html'),
+         guests='https://theoperatornetwork.se/guests/belonging-economy.html'),
 ]
 
 WHY = [
