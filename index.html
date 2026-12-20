@@ -10,7 +10,7 @@
 
 <meta
   name="description"
-  content="AI has saturated every marketing channel. Alexandra Studio, Stockholm, helps B2B companies reach customers through thought leadership: your leaders and your buyers as named guests on our podcast and in our rooms. Start with a pilot."
+  content="AI has saturated every marketing channel. Alexandra Studio, Stockholm, helps B2B companies reach customers through thought leadership: your leaders and your buyers as named guests on our podcast and in our rooms. Ready to grow? Contact us."
 />
 
 <meta
@@ -30,7 +30,7 @@
 <meta property="og:title" content="Alexandra Studio | Visibility Through Thought Leadership" />
 <meta
   property="og:description"
-  content="AI has saturated every marketing channel. Alexandra Studio, Stockholm, helps B2B companies reach customers through thought leadership: your leaders and your buyers as named guests on our podcast and in our rooms. Start with a pilot."
+  content="AI has saturated every marketing channel. Alexandra Studio, Stockholm, helps B2B companies reach customers through thought leadership: your leaders and your buyers as named guests on our podcast and in our rooms. Ready to grow? Contact us."
 />
 <meta property="og:url" content="https://alexandrastudio.se/" />
 <meta property="og:image" content="https://res.cloudinary.com/dxhph3qls/image/upload/v1784193454/Thumbnail_Image_zmvex6.png" />
@@ -40,7 +40,7 @@
 <meta name="twitter:title" content="Alexandra Studio | Visibility Through Thought Leadership" />
 <meta
   name="twitter:description"
-  content="AI has saturated every marketing channel. Alexandra Studio, Stockholm, helps B2B companies reach customers through thought leadership: your leaders and your buyers as named guests on our podcast and in our rooms. Start with a pilot."
+  content="AI has saturated every marketing channel. Alexandra Studio, Stockholm, helps B2B companies reach customers through thought leadership: your leaders and your buyers as named guests on our podcast and in our rooms. Ready to grow? Contact us."
 />
 <meta name="twitter:image" content="https://res.cloudinary.com/dxhph3qls/image/upload/v1784193454/Thumbnail_Image_zmvex6.png" />
 
@@ -409,6 +409,30 @@
 <style>
 /* Homepage: the Healthy Growth Equation, the Operator Network box and the pilot CTA.
    Built from home.css tokens so they sit with the rest of the page. */
+.sprint{padding-top:var(--sect)}
+.sprint .gt-map{margin-top:28px;background:var(--panel);border-radius:28px;padding:24px 8px}
+.sprint .gt-net{display:block;width:100%;max-width:720px;height:auto;margin-inline:auto;overflow:visible}
+.sprint .gt-line,.sprint .gt-pulse{fill:none;stroke:var(--blue);stroke-linecap:round}
+.sprint .gt-line{stroke-width:2.5;opacity:.7}
+.sprint .gt-pulse{stroke-width:6;stroke-dasharray:1 120;stroke-dashoffset:1;opacity:0}
+.sprint .gt-dot{fill:#000}
+.sprint .gt-ring{fill:none;stroke:var(--blue);stroke-width:2;opacity:0;transform-box:fill-box;transform-origin:center}
+.sprint .gt-net text{font-family:var(--f-ui);font-weight:700;font-size:24px;fill:#000}
+@media(prefers-reduced-motion:no-preference){
+  .sprint .gt-line{stroke-dasharray:100 100;animation:gt-draw 9s ease-in-out infinite both;animation-delay:calc(var(--i) * .35s)}
+  .sprint .gt-pulse{animation:gt-travel 3s linear infinite;animation-delay:calc(var(--i) * .35s + 1s)}
+  .sprint .gt-ring{animation:gt-ring 3s ease-out infinite;animation-delay:calc(var(--i) * .5s)}
+}
+@keyframes gt-draw{0%{stroke-dashoffset:100;opacity:.7}18%,88%{stroke-dashoffset:0;opacity:.7}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes gt-travel{0%{stroke-dashoffset:1;opacity:1}100%{stroke-dashoffset:-100;opacity:1}}
+@keyframes gt-ring{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(3.2)}}
+.sprint-steps{list-style:none;display:grid;gap:18px;margin-top:28px}
+.sprint-steps li{border-top:1px solid var(--line);padding-top:16px}
+.sprint-steps .n{font-family:var(--f-sans);font-weight:700;font-size:15px;color:var(--mute)}
+.sprint-steps h3{font-family:var(--f-ui);font-weight:600;font-size:21px;line-height:1.25;margin-top:6px}
+.sprint-steps p{font-family:var(--f-sans);font-size:15px;line-height:1.45;color:var(--ink-2);margin-top:6px}
+.sprint-cta{margin-top:28px}
+@media(min-width:900px){.sprint-steps{grid-template-columns:repeat(3,1fr);gap:32px}}
 .eq{padding-top:var(--sect)}
 .eq-formula{margin-top:32px;display:grid;gap:14px}
 .eq-top{display:grid;gap:10px;align-items:stretch}
@@ -488,14 +512,15 @@
     <div class="wrap">
       <h1 class="hero-title" id="hero-title">Visibility Through Thought Leadership</h1>
       <p class="hero-sub">How you reach customers when AI has flooded every channel.</p>
-      <a class="btn btn-black hero-cta" href="https://calendly.com/alexandra-alexandrastudio/30min" target="_blank" rel="noopener">Talk to us about a pilot</a>
+      <a class="btn btn-black hero-cta" href="contact.html">Ready to Grow? Contact us</a>
       <ul class="hero-tags" aria-label="Explore">
         <li><a href="#crisis">The problem</a></li>
         <li><a href="#how">How it works</a></li>
+        <li><a href="#sprint">Market Entry Sprint</a></li>
         <li><a href="#human">The Human Touch</a></li>
         <li><a href="#growth">Growth equation</a></li>
         <li><a href="https://theoperatornetwork.se/" target="_blank" rel="noopener">Operator Network</a></li>
-        <li><a href="#pilot">Try a pilot</a></li>
+        <li><a href="#contact">Contact us</a></li>
       </ul>
     </div>
     <div class="hero-band-wrap">
@@ -644,6 +669,48 @@
     </div>
   </section>
 
+
+  <!-- The Nordic Market Entry Sprint -->
+  <section class="sprint" id="sprint" aria-labelledby="sprint-title">
+    <div class="wrap">
+      <p class="eyebrow">90 days · Our key cities</p>
+      <h2 class="sec-title" id="sprint-title">The Nordic Market Entry Sprint.</h2>
+      <p class="sec-lead">A 90-day program to kick-start your success in our key cities. We put your leaders in front of the people who matter there, in person, in the media and on the mic, so you arrive as a known name instead of a cold email.</p>
+      <div class="gt-map">
+        <svg class="gt-net" viewBox="0 0 650 540" role="img" aria-label="Stockholm, Copenhagen, Helsinki, Amsterdam, Hamburg and Frankfurt connected to each other">
+          <path class="gt-line" style="--i:0" pathLength="100" d="M408 79 Q494 38 589 40"/>
+          <path class="gt-line" style="--i:1" pathLength="100" d="M408 79 Q355 180 262 246"/>
+          <path class="gt-line" style="--i:2" pathLength="100" d="M262 246 Q240 304 194 345"/>
+          <path class="gt-line" style="--i:3" pathLength="100" d="M194 345 Q143 386 80 399"/>
+          <path class="gt-line" style="--i:4" pathLength="100" d="M194 345 Q196 428 160 503"/>
+          <path class="gt-line" style="--i:5" pathLength="100" d="M80 399 Q132 441 160 503"/>
+          <path class="gt-line" style="--i:6" pathLength="100" d="M408 79 Q333 238 194 345"/>
+          <path class="gt-line" style="--i:7" pathLength="100" d="M262 246 Q189 344 80 399"/>
+          <path class="gt-pulse" style="--i:0" pathLength="100" d="M408 79 Q494 38 589 40"/>
+          <path class="gt-pulse" style="--i:1" pathLength="100" d="M408 79 Q355 180 262 246"/>
+          <path class="gt-pulse" style="--i:2" pathLength="100" d="M262 246 Q240 304 194 345"/>
+          <path class="gt-pulse" style="--i:3" pathLength="100" d="M194 345 Q143 386 80 399"/>
+          <path class="gt-pulse" style="--i:4" pathLength="100" d="M194 345 Q196 428 160 503"/>
+          <path class="gt-pulse" style="--i:5" pathLength="100" d="M80 399 Q132 441 160 503"/>
+          <path class="gt-pulse" style="--i:6" pathLength="100" d="M408 79 Q333 238 194 345"/>
+          <path class="gt-pulse" style="--i:7" pathLength="100" d="M262 246 Q189 344 80 399"/>
+          <g style="--i:0"><circle class="gt-ring" cx="408" cy="79" r="9"/><circle class="gt-dot" cx="408" cy="79" r="9"/><text x="408" y="57" text-anchor="middle">Stockholm</text></g>
+          <g style="--i:1"><circle class="gt-ring" cx="589" cy="40" r="9"/><circle class="gt-dot" cx="589" cy="40" r="9"/><text x="589" y="82" text-anchor="middle">Helsinki</text></g>
+          <g style="--i:2"><circle class="gt-ring" cx="262" cy="246" r="9"/><circle class="gt-dot" cx="262" cy="246" r="9"/><text x="282" y="254" text-anchor="start">Copenhagen</text></g>
+          <g style="--i:3"><circle class="gt-ring" cx="194" cy="345" r="9"/><circle class="gt-dot" cx="194" cy="345" r="9"/><text x="214" y="357" text-anchor="start">Hamburg</text></g>
+          <g style="--i:4"><circle class="gt-ring" cx="80" cy="399" r="9"/><circle class="gt-dot" cx="80" cy="399" r="9"/><text x="80" y="377" text-anchor="middle">Amsterdam</text></g>
+          <g style="--i:5"><circle class="gt-ring" cx="160" cy="503" r="9"/><circle class="gt-dot" cx="160" cy="503" r="9"/><text x="180" y="511" text-anchor="start">Frankfurt</text></g>
+        </svg>
+      </div>
+      <ol class="sprint-steps">
+        <li><span class="n">01</span><h3>In-person events</h3><p>Breakfasts, dinners and build days with your buyers in the room, through The Operator Network.</p></li>
+        <li><span class="n">02</span><h3>Media coverage</h3><p>Your story in the newsletters, podcasts and publications your market already reads.</p></li>
+        <li><span class="n">03</span><h3>Thought leadership</h3><p>Your leader on our podcast next to the buyers you want to reach, as named guests at the same table.</p></li>
+      </ol>
+      <a class="btn btn-black sprint-cta" href="fintech-go-to-market.html">See the markets we cover</a>
+    </div>
+  </section>
+
   <!-- The Human Touch -->
   <section class="calls" id="human" aria-labelledby="calls-title">
     <div class="wrap calls-grid">
@@ -757,14 +824,14 @@
     </div>
   </section>
 
-  <!-- Pilot call to action -->
-  <section class="pilot" id="pilot" aria-labelledby="pilot-title">
+  <!-- Contact call to action -->
+  <section class="pilot" id="contact" aria-labelledby="pilot-title">
     <div class="wrap">
-      <h2 class="sec-title" id="pilot-title">Want to try it?</h2>
-      <p class="sec-lead">Start with a pilot: one episode, one topic your buyer cares about, and one buyer at the table with your leader. We'll tell you up front who we can realistically invite, what you'll get and what we can't promise.</p>
+      <h2 class="sec-title" id="pilot-title">Ready to Grow?</h2>
+      <p class="sec-lead">Start with the 90-day Nordic Market Entry Sprint, or a single podcast episode with one buyer at the table. We'll tell you up front who we can realistically invite, what you'll get and what we can't promise.</p>
     </div>
     <div class="join">
-      <a class="join-link" href="https://calendly.com/alexandra-alexandrastudio/30min" target="_blank" rel="noopener">Contact us for a Pilot <span aria-hidden="true">&#8599;</span></a>
+      <a class="join-link" href="contact.html">Contact us <span aria-hidden="true">&#8599;</span></a>
     </div>
   </section>
 
