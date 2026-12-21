@@ -90,7 +90,7 @@ def head(title, desc, path, extra=''):
 <link href="https://fonts.googleapis.com/css2?family=Crimson+Text&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Hedvig+Letters+Serif&family=Rethink+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 {extra}<link rel="stylesheet" href="/home.css?v=say" />
 <link rel="stylesheet" href="/nav.css?v=focus" />
-<link rel="stylesheet" href="/studio.css?v=2" />
+<link rel="stylesheet" href="/studio.css?v=3" />
 <script defer src="/analytics.js"></script>
 </head>
 '''
@@ -245,6 +245,19 @@ def home():
     </div>
   </section>
 
+  <section class="shock-sec" aria-labelledby="shock-label">
+    <div class="wrap">
+      <div class="shock" id="shock" role="button" tabindex="0" aria-label="Ad Spend Hurts. Press to feel it.">
+        <canvas class="shock-bolts" aria-hidden="true"></canvas>
+        <div class="shock-inner">
+          <span class="shock-kicker" aria-hidden="true">Warning</span>
+          <h2 class="shock-text" id="shock-label" data-text="Ad Spend Hurts."><span class="shock-word">Ad Spend Hurts.</span></h2>
+          <span class="shock-hint" aria-hidden="true">Touch it</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="s-sec s-center" aria-labelledby="cause-title">
     <div class="wrap">
       <span class="s-eyebrow">The cause</span>
@@ -320,7 +333,7 @@ def home():
 {cta()}'''
     page('/', 'Alexandra Studio | Nordic GTM Sprint and Industry Thought Leadership, Stockholm',
          'Alexandra Studio helps B2B companies enter the Nordic market in 90 days and build industry thought leadership. Book a free 20-minute consultation.',
-         body, current='/', scripts=('/home.js',), body_class='home',
+         body, current='/', scripts=('/home.js', '/shock.js'), body_class='home',
          extra_head='<link rel="preload" as="image" href="/img/home/hero-gradient.webp" type="image/webp" />\n')
 
 
