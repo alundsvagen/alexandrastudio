@@ -405,3 +405,32 @@ body.home #main #cta-title{font-size:var(--fs-7)}
 .home .offer .more{margin-top:0;padding-top:18px}
 body.home #main .offer h3{font-size:calc(var(--fs-h3) * 2);line-height:1.02;letter-spacing:-.035em;max-width:11em;text-align:left}
 .home .s-lead em{font-style:italic}
+
+/* ---------- Nordic GTM Sprint: brand graphic, network wall, buckets ---------- */
+.pain-pink{background:var(--c-pink)}
+.sp-why{padding-top:clamp(48px,7vw,96px)}
+.case-link{display:block;color:#000;transition:transform .4s var(--ease-out)}
+.case-link:hover{transform:translateY(-4px)}
+.case-link .more{display:block;margin-top:18px;font-family:'DM Sans',system-ui,sans-serif;font-weight:700;font-size:15px}
+.cases-2 .case{background:var(--c-sky)}
+.cases-2 .case-link{background:var(--c-green)}
+.plug-wall{display:block;columns:2;column-gap:12px;margin-top:clamp(28px,4vw,48px)}
+.plug-wall img{display:block;width:100%;height:auto;margin-bottom:12px;border-radius:18px;break-inside:avoid;background:var(--c-sky);transition:transform .5s var(--ease-out)}
+.plug-wall:hover img{transform:scale(.985)}
+@media(min-width:760px){.plug-wall{columns:4;column-gap:16px}.plug-wall img{margin-bottom:16px;border-radius:24px}}
+.plug-btn{margin-top:clamp(16px,2.4vw,28px)}
+.buckets{display:grid;gap:16px}
+@media(min-width:760px){.buckets{grid-template-columns:1fr 1fr;gap:20px}}
+.bucket{position:relative;overflow:hidden;isolation:isolate;border-radius:28px;min-height:clamp(260px,30vw,420px);display:flex;align-items:flex-end;padding:clamp(24px,3vw,40px);--w:var(--c-blue);--wt:var(--c-sky)}
+.bucket-sky{background:var(--c-sky)}
+.bucket-green{background:var(--c-green)}
+body #main .bucket h3{position:relative;z-index:2;font-family:'DM Sans',system-ui,sans-serif;font-weight:500;font-size:calc(var(--fs-h3) * 2);line-height:1.02;letter-spacing:-.035em;color:#fff;max-width:10em}
+.bucket .heq-water{transform:translateY(8%)}
+.is-ready .bucket .heq-water{transform:translateY(105%)}
+body #main .is-ready .bucket h3{color:#000}
+.is-on .bucket .heq-water{transition:transform 2.4s cubic-bezier(.45,.05,.35,1);transform:translateY(8%)}
+.is-on .bucket-green .heq-water{transition-delay:1.2s}
+body #main .is-on .bucket h3{color:#fff;transition:color .6s ease 1.6s}
+body #main .is-on .bucket-green h3{transition-delay:2.8s}
+@media(prefers-reduced-motion:no-preference){.bucket .heq-wave{animation:heq-sway 2.4s linear infinite}}
+.gt-map{background:var(--c-sky)}

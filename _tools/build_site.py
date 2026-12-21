@@ -90,7 +90,7 @@ def head(title, desc, path, extra=''):
 <link href="https://fonts.googleapis.com/css2?family=Crimson+Text&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Hedvig+Letters+Serif&family=Rethink+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 {extra}<link rel="stylesheet" href="/home.css?v=say" />
 <link rel="stylesheet" href="/nav.css?v=focus" />
-<link rel="stylesheet" href="/studio.css?v=12" />
+<link rel="stylesheet" href="/studio.css?v=13" />
 <script defer src="/analytics.js"></script>
 </head>
 '''
@@ -152,14 +152,14 @@ FOOTER = f'''<footer class="ft">
 
 
 def cta(title='Twenty minutes. On us.',
-        lead='Tell us where you want to grow. We’ll tell you, honestly, whether we can help.'):
+        lead='Tell us where you want to grow. We’ll tell you, honestly, whether we can help.', label=CONSULT_LABEL):
     return f'''
   <section class="cta" aria-labelledby="cta-title">
     <div class="wrap">
       <div class="cta-box">
         <h2 id="cta-title">{title}</h2>
         <p>{lead}</p>
-        <a class="btn" href="{CONSULT}">{CONSULT_LABEL}</a>
+        <a class="btn" href="{CONSULT}">{label}</a>
       </div>
     </div>
   </section>
@@ -367,6 +367,17 @@ def sprint():
     </div>
   </section>
 
+  <section class="pains-sec sp-why s-center" aria-labelledby="sp-why-title">
+    <div class="wrap">
+      <h2 class="sr-only" id="sp-why-title">What the Sprint gives you</h2>
+      <ul class="pains">
+        <li class="pain pain-pink"><img src="/img/diagrams/icons/cac-down.webp" width="380" height="306" alt="" loading="lazy" decoding="async" /><h3>Low CAC in a new Geography</h3></li>
+        <li class="pain pain-lilac"><img src="/img/diagrams/icons/bots.webp" width="420" height="308" alt="" loading="lazy" decoding="async" /><h3>Organic Content with Potential Customers</h3></li>
+        <li class="pain pain-blue"><img src="/img/diagrams/icons/eq-closing.webp" width="360" height="303" alt="" loading="lazy" decoding="async" /><h3>We do the Beginning Outreach</h3></li>
+      </ul>
+    </div>
+  </section>
+
   <section class="s-sec s-center" aria-labelledby="map-title">
     <div class="wrap">
       <h2 class="s-h2" id="map-title">Your key cities. Connected.</h2>
@@ -391,48 +402,40 @@ def sprint():
     </div>
   </section>
 
-  <section class="s-sec" aria-labelledby="phases-title">
-    <div class="wrap">
-      <span class="s-eyebrow">The 90 days</span>
-      <h2 class="s-h2" id="phases-title">Three phases. One clear plan.</h2>
-      <ol class="pts pts-3">
-        <li><span class="n">Days 1–30</span><h3>Map.</h3><p>We define your ideal customer, chart the companies and people who matter, and set up the channels they already trust.</p></li>
-        <li><span class="n">Days 31–60</span><h3>Meet.</h3><p>Warm introductions to your ideal customers. In person, in the rooms and conversations your market already shows up for.</p></li>
-        <li><span class="n">Days 61–90</span><h3>Momentum.</h3><p>Follow-ups, local visibility and a clear read on what works. You leave with a pipeline, not a report.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="s-sec" aria-labelledby="flow-title">
-    <div class="wrap">
-      <span class="s-eyebrow">How a warm lead is made</span>
-      <h2 class="s-h2" id="flow-title">Five steps. You only need the last one.</h2>
-      <ol class="flow">
-        <li><span class="n">1</span><h3>Map.</h3><p>Your ideal customer, defined together.</p></li>
-        <li><span class="n">2</span><h3>Invite.</h3><p>To an event, a conversation or our network.</p></li>
-        <li><span class="n">3</span><h3>Talk.</h3><p>A warm, real conversation first.</p></li>
-        <li><span class="n">4</span><h3>Introduce.</h3><p>A meeting, booked with you.</p></li>
-        <li><span class="n">5</span><h3>You close.</h3><p>Your sale. Your price.</p></li>
-      </ol>
-      <p class="flow-line">We open the door. You walk through it.</p>
-    </div>
-  </section>
-
   <section class="s-sec" aria-labelledby="proof-title">
     <div class="wrap">
       <span class="s-eyebrow">Proof</span>
       <h2 class="s-h2" id="proof-title">Introductions that move.</h2>
       <div class="cases cases-2">
         <div class="case"><span class="s-eyebrow">Our network</span><b>81</b><p>Meetings with 54 companies in 11 countries in 2026.</p></div>
-        <div class="case"><span class="s-eyebrow">Embedded Finance Build Day</span><b>14</b><p>Warm leads from one day in Stockholm. 142 companies engaged. No ad spend.</p></div>
+        <a class="case case-link" href="https://theoperatornetwork.se/build-day.html" target="_blank" rel="noopener"><span class="s-eyebrow">Embedded Finance Build Day</span><b>14</b><p>Warm leads from one day in Stockholm. 142 companies engaged. No ad spend.</p><span class="more">See the Build Day <span aria-hidden="true">&nearr;</span></span></a>
       </div>
       <p class="s-note">Figures from Alexandra Studio’s own channels and clients, 2026.</p>
     </div>
   </section>
-{cta('Start with twenty minutes.', 'Tell us which market you want to enter. We’ll tell you, honestly, what 90 days can do.')}'''
+  <section class="s-sec" aria-labelledby="plug-title">
+    <div class="wrap">
+      <span class="s-eyebrow">The Operator Network</span>
+      <h2 class="s-h2" id="plug-title">Plug into our network.</h2>
+      <p class="s-lead">The rooms where your future customers already meet. In Stockholm, in person.</p>
+      <a class="plug-wall" href="https://theoperatornetwork.se/" target="_blank" rel="noopener" aria-label="Open The Operator Network in a new tab"><img src="/img/network/room-talk.webp" width="999" height="1400" alt="A speaker addressing a seated audience" loading="lazy" decoding="async" /><img src="/img/network/build-day-6.webp" width="754" height="1232" alt="A builder presenting at the Build Day" loading="lazy" decoding="async" /><img src="/img/network/gathering-3.webp" width="774" height="588" alt="Guests listening at a gathering" loading="lazy" decoding="async" /><img src="/img/network/talk-anessa.webp" width="1800" height="1350" alt="A talk at the End of Year Town Hall" loading="lazy" decoding="async" /><img src="/img/network/room-crowd.webp" width="1400" height="999" alt="A full room of guests mingling" loading="lazy" decoding="async" /><img src="/img/network/build-day-5.webp" width="852" height="596" alt="Teams presenting prototypes to the jury" loading="lazy" decoding="async" /><img src="/img/network/bdo-arches.webp" width="1800" height="1350" alt="Conversations at an Operator Network evening" loading="lazy" decoding="async" /><img src="/img/network/gathering-1.webp" width="774" height="588" alt="Guests talking at a gathering" loading="lazy" decoding="async" /></a>
+      <a class="btn btn-black plug-btn" href="https://theoperatornetwork.se/" target="_blank" rel="noopener">Visit The Operator Network <span aria-hidden="true">&nearr;</span></a>
+    </div>
+  </section>
+
+  <section class="s-sec" aria-labelledby="buckets-title">
+    <div class="wrap">
+      <h2 class="sr-only" id="buckets-title">What you get</h2>
+      <div class="buckets" id="buckets">
+        <div class="bucket bucket-sky"><div class="heq-water"><svg class="heq-wave" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true"><path class="w2" d="M0 22 Q50 6 100 22 T200 22 T300 22 T400 22 V40 H0Z"/><path class="w1" d="M0 26 Q50 40 100 26 T200 26 T300 26 T400 26 V40 H0Z" transform="translate(0,-4)"/></svg></div><h3>Meetings In Real Life</h3></div>
+        <div class="bucket bucket-green"><div class="heq-water"><svg class="heq-wave" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true"><path class="w2" d="M0 22 Q50 6 100 22 T200 22 T300 22 T400 22 V40 H0Z"/><path class="w1" d="M0 26 Q50 40 100 26 T200 26 T300 26 T400 26 V40 H0Z" transform="translate(0,-4)"/></svg></div><h3>Organic Content with Your Customer</h3></div>
+      </div>
+    </div>
+  </section>
+{cta('Book a meeting.', 'Tell us which market you want to enter. We’ll tell you, honestly, what 90 days can do.', 'Book a meeting')}'''
     page('/nordic-gtm-sprint.html', 'Nordic GTM Sprint: Enter the Nordic Market in 90 Days | Alexandra Studio',
          'A 90-day go-to-market sprint for B2B companies entering the Nordics. Warm introductions to your ideal customers in Stockholm, Helsinki and Copenhagen. Book a free 20-minute consultation.',
-         body)
+         body, scripts=('/buckets.js',))
 
 
 # ---------------------------------------------------------------- thought leadership
