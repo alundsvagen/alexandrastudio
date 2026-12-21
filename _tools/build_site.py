@@ -361,7 +361,7 @@ def home():
 {cta()}'''
     page('/', 'Alexandra Studio | Nordic GTM Sprint and Industry Thought Leadership, Stockholm',
          'Alexandra Studio helps B2B companies enter the Nordic market in 90 days and build industry thought leadership. Book a free 20-minute consultation.',
-         body, current='/', scripts=('/home.js', '/heq.js?v=2'), body_class='home',
+         body, current='/', scripts=('/home.js', '/heq.js?v=3'), body_class='home',
          extra_head='<link rel="preload" as="image" href="/img/home/hero-gradient.webp" type="image/webp" />\n')
 
 
