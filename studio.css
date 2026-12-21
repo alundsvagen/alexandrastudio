@@ -400,6 +400,8 @@ body.home #main #cta-title{font-size:var(--fs-7)}
 .home .heq-gt{font-size:var(--fs-3)}
 .home .s-sec .btn,.home .pains-sec .btn,.home .cta .btn{font-size:14px}
 /* offer cards: title only, bottom left */
-.home .offer{justify-content:flex-end;min-height:clamp(240px,30vw,420px);padding:clamp(24px,3vw,40px)}
+.home .offer{justify-content:flex-start;min-height:clamp(280px,32vw,440px);padding:clamp(24px,3vw,40px)}
+.home .offer h3{margin-top:auto}
+.home .offer .more{margin-top:0;padding-top:18px}
 body.home #main .offer h3{font-size:calc(var(--fs-h3) * 2);line-height:1.02;letter-spacing:-.035em;max-width:11em;text-align:left}
 .home .s-lead em{font-style:italic}

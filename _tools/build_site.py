@@ -90,7 +90,7 @@ def head(title, desc, path, extra=''):
 <link href="https://fonts.googleapis.com/css2?family=Crimson+Text&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Hedvig+Letters+Serif&family=Rethink+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 {extra}<link rel="stylesheet" href="/home.css?v=say" />
 <link rel="stylesheet" href="/nav.css?v=focus" />
-<link rel="stylesheet" href="/studio.css?v=11" />
+<link rel="stylesheet" href="/studio.css?v=12" />
 <script defer src="/analytics.js"></script>
 </head>
 '''
@@ -315,8 +315,8 @@ def home():
         <p class="s-lead">Clarity is kind of our thing, because we figured out what works in the AI era <em>the hard way</em>. And now we’re taking off again. Let us help you too.</p>
       </div>
       <div class="offers">
-        <a class="offer offer-gtm" href="/nordic-gtm-sprint.html"><h3>Nordic GTM Sprint</h3></a>
-        <a class="offer offer-tl" href="/thought-leadership.html"><h3>Industry Thought Leadership</h3></a>
+        <a class="offer offer-gtm" href="/nordic-gtm-sprint.html"><span class="s-eyebrow">Go-to-market · 90 days</span><h3>Nordic GTM Sprint</h3><span class="more">Explore the Sprint <span aria-hidden="true">&rarr;</span></span></a>
+        <a class="offer offer-tl" href="/thought-leadership.html"><span class="s-eyebrow">Visibility</span><h3>Industry Thought Leadership</h3><span class="more">Explore Thought Leadership <span aria-hidden="true">&rarr;</span></span></a>
       </div>
     </div>
   </section>
