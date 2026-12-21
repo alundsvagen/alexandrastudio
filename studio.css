@@ -228,10 +228,10 @@ body #main .pain h3{font-family:'DM Sans',system-ui,sans-serif;font-weight:700;f
 @media(max-width:759px){.pain{min-height:0;flex-direction:row;justify-content:flex-start;padding:20px 22px;gap:20px;border-radius:20px}.pain img{height:72px;width:96px;object-fit:contain;flex:none}body #main .pain h3{font-size:22px;text-align:left}}
 
 /* ---------- The Healthy Growth Equation, live ---------- */
-.heq{max-width:1120px;margin:clamp(36px,5vw,64px) auto 0;--leads:#8FB4FA;--leads-top:#B9D0FC;--green:#BEE08A;--green-top:#D6EDB0}
-.heq-title{max-width:780px;margin:0 auto clamp(22px,3vw,40px)}
+.heq{max-width:1120px;margin:clamp(36px,5vw,64px) auto 0}
+.heq-title{max-width:640px;margin:0 auto clamp(30px,4vw,52px);transform:rotate(-6deg)}
 .hw{display:block;width:100%;height:auto;overflow:visible}
-.hw path{fill:#000;stroke:#000;stroke-width:34;stroke-linejoin:round;stroke-linecap:round}
+.hw path{fill:#000;stroke:#000;stroke-width:26;stroke-linejoin:round;stroke-linecap:round}
 .heq-body{display:grid;grid-template-columns:1fr auto 210px;align-items:center;gap:0 clamp(18px,2.4vw,36px)}
 .heq-top{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:stretch;gap:0 clamp(10px,1.4vw,18px)}
 .heq-x{align-self:center;font:500 34px/1 'DM Sans',system-ui,sans-serif}
@@ -240,66 +240,76 @@ body #main .pain h3{font-family:'DM Sans',system-ui,sans-serif;font-weight:700;f
 .heq-card img{height:42%;width:auto;max-width:70%;object-fit:contain}
 .heq-card span,.heq-cost span,.heq-growth span{font-family:'DM Sans',system-ui,sans-serif;font-weight:700;color:#000;letter-spacing:-.01em;line-height:1.15;text-align:center}
 .heq-card span{font-size:clamp(15px,1.55vw,21px)}
-.heq-leads{background:#E3E9F8}
-.heq-closing{background:#FDF5E1}
-.heq-price{background:#EAD9F1}
+.heq-leads{background:#E3E9F8;--w:#8FB4FA;--wt:#B9D0FC}
+.heq-closing{background:#FDF5E1;--w:#F3D98C;--wt:#F8E7B4}
+.heq-price{background:#EAD9F1;--w:#CDA7E0;--wt:#DEC4EB}
 .heq-line{height:6px;background:#000;border-radius:2px;margin:18px 0}
-.heq-cost{background:#F9DEE6;border-radius:20px;display:flex;align-items:center;justify-content:center;gap:clamp(14px,3vw,48px);padding:12px 20px;min-height:84px}
+.heq-cost{background:#F9DEE6;border-radius:20px;display:flex;align-items:center;justify-content:center;gap:clamp(14px,3vw,48px);padding:12px 20px;min-height:84px;--g:#BEE08A;--gt:#D6EDB0}
 .heq-cost img{height:58px;width:auto}
 .heq-cost span{font-size:clamp(18px,2.1vw,30px)}
 .heq-gt{font-family:'Crimson Text',Georgia,serif;font-size:clamp(48px,5vw,76px);line-height:1;white-space:nowrap}
 .heq-growth{background:#DEF1B9;border-radius:28px;height:100%;min-height:360px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:24px 14px}
-.heq-growth img{height:150px;width:auto;transform-origin:50% 100%}
+.heq-plant{display:block;transform-origin:50% 100%}
+.heq-plant img{display:block;height:136px;width:auto;transform-origin:50% 92%}
 .heq-growth span{font-size:clamp(22px,2.2vw,30px)}
 .heq-card > img,.heq-card > span,.heq-cost > img,.heq-cost > span{position:relative;z-index:2}
 
-/* water in the leads card: a bucket that fills */
-.heq-water{position:absolute;inset:0;z-index:1;pointer-events:none;background:var(--leads);transform:translateY(6%)}
+/* water rising in each top card, like a bucket filling */
+.heq-water{position:absolute;inset:0;z-index:1;pointer-events:none;background:var(--w);transform:translateY(6%)}
 .heq-wave{position:absolute;left:0;bottom:100%;width:200%;height:22px;margin-bottom:-1px}
-.heq-wave .w1{fill:var(--leads)}
-.heq-wave .w2{fill:var(--leads-top)}
+.heq-wave .w1{fill:var(--w)}
+.heq-wave .w2{fill:var(--wt)}
 
 /* green pouring into the cost bar from the left */
 .heq-pour{position:absolute;inset:0;z-index:1;pointer-events:none;transform:translateX(0)}
-.heq-fill{position:absolute;inset:0;background:var(--green)}
+.heq-fill{position:absolute;inset:0;background:var(--g)}
 .heq-edge{position:absolute;top:0;left:100%;height:200%;width:18px;margin-left:-1px}
-.heq-edge .w1{fill:var(--green)}
-.heq-edge .w2{fill:var(--green-top)}
+.heq-edge .w1{fill:var(--g)}
+.heq-edge .w2{fill:var(--gt)}
 
 @media(prefers-reduced-motion:no-preference){
   .heq-wave{animation:heq-sway 2.4s linear infinite}
   .heq-edge{animation:heq-rise 2.2s linear infinite}
-  .is-on .hw-ink,.is-done .hw-ink{animation:heq-boil .42s steps(1,end) infinite;animation-delay:2.4s}
+  .is-on .hw-ink,.is-done .hw-ink{animation:heq-boil .42s steps(1,end) infinite;animation-delay:2.2s}
+  .is-on .heq-plant img,.is-done .heq-plant img{animation:heq-wiggle 2.6s ease-in-out infinite}
+  .is-on .heq-plant img{animation-delay:10.4s}
 }
 @keyframes heq-sway{to{transform:translateX(-50%)}}
 @keyframes heq-rise{to{transform:translateY(-50%)}}
 @keyframes heq-boil{0%{filter:url(#boil1)}33%{filter:url(#boil2)}66%{filter:url(#boil3)}}
+@keyframes heq-wiggle{0%,100%{rotate:0deg}20%{rotate:-4deg}45%{rotate:3deg}65%{rotate:-2deg}82%{rotate:1deg}}
 
 /* starting state, only when the script is ready to play it */
 .is-ready .hw path{stroke-dasharray:1 1;stroke-dashoffset:1;fill-opacity:0}
-.is-ready .heq-body{opacity:0;transform:translateY(16px)}
+.is-ready .heq-cost,.is-ready .heq-line{opacity:0;transform:translateY(14px)}
+.is-ready .heq-top{opacity:0;transform:translateY(14px)}
 .is-ready .heq-water{transform:translateY(105%)}
 .is-ready .heq-pour{transform:translateX(-101%)}
 .is-ready .heq-gt{opacity:0;transform:scale(.6)}
 .is-ready .heq-growth{opacity:0;transform:scale(.94)}
-.is-ready .heq-growth img{transform:scaleY(0)}
+.is-ready .heq-plant{transform:scaleY(0)}
 
-/* the sequence */
+/* the sequence: title, then cost fills, then leads, closing rate, price, then growth */
 .is-on .hw path{animation:hw-write .34s ease-out forwards,hw-ink .3s ease-out forwards;animation-delay:calc(var(--i) * 70ms),calc(var(--i) * 70ms + 220ms)}
 @keyframes hw-write{to{stroke-dashoffset:0}}
 @keyframes hw-ink{to{fill-opacity:1}}
-.is-on .heq-body{transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:1.7s;opacity:1;transform:none}
-.is-on .heq-water{transition:transform 2.6s cubic-bezier(.45,.05,.35,1);transition-delay:2.5s;transform:translateY(6%)}
-.is-on .heq-pour{transition:transform 2.6s cubic-bezier(.45,.05,.35,1);transition-delay:3.7s;transform:translateX(0)}
-.is-on .heq-gt{transition:opacity .4s ease,transform .5s cubic-bezier(.3,1.6,.5,1);transition-delay:6.1s;opacity:1;transform:none}
-.is-on .heq-growth{transition:opacity .5s ease,transform .6s cubic-bezier(.3,1.4,.5,1);transition-delay:6.4s;opacity:1;transform:none}
-.is-on .heq-growth img{transition:transform .9s cubic-bezier(.3,1.5,.5,1);transition-delay:6.8s;transform:none}
+.is-on .heq-cost,.is-on .heq-line{transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1);transition-delay:1.9s;opacity:1;transform:none}
+.is-on .heq-pour{transition:transform 2.4s cubic-bezier(.45,.05,.35,1);transition-delay:2.4s;transform:translateX(0)}
+.is-on .heq-top{transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1);transition-delay:4.9s;opacity:1;transform:none}
+.is-on .heq-water{transition:transform 1.7s cubic-bezier(.45,.05,.35,1);transform:translateY(6%)}
+.is-on .heq-leads .heq-water{transition-delay:5.4s}
+.is-on .heq-closing .heq-water{transition-delay:6.6s}
+.is-on .heq-price .heq-water{transition-delay:7.8s}
+.is-on .heq-gt{transition:opacity .4s ease,transform .5s cubic-bezier(.3,1.6,.5,1);transition-delay:9.4s;opacity:1;transform:none}
+.is-on .heq-growth{transition:opacity .5s ease,transform .6s cubic-bezier(.3,1.4,.5,1);transition-delay:9.6s;opacity:1;transform:none}
+.is-on .heq-plant{transition:transform .8s cubic-bezier(.3,1.5,.5,1);transition-delay:9.9s;transform:none}
 
 /* phones and small tablets */
 @media(max-width:860px){
+  .heq-title{max-width:440px;margin-bottom:30px}
   .heq-body{grid-template-columns:1fr;gap:18px}
   .heq-top{gap:0 6px}
-  .heq-x{font-size:18px}
+  .heq-x{font-size:20px}
   .heq-card{border-radius:16px;gap:8px;padding:10px 6px 12px}
   .heq-card img{height:46%}
   .heq-card span{font-size:clamp(12px,3.4vw,16px)}
@@ -309,7 +319,7 @@ body #main .pain h3{font-family:'DM Sans',system-ui,sans-serif;font-weight:700;f
   .heq-cost span{font-size:clamp(15px,4.2vw,20px);text-align:left}
   .heq-gt{text-align:center;font-size:52px}
   .heq-growth{min-height:0;flex-direction:row;gap:18px;border-radius:20px;padding:16px}
-  .heq-growth img{height:84px}
+  .heq-plant img{height:84px}
   .heq-growth span{font-size:22px}
-  .hw path{stroke-width:44}
+  .hw path{stroke-width:34}
 }

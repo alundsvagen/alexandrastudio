@@ -90,7 +90,7 @@ def head(title, desc, path, extra=''):
 <link href="https://fonts.googleapis.com/css2?family=Crimson+Text&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Hedvig+Letters+Serif&family=Rethink+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 {extra}<link rel="stylesheet" href="/home.css?v=say" />
 <link rel="stylesheet" href="/nav.css?v=focus" />
-<link rel="stylesheet" href="/studio.css?v=6" />
+<link rel="stylesheet" href="/studio.css?v=7" />
 <script defer src="/analytics.js"></script>
 </head>
 '''
@@ -283,9 +283,9 @@ def home():
       <p class="s-lead">Healthy growth changes the ratio. <b>More of the right leads. More of them say yes. At a better price. For less.</b></p>
       <figure class="heq" id="heq" aria-label="The Healthy Growth Equation. Number of leads, times closing rate, times price, divided by the total cost to acquire customers, is greater than 1. Financial growth.">
         <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
-          <filter id="boil1" primitiveUnits="userSpaceOnUse"><feTurbulence type="fractalNoise" baseFrequency=".006" numOctaves="2" seed="2"/><feDisplacementMap in="SourceGraphic" scale="44"/></filter>
-          <filter id="boil2" primitiveUnits="userSpaceOnUse"><feTurbulence type="fractalNoise" baseFrequency=".006" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="44"/></filter>
-          <filter id="boil3" primitiveUnits="userSpaceOnUse"><feTurbulence type="fractalNoise" baseFrequency=".006" numOctaves="2" seed="13"/><feDisplacementMap in="SourceGraphic" scale="44"/></filter>
+          <filter id="boil1" primitiveUnits="userSpaceOnUse"><feTurbulence type="fractalNoise" baseFrequency=".011" numOctaves="2" seed="2"/><feDisplacementMap in="SourceGraphic" scale="22"/></filter>
+          <filter id="boil2" primitiveUnits="userSpaceOnUse"><feTurbulence type="fractalNoise" baseFrequency=".011" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="22"/></filter>
+          <filter id="boil3" primitiveUnits="userSpaceOnUse"><feTurbulence type="fractalNoise" baseFrequency=".011" numOctaves="2" seed="13"/><feDisplacementMap in="SourceGraphic" scale="22"/></filter>
         </defs></svg>
         <div class="heq-title" aria-hidden="true">{part_svg('eq-title')}</div>
         <div class="heq-body" aria-hidden="true">
@@ -293,15 +293,15 @@ def home():
             <div class="heq-top">
               <div class="heq-card heq-leads"><div class="heq-water"><svg class="heq-wave" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true"><path class="w2" d="M0 22 Q50 6 100 22 T200 22 T300 22 T400 22 V40 H0Z"/><path class="w1" d="M0 26 Q50 40 100 26 T200 26 T300 26 T400 26 V40 H0Z" transform="translate(0,-4)"/></svg></div><img src="/img/diagrams/icons/eq-leads.webp" width="360" height="304" alt="" loading="lazy" decoding="async" /><span>Number of leads</span></div>
               <span class="heq-x">&times;</span>
-              <div class="heq-card heq-closing"><img src="/img/diagrams/icons/eq-closing.webp" width="360" height="303" alt="" loading="lazy" decoding="async" /><span>Closing rate</span></div>
+              <div class="heq-card heq-closing"><div class="heq-water"><svg class="heq-wave" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true"><path class="w2" d="M0 22 Q50 6 100 22 T200 22 T300 22 T400 22 V40 H0Z"/><path class="w1" d="M0 26 Q50 40 100 26 T200 26 T300 26 T400 26 V40 H0Z" transform="translate(0,-4)"/></svg></div><img src="/img/diagrams/icons/eq-closing.webp" width="360" height="303" alt="" loading="lazy" decoding="async" /><span>Closing rate</span></div>
               <span class="heq-x">&times;</span>
-              <div class="heq-card heq-price"><img src="/img/diagrams/icons/eq-price.webp" width="360" height="331" alt="" loading="lazy" decoding="async" /><span>Price</span></div>
+              <div class="heq-card heq-price"><div class="heq-water"><svg class="heq-wave" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true"><path class="w2" d="M0 22 Q50 6 100 22 T200 22 T300 22 T400 22 V40 H0Z"/><path class="w1" d="M0 26 Q50 40 100 26 T200 26 T300 26 T400 26 V40 H0Z" transform="translate(0,-4)"/></svg></div><img src="/img/diagrams/icons/eq-price.webp" width="360" height="331" alt="" loading="lazy" decoding="async" /><span>Price</span></div>
             </div>
             <div class="heq-line"></div>
             <div class="heq-cost"><div class="heq-pour"><span class="heq-fill"></span><svg class="heq-edge" viewBox="0 0 40 400" preserveAspectRatio="none" aria-hidden="true"><path class="w2" d="M18 0 Q34 50 18 100 T18 200 T18 300 T18 400 H0 V0Z"/><path class="w1" d="M14 0 Q0 50 14 100 T14 200 T14 300 T14 400 H0 V0Z"/></svg></div><img src="/img/diagrams/icons/eq-cost.webp" width="360" height="283" alt="" loading="lazy" decoding="async" /><span>Total cost to acquire customers</span></div>
           </div>
           <div class="heq-gt">&gt;&thinsp;1</div>
-          <div class="heq-growth"><img src="/img/diagrams/icons/eq-growth.webp" width="252" height="360" alt="" loading="lazy" decoding="async" /><span>Financial growth</span></div>
+          <div class="heq-growth"><span class="heq-plant"><img src="/img/diagrams/icons/eq-growth.webp" width="252" height="360" alt="" loading="lazy" decoding="async" /></span><span>Financial growth</span></div>
         </div>
       </figure>
     </div>

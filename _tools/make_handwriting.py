@@ -4,7 +4,7 @@
     python3 _tools/make_handwriting.py "The Healthy Growth Equation" eq-title
 
 Writes _tools/partials/<name>.svg. The page animates each letter being written
-(see studio.css .hw and home.js). Font: Sacramento (SIL Open Font License).
+(see studio.css .hw and home.js). Font: Indie Flower (SIL Open Font License).
 """
 import pathlib, sys
 from fontTools.ttLib import TTFont
@@ -13,7 +13,7 @@ from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.transformPen import TransformPen
 
 ROOT = pathlib.Path(__file__).resolve().parent
-font = TTFont(ROOT / 'fonts' / 'Sacramento-Regular.ttf')
+font = TTFont(ROOT / 'fonts' / 'IndieFlower-Regular.ttf')
 gs, cmap, hmtx = font.getGlyphSet(), font.getBestCmap(), font['hmtx']
 text, name = sys.argv[1], sys.argv[2]
 upm = font['head'].unitsPerEm
