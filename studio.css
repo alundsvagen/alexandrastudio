@@ -434,3 +434,4 @@ body #main .is-on .bucket h3{color:#fff;transition:color .6s ease 1.6s}
 body #main .is-on .bucket-green h3{transition-delay:2.8s}
 @media(prefers-reduced-motion:no-preference){.bucket .heq-wave{animation:heq-sway 2.4s linear infinite}}
 .gt-map{background:var(--c-sky)}
+.sp-why .pain{background:var(--c-green)}
