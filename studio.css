@@ -210,3 +210,19 @@ header.hd .hd-d{display:none}
   92%,100%{transform:translateY(-50%) skewX(0)}
 }
 @media(max-width:700px){.hurt{font-size:clamp(52px,19vw,120px)}}
+
+/* ---------- why ad spend hurts: three cards in the style of Alexandra's diagrams ---------- */
+.pains-sec{padding-top:clamp(36px,5vw,64px)}
+.pains{display:grid;gap:16px;max-width:1100px;margin:0 auto}
+.pain{border-radius:24px;padding:clamp(28px,3vw,44px) 20px clamp(26px,3vw,40px);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:22px;min-height:clamp(240px,24vw,320px)}
+.pain img{height:clamp(96px,10vw,140px);width:auto}
+body #main .pain h3{font-family:'DM Sans',system-ui,sans-serif;font-weight:700;font-size:clamp(22px,2.2vw,30px);line-height:1.15;letter-spacing:-.01em;color:#000}
+.pain-blue{background:#E3E9F8}
+.pain-cream{background:#FDF5E1}
+.pain-lilac{background:#EAD9F1}
+.pains-line{font-family:'DM Sans',system-ui,sans-serif;font-weight:500;font-size:clamp(24px,2.6vw,34px);line-height:1.2;letter-spacing:-.025em;color:#000;margin-top:clamp(32px,4vw,52px)}
+.pains-sec .s-lead{margin-top:16px}
+.pains-sec .pains-lead-first{margin-top:24px}
+.pains-cta{margin-top:30px;white-space:normal;max-width:100%}
+@media(min-width:760px){.pains{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:759px){.pain{min-height:0;flex-direction:row;justify-content:flex-start;padding:20px 22px;gap:20px;border-radius:20px}.pain img{height:72px;width:96px;object-fit:contain;flex:none}body #main .pain h3{font-size:22px;text-align:left}}

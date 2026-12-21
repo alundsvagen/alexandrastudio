@@ -90,7 +90,7 @@ def head(title, desc, path, extra=''):
 <link href="https://fonts.googleapis.com/css2?family=Crimson+Text&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Hedvig+Letters+Serif&family=Rethink+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 {extra}<link rel="stylesheet" href="/home.css?v=say" />
 <link rel="stylesheet" href="/nav.css?v=focus" />
-<link rel="stylesheet" href="/studio.css?v=4" />
+<link rel="stylesheet" href="/studio.css?v=5" />
 <script defer src="/analytics.js"></script>
 </head>
 '''
@@ -255,13 +255,18 @@ def home():
     </div>
   </section>
 
-  <section class="s-sec s-center" aria-labelledby="cause-title">
+  <section class="pains-sec s-center" aria-labelledby="pains-title">
     <div class="wrap">
-      <span class="s-eyebrow">The cause</span>
-      <h2 class="sr-only" id="cause-title">Caused by a lack of the 3 scarcest resources</h2>
-      {diagram('three-scarcest-resources', 'Caused by a lack of the 3 scarcest resources: Clarity, Attention, Focus. No compass, burning runway, increase our efforts.',
-               'Clarity. Attention. Focus. <b>When they run out, working harder is the only answer left.</b> It’s the wrong one.',
-               'Source: Microsoft, The infinite workday')}
+      <h2 class="sr-only" id="pains-title">Why ad spend hurts</h2>
+      <ul class="pains">
+        <li class="pain pain-blue"><img src="/img/diagrams/icons/trust.webp" width="351" height="296" alt="" loading="lazy" /><h3>No Trust</h3></li>
+        <li class="pain pain-cream"><img src="/img/diagrams/icons/attention.webp" width="352" height="420" alt="" loading="lazy" /><h3>Poor Attention Spans</h3></li>
+        <li class="pain pain-lilac"><img src="/img/diagrams/icons/bots.webp" width="420" height="308" alt="" loading="lazy" /><h3>Bots Click</h3></li>
+      </ul>
+      <p class="pains-line">B2B businesses are built on relationships.</p>
+      <p class="s-lead">Build trust with real people by creating organic, collaborative content with us. <b>That’s what we do: authentic, organic material.</b></p>
+      <p class="s-lead">Book 20 minutes with me to find out how we do it, and why it works.</p>
+      <a class="btn btn-black pains-cta" href="{CONSULT}">{CONSULT_LABEL}</a>
     </div>
   </section>
 
