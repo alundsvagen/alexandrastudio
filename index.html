@@ -32,7 +32,7 @@
 <link rel="preload" as="image" href="/img/home/hero-gradient.webp" type="image/webp" />
 <link rel="stylesheet" href="/home.css?v=say" />
 <link rel="stylesheet" href="/nav.css?v=focus" />
-<link rel="stylesheet" href="/studio.css?v=3" />
+<link rel="stylesheet" href="/studio.css?v=4" />
 <script defer src="/analytics.js"></script>
 </head>
 <body class="home">
@@ -158,15 +158,12 @@
     </div>
   </section>
 
-  <section class="shock-sec" aria-labelledby="shock-label">
+  <section class="hurt-sec" aria-labelledby="hurt-title">
     <div class="wrap">
-      <div class="shock" id="shock" role="button" tabindex="0" aria-label="Ad Spend Hurts. Press to feel it.">
-        <canvas class="shock-bolts" aria-hidden="true"></canvas>
-        <div class="shock-inner">
-          <span class="shock-kicker" aria-hidden="true">Warning</span>
-          <h2 class="shock-text" id="shock-label" data-text="Ad Spend Hurts."><span class="shock-word">Ad Spend Hurts.</span></h2>
-          <span class="shock-hint" aria-hidden="true">Touch it</span>
-        </div>
+      <h2 class="sr-only" id="hurt-title">Ad Spend Hurts.</h2>
+      <div class="hurt" aria-hidden="true">
+        <div class="hurt-roll"><div class="hurt-track"><span>Ad Spend</span><span>Ad Spend</span></div></div>
+        <div class="hurt-red">Hurts</div>
       </div>
     </div>
   </section>
@@ -283,6 +280,5 @@
 </footer>
 <script src="/nav.js" defer></script>
 <script src="/home.js" defer></script>
-<script src="/shock.js" defer></script>
 </body>
 </html>

@@ -193,65 +193,20 @@ header.hd .hd-d{display:none}
 }
 @media(min-width:900px){.cases-2{grid-template-columns:repeat(2,1fr)}}
 
-/* ---------- "Ad Spend Hurts." electric type ---------- */
-.shock-sec{padding-top:var(--sect)}
-.shock{position:relative;isolation:isolate;overflow:hidden;cursor:pointer;user-select:none;-webkit-user-select:none;
-  background:#000;color:#fff;border-radius:32px;min-height:clamp(340px,46vw,620px);
-  display:grid;place-items:center;text-align:center;padding:clamp(40px,6vw,80px) 16px;
-  --amp:1;-webkit-tap-highlight-color:transparent;outline:none}
-.shock:focus-visible{box-shadow:0 0 0 3px #fff,0 0 0 6px #438BFF}
-.shock::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
-  background:radial-gradient(60% 55% at 50% 55%,rgba(67,139,255,.22),transparent 70%),
-             radial-gradient(40% 40% at 75% 30%,rgba(255,95,162,.12),transparent 70%)}
-.shock-bolts{position:absolute;inset:0;z-index:2;pointer-events:none}
-.shock-text{position:relative;z-index:1;margin:0}
-body #main .shock-text{font-family:'DM Sans',system-ui,sans-serif;font-weight:700;font-size:clamp(58px,9.6vw,168px);
-  line-height:.86;letter-spacing:-.055em;color:#fff;max-width:none}
-.shock-word{display:inline-block}
-.shock-w{display:inline-block;white-space:nowrap}
-.shock-l{display:inline-block;will-change:transform}
-.shock-kicker,.shock-hint{position:relative;z-index:1;font-family:var(--f-sans);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
-.shock-kicker{color:#438BFF;margin-bottom:22px}
-.shock-hint{color:rgba(255,255,255,.45);margin-top:28px}
-.shock-inner{display:flex;flex-direction:column;align-items:center}
-@media(max-width:700px){body #main .shock-text{font-size:clamp(52px,17vw,84px);line-height:.9}.shock{border-radius:24px}}
-
+/* ---------- "Ad Spend / HURTS" rolling type (no flashing) ---------- */
+.hurt-sec{padding-top:var(--sect)}
+.hurt{text-align:center;font-family:'DM Sans',system-ui,sans-serif;font-weight:700;text-transform:uppercase;
+  font-size:clamp(64px,13.5vw,208px);line-height:.92;letter-spacing:-.04em;user-select:none;-webkit-user-select:none}
+.hurt-roll{height:.92em;overflow:hidden;color:#000}
+.hurt-track{display:flex;flex-direction:column}
+.hurt-track span,.hurt-red{display:block;height:.92em;white-space:nowrap}
+.hurt-red{color:#D25552;margin-top:.04em}
 @media(prefers-reduced-motion:no-preference){
-  .shock-l{animation:shock-hum .16s steps(2,end) infinite;animation-delay:var(--d)}
-  .is-zap .shock-l{animation:shock-jolt .42s cubic-bezier(.2,.9,.3,1) both}
-  .is-zap-big .shock-l{animation:shock-jolt .62s cubic-bezier(.2,.9,.3,1) both}
-  .is-zap .shock-word,.is-zap-big .shock-word{animation:shock-slice .42s steps(1,end) both}
-  .is-zap-big .shock-word{animation-duration:.62s}
-  .is-zap,.is-zap-big{animation:shock-flash .42s steps(1,end) both}
-  .is-zap-big{animation-duration:.62s}
+  .hurt-track{animation:hurt-roll 1.7s cubic-bezier(.7,0,.25,1) infinite}
 }
-@keyframes shock-hum{
-  0%{transform:translate(calc(.6px*var(--amp)),calc(-.5px*var(--amp)))}
-  50%{transform:translate(calc(-.6px*var(--amp)),calc(.6px*var(--amp)))}
-  100%{transform:translate(0,0)}
+@keyframes hurt-roll{
+  0%,48%{transform:translateY(0) skewX(0)}
+  70%{transform:translateY(-30%) skewX(-9deg)}
+  92%,100%{transform:translateY(-50%) skewX(0)}
 }
-@keyframes shock-jolt{
-  0%{transform:translate(var(--jx),var(--jy)) rotate(var(--jr));text-shadow:-7px 0 #438BFF,7px 0 #FF5FA2}
-  14%{transform:translate(calc(var(--jx)*-.8),calc(var(--jy)*-.6)) rotate(calc(var(--jr)*-1));text-shadow:9px 0 #438BFF,-9px 0 #FF5FA2}
-  28%{transform:translate(calc(var(--jx)*.5),calc(var(--jy)*.4)) skewX(-12deg);text-shadow:-4px 0 #438BFF,4px 0 #FF5FA2}
-  44%{transform:translate(calc(var(--jx)*-.25),0) rotate(calc(var(--jr)*.4));text-shadow:2px 0 #438BFF,-2px 0 #FF5FA2}
-  62%{transform:translate(1px,-1px);text-shadow:none}
-  100%{transform:none;text-shadow:none}
-}
-@keyframes shock-slice{
-  0%{clip-path:inset(0 0 0 0);transform:none}
-  10%{clip-path:inset(18% 0 54% 0);transform:translateX(-14px)}
-  20%{clip-path:inset(62% 0 8% 0);transform:translateX(16px)}
-  30%{clip-path:inset(0 0 0 0);transform:skewX(8deg)}
-  40%{clip-path:inset(40% 0 30% 0);transform:translateX(-8px)}
-  52%,100%{clip-path:inset(0 0 0 0);transform:none}
-}
-/* Two short flashes per shock at most: kept under three per second for photosensitive visitors. */
-@keyframes shock-flash{
-  0%{background:#fff;color:#000}
-  9%{background:#000}
-  30%{background:#0b1a3a}
-  40%,100%{background:#000}
-}
-.is-zap .shock-text,.is-zap-big .shock-text{color:inherit}
-.is-zap .shock-l,.is-zap-big .shock-l{color:inherit}
+@media(max-width:700px){.hurt{font-size:clamp(52px,19vw,120px)}}
