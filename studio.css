@@ -323,3 +323,115 @@ body #main .pain h3{font-family:'DM Sans',system-ui,sans-serif;font-weight:700;f
   .heq-growth span{font-size:22px}
   .hw path{stroke-width:34}
 }
+
+/* ==========================================================================
+   BRAND SYSTEM (December 2026)
+   Two fonts: DM Sans and Hedvig Letters Serif.
+   Five colours: black, #6590EF (white text on it), #E2C4D3, #E0F1BB,
+   #E3D9EE, #E2E8F5. White is the page.
+   Type: the top of the homepage is largest; every section heading below
+   is one step smaller. Mobile first.
+   ========================================================================== */
+:root{
+  --c-ink:#000; --c-blue:#6590EF; --c-pink:#E2C4D3; --c-green:#E0F1BB; --c-lilac:#E3D9EE; --c-sky:#E2E8F5;
+  --bg:#fff; --ink-2:#000; --ink-3:#000; --mute:#000; --mute-2:#000; --line:#E2E8F5; --rule:#000;
+  --blue:#6590EF; --pink:#E2C4D3; --green:#E0F1BB; --panel:#E2E8F5;
+  --f-serif:'Hedvig Letters Serif',Georgia,serif;
+  --f-ui:'DM Sans',system-ui,-apple-system,sans-serif;
+  /* one size per role, used everywhere */
+  --fs-lead:clamp(17px,1.4vw,20px);
+  --fs-body:clamp(15px,1.1vw,17px);
+  --fs-h3:clamp(18px,1.6vw,23px);
+  --fs-small:13px;
+  /* homepage headings, largest at the top, one step smaller each section */
+  --fs-hero:clamp(48px,8.4vw,112px);
+  --fs-1:clamp(28px,3.9vw,50px);
+  --fs-2:clamp(27px,3.7vw,47px);
+  --fs-3:clamp(26px,3.4vw,44px);
+  --fs-4:clamp(25px,3.2vw,41px);
+  --fs-5:clamp(24px,3vw,38px);
+  --fs-6:clamp(23px,2.8vw,35px);
+  --fs-7:clamp(22px,2.6vw,32px);
+}
+body{background:#fff;color:#000}
+
+/* colours: no greys, every text is black (white on blue or black) */
+.s-eyebrow,.eyebrow,.s-lead,.s-note,.dg-src,.dg figcaption,.pts .n,.pts p,.nums span,.flow .n,.flow p,.case p,
+.split p.s-body,.ct-details span,.offer p,.offer .s-eyebrow,.home .hero-sub,.ft-cols h3,.ft-cols a,.ft-legal{color:#000}
+.s-lead b,.dg figcaption b{font-weight:700}
+.pts li,.nums li,.ct-details li{border-top-color:var(--c-sky)}
+.btn-black{background:#000;color:#fff}
+.btn-black:hover{background:var(--c-blue);color:#fff}
+.btn-line{box-shadow:inset 0 0 0 1.5px #000;color:#000}
+.btn-line:hover{background:#000;color:#fff}
+.s-tags a{border-color:#000}
+.s-tags a:hover{background:var(--c-sky)}
+.cta-box{background:#000}
+.cta-box p{color:#fff}
+.cta-box .btn{background:#fff;color:#000}
+.cta-box .btn:hover{background:var(--c-green);color:#000}
+.offer-gtm{background:var(--c-sky)}
+.offer-tl{background:var(--c-pink)}
+.case,.chips li,.flow li,.gt-map{background:var(--c-sky)}
+.flow li:last-child{background:var(--c-blue);color:#fff}
+.flow li:last-child .n,.flow li:last-child p{color:#fff}
+.hd-nav a:hover{background:var(--c-sky)}
+/* hero band in brand colours */
+.hero-band{background:var(--c-blue)}
+.hb-base{background:linear-gradient(115deg,var(--c-blue) 0%,var(--c-sky) 58%,var(--c-pink) 100%)!important}
+.hb-b1{background:radial-gradient(closest-side,rgba(101,144,239,.6),rgba(101,144,239,0))!important}
+.hb-b2{background:radial-gradient(closest-side,rgba(226,196,211,.8),rgba(226,196,211,0))!important}
+.hb-b3{background:radial-gradient(closest-side,rgba(226,232,245,.75),rgba(226,232,245,0))!important}
+/* statement sits on a sky panel instead of a coloured glow */
+.statement-glow{display:none}
+.statement-inner{background:var(--c-sky);border-radius:28px;padding:clamp(36px,6vw,72px) clamp(20px,5vw,64px)}
+/* pains cards */
+.pain-blue{background:var(--c-sky)}
+.pain-cream{background:var(--c-green)}
+.pain-lilac{background:var(--c-lilac)}
+/* AD SPEND / HURTS */
+.hurt-red{color:var(--c-blue)}
+/* equation */
+.heq-leads{background:var(--c-sky);--w:var(--c-blue);--wt:var(--c-sky)}
+.heq-closing{background:var(--c-green);--w:var(--c-blue);--wt:var(--c-sky)}
+.heq-price{background:var(--c-lilac);--w:var(--c-blue);--wt:var(--c-sky)}
+.heq-cost{background:var(--c-pink);--g:var(--c-green);--gt:var(--c-green)}
+.heq-growth{background:var(--c-green)}
+.heq-gt{font-family:'Hedvig Letters Serif',Georgia,serif}
+.heq-card span{color:#fff}
+.is-ready .heq-card span{color:#000}
+.is-on .heq-card span{color:#fff;transition:color .5s ease}
+.is-on .heq-leads span{transition-delay:6.4s}
+.is-on .heq-closing span{transition-delay:7.6s}
+.is-on .heq-price span{transition-delay:8.8s}
+
+/* fonts: DM Sans everywhere, Hedvig for the hero headline */
+header.hd .hd-links a,.hd-nav a,.gt-net text,.s-eyebrow,.eyebrow{font-family:'DM Sans',system-ui,sans-serif}
+.home .hero-title{font-family:'Hedvig Letters Serif',Georgia,serif}
+
+/* ---------- homepage type scale ---------- */
+body.home #main .hero-title{font-size:var(--fs-hero);line-height:1.05}
+.home .hero-sub{font-size:var(--fs-lead)}
+.home .eyebrow,.home .s-eyebrow{font-size:var(--fs-small);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+body.home .statement-text{font-size:var(--fs-1);line-height:1.18;font-weight:500}
+.home .dg figcaption{font-size:var(--fs-lead)}
+.home .dg-src,.home .s-note{font-size:var(--fs-small)}
+.home .hurt{font-size:var(--fs-2);line-height:.95}
+body.home #main .pain h3,body.home #main .offer h3,body.home #main .pts h3{font-size:var(--fs-h3)}
+.home .pains-line{font-size:var(--fs-lead);font-weight:700}
+.home .s-lead{font-size:var(--fs-lead)}
+body.home #main #eq-title{font-size:var(--fs-3)}
+.home .heq-title{max-width:min(540px,86vw)}
+body.home #main #offers-title{font-size:var(--fs-4)}
+.home .offer p,.home .pts p,.home .nums span{font-size:var(--fs-body)}
+body.home #main #team-title{font-size:var(--fs-5)}
+body.home #main #results-title{font-size:var(--fs-6)}
+.home .nums b{font-size:var(--fs-6)!important;letter-spacing:-.03em}
+body.home #main #cta-title{font-size:var(--fs-7)}
+.home .cta-box p{font-size:var(--fs-lead)}
+.home .heq-card span{font-size:clamp(12px,1.3vw,17px)}
+.home .heq-cost span{font-size:var(--fs-h3)}
+.home .heq-growth span{font-size:var(--fs-h3)}
+.home .heq-gt{font-size:var(--fs-3)}
+.home .btn{font-size:14px}
+body.home #main .eyebrow,body #main .s-eyebrow{color:#000;border-color:#000;background:transparent}
