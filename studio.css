@@ -356,7 +356,7 @@ body #main .pain h3{font-family:'DM Sans',system-ui,sans-serif;font-weight:700;f
 .home .cta-box .btn{background:#fff;color:#000}
 .home .cta-box .btn:hover{background:var(--c-green);color:#000}
 .offer-gtm{background:var(--c-sky)}
-.offer-tl{background:var(--c-pink)}
+.offer-tl{background:var(--c-green)}
 /* pains cards */
 .pain-blue{background:var(--c-sky)}
 .pain-cream{background:var(--c-green)}
