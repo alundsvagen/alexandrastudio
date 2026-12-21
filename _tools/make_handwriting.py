@@ -4,7 +4,8 @@
     python3 _tools/make_handwriting.py "The Healthy Growth Equation" eq-title
 
 Writes _tools/partials/<name>.svg. The page animates each letter being written
-(see studio.css .hw and home.js). Font: Indie Flower (SIL Open Font License).
+(see studio.css .hw and home.js). Font: Hedvig Letters Serif (SIL Open Font License). Use | for a line break;
+lines are centred.
 """
 import pathlib, sys
 from fontTools.ttLib import TTFont
@@ -13,23 +14,31 @@ from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.transformPen import TransformPen
 
 ROOT = pathlib.Path(__file__).resolve().parent
-font = TTFont(ROOT / 'fonts' / 'IndieFlower-Regular.ttf')
+font = TTFont(ROOT / 'fonts' / 'HedvigLettersSerif-Regular.ttf')
 gs, cmap, hmtx = font.getGlyphSet(), font.getBestCmap(), font['hmtx']
 text, name = sys.argv[1], sys.argv[2]
 upm = font['head'].unitsPerEm
-x, paths, bp = 0, [], BoundsPen(gs)
-for ch in text:
-    g = cmap.get(ord(ch))
-    if g is None:
-        continue
-    if ch != ' ':
-        pen = SVGPathPen(gs)
-        gs[g].draw(TransformPen(pen, (1, 0, 0, -1, x, 0)))
-        d = pen.getCommands()
-        if d:
-            paths.append(d)
-        gs[g].draw(TransformPen(bp, (1, 0, 0, -1, x, 0)))
-    x += hmtx[g][0]
+paths, bp = [], BoundsPen(gs)
+lines = text.split('|')
+lh = upm * 1.12
+def width(line):
+    return sum(hmtx[cmap[ord(c)]][0] for c in line if ord(c) in cmap)
+maxw = max(width(l) for l in lines)
+for li, line in enumerate(lines):
+    x, y = (maxw - width(line)) / 2, li * lh
+    for ch in line:
+        g = cmap.get(ord(ch))
+        if g is None:
+            continue
+        if ch != ' ':
+            pen = SVGPathPen(gs)
+            gs[g].draw(TransformPen(pen, (1, 0, 0, -1, x, y)))
+            d = pen.getCommands()
+            if d:
+                paths.append(d)
+            gs[g].draw(TransformPen(bp, (1, 0, 0, -1, x, y)))
+        x += hmtx[g][0]
+text = text.replace('|', ' ')
 x0, y0, x1, y1 = bp.bounds
 pad = 40
 vb = f'{x0 - pad:.0f} {y0 - pad:.0f} {x1 - x0 + 2 * pad:.0f} {y1 - y0 + 2 * pad:.0f}'

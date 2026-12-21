@@ -87,10 +87,10 @@ def head(title, desc, path, extra=''):
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23438BFF'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='ui-sans-serif,system-ui' font-size='36' font-weight='800' fill='white'%3EA%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Hedvig+Letters+Serif&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Hedvig+Letters+Serif&family=Rethink+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 {extra}<link rel="stylesheet" href="/home.css?v=say" />
 <link rel="stylesheet" href="/nav.css?v=focus" />
-<link rel="stylesheet" href="/studio.css?v=8" />
+<link rel="stylesheet" href="/studio.css?v=9" />
 <script defer src="/analytics.js"></script>
 </head>
 '''
@@ -283,9 +283,9 @@ def home():
       <p class="s-lead">Healthy growth changes the ratio. <b>More of the right leads. More of them say yes. At a better price. For less.</b></p>
       <figure class="heq" id="heq" aria-label="The Healthy Growth Equation. Number of leads, times closing rate, times price, divided by the total cost to acquire customers, is greater than 1. Financial growth.">
         <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
-          <filter id="boil1" primitiveUnits="userSpaceOnUse"><feTurbulence type="fractalNoise" baseFrequency=".011" numOctaves="2" seed="2"/><feDisplacementMap in="SourceGraphic" scale="22"/></filter>
-          <filter id="boil2" primitiveUnits="userSpaceOnUse"><feTurbulence type="fractalNoise" baseFrequency=".011" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="22"/></filter>
-          <filter id="boil3" primitiveUnits="userSpaceOnUse"><feTurbulence type="fractalNoise" baseFrequency=".011" numOctaves="2" seed="13"/><feDisplacementMap in="SourceGraphic" scale="22"/></filter>
+          <filter id="boil1" primitiveUnits="userSpaceOnUse"><feTurbulence type="fractalNoise" baseFrequency=".014" numOctaves="2" seed="2"/><feDisplacementMap in="SourceGraphic" scale="12"/></filter>
+          <filter id="boil2" primitiveUnits="userSpaceOnUse"><feTurbulence type="fractalNoise" baseFrequency=".014" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="12"/></filter>
+          <filter id="boil3" primitiveUnits="userSpaceOnUse"><feTurbulence type="fractalNoise" baseFrequency=".014" numOctaves="2" seed="13"/><feDisplacementMap in="SourceGraphic" scale="12"/></filter>
         </defs></svg>
         <div class="heq-title" aria-hidden="true">{part_svg('eq-title')}</div>
         <div class="heq-body" aria-hidden="true">
