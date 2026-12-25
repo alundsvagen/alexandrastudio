@@ -40,7 +40,7 @@ def part(name):
     return (PART / f'{name}.html').read_text()
 
 
-def head(title, desc, path, extra=''):
+def head(title, desc, path, extra='', ld=()):
     url = SITE + path
     org = {
         '@context': 'https://schema.org',
@@ -48,13 +48,13 @@ def head(title, desc, path, extra=''):
         '@id': SITE + '/#organization',
         'name': 'Alexandra Studio',
         'url': SITE + '/',
-        'description': 'Growth and go-to-market studio in Stockholm. The Nordic GTM Sprint and Industry Thought Leadership for B2B companies.',
+        'description': 'Fintech growth and go-to-market studio in Stockholm. The Nordic GTM Sprint for fintech and B2B companies entering the Nordic market, and Industry Thought Leadership.',
         'founder': {'@type': 'Person', 'name': 'Alexandra Grisanti', 'sameAs': [LINKEDIN]},
         'email': EMAIL,
         'address': {'@type': 'PostalAddress', 'addressLocality': 'Stockholm', 'addressCountry': 'SE'},
         'areaServed': ['Sweden', 'Finland', 'Denmark', 'Norway', 'Nordics'],
-        'knowsAbout': ['Go-to-market in the Nordics', 'Nordic market entry', 'Thought leadership',
-                       'B2B growth', 'Warm introductions', 'Customer acquisition cost'],
+        'knowsAbout': ['Fintech marketing', 'Fintech go-to-market', 'Go-to-market in the Nordics', 'Nordic market entry',
+                       'Selling to Nordic banks', 'Thought leadership', 'B2B growth', 'Warm introductions', 'Customer acquisition cost'],
         'sameAs': ['https://www.linkedin.com/company/alexandrastudio', LINKEDIN, OPERATOR],
     }
     return f'''<!DOCTYPE html>
@@ -83,14 +83,14 @@ def head(title, desc, path, extra=''):
 <meta name="twitter:title" content="{title}" />
 <meta name="twitter:description" content="{desc}" />
 <meta name="twitter:image" content="{OG_IMAGE}" />
-<script type="application/ld+json">{json.dumps(org, ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@graph": [{k: v for k, v in org.items() if k != "@context"}, *ld]} if ld else org, ensure_ascii=False)}</script>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23438BFF'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='ui-sans-serif,system-ui' font-size='36' font-weight='800' fill='white'%3EA%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Crimson+Text&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Hedvig+Letters+Serif&family=Rethink+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 {extra}<link rel="stylesheet" href="/home.css?v=say" />
 <link rel="stylesheet" href="/nav.css?v=focus" />
-<link rel="stylesheet" href="/studio.css?v=14" />
+<link rel="stylesheet" href="/studio.css?v=15" />
 <script defer src="/analytics.js"></script>
 </head>
 '''
@@ -166,8 +166,8 @@ def cta(title='Twenty minutes. On us.',
 '''
 
 
-def page(path, title, desc, body, current=None, scripts=(), body_class='', extra_head=''):
-    out = head(title, desc, path, extra_head)
+def page(path, title, desc, body, current=None, scripts=(), body_class='', extra_head='', ld=()):
+    out = head(title, desc, path, extra_head, ld)
     out += f'<body{f" class=\"{body_class}\"" if body_class else ""}>\n'
     out += header(current or path)
     out += f'<main id="main">\n{body}\n</main>\n'
@@ -182,6 +182,65 @@ def page(path, title, desc, body, current=None, scripts=(), body_class='', extra
 
 def part_svg(name):
     return (PART / f'{name}.svg').read_text()
+
+
+ORG_REF = {'@id': SITE + '/#organization'}
+AREA = ['Sweden', 'Finland', 'Denmark', 'Norway', 'Nordics']
+
+SPRINT_FAQ = [
+    ('What is the Nordic GTM Sprint?',
+     'A 90-day go-to-market program for B2B fintech and tech companies entering Sweden and the Nordic market. We map your ideal customers, make warm introductions to them, and create organic content with your potential customers.'),
+    ('Who is it for?',
+     'B2B fintech and SaaS companies that sell to banks, finance teams and other businesses, and want customers in Stockholm, Helsinki or Copenhagen. Hamburg, Amsterdam and Frankfurt are one introduction away.'),
+    ('Why warm introductions instead of ads or cold email?',
+     'Nordic buyers buy from people they have met. The average cold email reply rate is 3.4%. Our outreach reached 7.8% in 2026, and we held 81 meetings with 54 companies in 11 countries.'),
+    ('How do I start?',
+     'Book a free 20-minute consultation. Tell us which market you want to enter, and we will tell you honestly what 90 days can do.'),
+]
+TL_FAQ = [
+    ('What is industry thought leadership?',
+     'Turning the expertise inside your company into a clear point of view, and publishing it where your buyers already pay attention: LinkedIn, newsletters, panels and rooms.'),
+    ('Why does thought leadership matter for fintech companies?',
+     'Ads and cold outreach get lost in channels full of AI content. Buyers in complex, regulated markets trust people they know, saying something worth hearing.'),
+    ('How does Alexandra Studio build it?',
+     'In four steps: find the point of view, choose the stage, build organic content with your customers, and measure the return in leads, closing rate and price.'),
+    ('How do I start?',
+     'Book a free 20-minute consultation. Tell us what your company knows, and we will show you how to make it heard.'),
+]
+
+
+def faq_html(items, title_id):
+    rows = ''.join(f'<details class="faq-q"><summary>{q}</summary><p>{a}</p></details>' for q, a in items)
+    return f"""
+  <section class="s-sec" aria-labelledby="{title_id}">
+    <div class="wrap">
+      <span class="s-eyebrow">Questions</span>
+      <h2 class="s-h2" id="{title_id}">Good to know.</h2>
+      <div class="faq">{rows}</div>
+    </div>
+  </section>
+"""
+
+
+def faq_ld(items, path):
+    return {'@type': 'FAQPage', '@id': SITE + path + '#faq', 'mainEntity': [
+        {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in items]}
+
+
+def service_ld(name, path, desc, stype):
+    return {'@type': 'Service', '@id': SITE + path + '#service', 'name': name, 'url': SITE + path,
+            'description': desc, 'serviceType': stype, 'provider': ORG_REF, 'areaServed': AREA,
+            'audience': {'@type': 'BusinessAudience', 'audienceType': 'B2B fintech and SaaS companies'},
+            'offers': {'@type': 'Offer', 'name': 'Free 20-minute consultation', 'price': '0', 'priceCurrency': 'SEK',
+                       'url': SITE + '/contact.html'}}
+
+
+SPRINT_SVC = service_ld('Nordic GTM Sprint', '/nordic-gtm-sprint.html',
+    'A 90-day go-to-market sprint for B2B fintech and tech companies entering the Nordic market, built on warm introductions and organic content with potential customers.',
+    'Go-to-market and Nordic market entry')
+TL_SVC = service_ld('Industry Thought Leadership', '/thought-leadership.html',
+    'Thought leadership for fintech and B2B companies: finding the point of view, choosing the stage, and building organic content with customers.',
+    'B2B thought leadership and content')
 
 
 def diagram(name, alt, caption='', src='', w=1786, h=776):
@@ -349,9 +408,9 @@ def home():
     </div>
   </section>
 {cta()}'''
-    page('/', 'Alexandra Studio | Nordic GTM Sprint and Industry Thought Leadership, Stockholm',
-         'Alexandra Studio helps B2B companies enter the Nordic market in 90 days and build industry thought leadership. Book a free 20-minute consultation.',
-         body, current='/', scripts=('/home.js', '/heq.js?v=3'), body_class='home',
+    page('/', 'Alexandra Studio | Fintech Growth and Go-to-Market in the Nordics, Stockholm',
+         'Fintech growth without the ad spend. Alexandra Studio helps B2B fintech and tech companies enter the Nordic market in 90 days and build industry thought leadership. Free 20-minute consultation.',
+         body, current='/', scripts=('/home.js', '/heq.js?v=3'), body_class='home', ld=(SPRINT_SVC, TL_SVC),
          extra_head='<link rel="preload" as="image" href="/img/home/hero-gradient.webp" type="image/webp" />\n')
 
 
@@ -360,7 +419,7 @@ def sprint():
     body = f'''
   <section class="s-hero" aria-labelledby="sp-title">
     <div class="wrap">
-      <span class="s-eyebrow">Go-to-market · 90 days</span>
+      <span class="s-eyebrow">Nordic market entry for fintechs · 90 days</span>
       <h1 id="sp-title">The Nordic GTM Sprint.</h1>
       <p class="s-lead">Ninety days to enter the Nordic market as a known name. Not a cold email.</p>
       <a class="btn btn-black" href="{CONSULT}">{CONSULT_LABEL}</a>
@@ -432,10 +491,10 @@ def sprint():
       </div>
     </div>
   </section>
-{cta('Book a meeting.', 'Tell us which market you want to enter. We’ll tell you, honestly, what 90 days can do.', 'Book a meeting')}'''
-    page('/nordic-gtm-sprint.html', 'Nordic GTM Sprint: Enter the Nordic Market in 90 Days | Alexandra Studio',
-         'A 90-day go-to-market sprint for B2B companies entering the Nordics. Warm introductions to your ideal customers in Stockholm, Helsinki and Copenhagen. Book a free 20-minute consultation.',
-         body, scripts=('/buckets.js',))
+{faq_html(SPRINT_FAQ, 'sp-faq-title')}{cta('Book a meeting.', 'Tell us which market you want to enter. We’ll tell you, honestly, what 90 days can do.', 'Book a meeting')}'''
+    page('/nordic-gtm-sprint.html', 'Nordic Market Entry for Fintechs: The 90-Day GTM Sprint | Alexandra Studio',
+         'Enter the Swedish and Nordic market in 90 days. A go-to-market sprint for B2B fintech and tech companies: warm introductions to your ideal customers in Stockholm, Helsinki and Copenhagen.',
+         body, scripts=('/buckets.js',), ld=(SPRINT_SVC, faq_ld(SPRINT_FAQ, '/nordic-gtm-sprint.html')))
 
 
 # ---------------------------------------------------------------- thought leadership
@@ -449,7 +508,7 @@ def thought_leadership():
     body = f'''
   <section class="s-hero" aria-labelledby="tl-title">
     <div class="wrap">
-      <span class="s-eyebrow">Industry Thought Leadership</span>
+      <span class="s-eyebrow">Thought leadership for fintech and B2B</span>
       <h1 id="tl-title">Be known for what you know.</h1>
       <p class="s-lead">Your best marketing is already inside your company. In the heads of the people who do the work.</p>
       <a class="btn btn-black" href="{CONSULT}">{CONSULT_LABEL}</a>
@@ -520,10 +579,10 @@ def thought_leadership():
       <p class="s-note">Figures from Alexandra Studio’s own channels, 2026. Subscribers as of 7 December.</p>
     </div>
   </section>
-{cta('Start with twenty minutes.', 'Tell us what your company knows. We’ll show you how to make it heard.')}'''
-    page('/thought-leadership.html', 'Industry Thought Leadership for B2B Companies | Alexandra Studio',
-         'Turn the expertise inside your company into a point of view your buyers seek out. Industry thought leadership from Alexandra Studio, Stockholm. Book a free 20-minute consultation.',
-         body)
+{faq_html(TL_FAQ, 'tl-faq-title')}{cta('Start with twenty minutes.', 'Tell us what your company knows. We’ll show you how to make it heard.')}'''
+    page('/thought-leadership.html', 'Fintech Thought Leadership for B2B Executives | Alexandra Studio',
+         'Thought leadership for fintech and B2B companies. Turn the expertise inside your company into a point of view your buyers seek out, on LinkedIn, in newsletters and on stage. Stockholm.',
+         body, ld=(TL_SVC, faq_ld(TL_FAQ, '/thought-leadership.html')))
 
 
 # ---------------------------------------------------------------- about
@@ -594,7 +653,7 @@ def about():
     </div>
   </section>
 {cta()}'''
-    page('/about.html', 'About Alexandra Studio: Clarity, Attention, Focus | Stockholm',
+    page('/about.html', 'About Alexandra Studio: a Fintech Growth Studio in Stockholm',
          'Alexandra Grisanti founded Alexandra Studio in Stockholm in 2026. Our philosophy on growth, go-to-market and thought leadership. Book a free 20-minute consultation.',
          body)
 
